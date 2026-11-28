@@ -185,22 +185,22 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = JAP_event.14.a
-		set_country_flag = JAP_flag_gear_wreath_selected
+		set_cosmetic_tag = JAP_flag_gear_wreath
 		country_event = { id = JAP_event.9 days = 2 }
 	}
 	option = {
 		name = JAP_event.14.b
-		set_country_flag = JAP_flag_white_star_selected
+		set_cosmetic_tag = JAP_flag_white_star
 		country_event = { id = JAP_event.9 days = 2 }
 	}
 	option = {
 		name = JAP_event.14.c
-		set_country_flag = JAP_flag_red_flag_selected
+		set_cosmetic_tag = JAP_flag_red_flag
 		country_event = { id = JAP_event.9 days = 2 }
 	}
 	option = {
 		name = JAP_event.14.e
-		set_country_flag = JAP_flag_gear_wreath_star_selected
+		set_cosmetic_tag = JAP_flag_gear_wreath_star
 		country_event = { id = JAP_event.9 days = 2 }
 	}
 }
