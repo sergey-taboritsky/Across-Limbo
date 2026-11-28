@@ -219,7 +219,7 @@
  JAP_food_crisis_convince_america_decision: "申请美利坚援助"
  JAP_food_crisis_convince_america_decision_desc: "我们将派遣使者赴美，说服美利坚总评对日提供援助和低息贷款。本决议首次使用必然成功，但是每点一次都会降低成功率"
  JAP_food_crisis_convince_france_decision: "申请英法援助"
- JAP_food_crisis_convince_france_decision_desc: "我们将派遣使者赴欧，说服英国工党和法国共产党对日提供援助和低息贷款。本决议首次使用成功率5%，且每点一次都会降低成功率"
+ JAP_food_crisis_convince_france_decision_desc: "我们将派遣使者赴欧，说服英国工党和法国共产党对日提供援助和低息贷款。本决议首次使用成功率50%，且每点一次都会降低成功率"
  JAP_food_crisis_Taiwan_negotiation_decision: "与国民政府谈判"
  JAP_food_crisis_Taiwan_negotiation_decision_desc: "台湾曾经是我们粮食供应的重要来源，而它如今早已回归中国。不过，我们仍可以就台湾农地资源问题与国民政府谈判，争取获得部分台湾的粮食产出，以交换在台湾土改中为中方提供协助。"
  JAP_food_crisis_Taiwan_negotiation_decision_tt_a: "由于我方开出的条件略高，§R中国共产党§!赢得台湾地方选举的成功率略微下降"

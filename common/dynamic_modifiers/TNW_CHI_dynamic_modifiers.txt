@@ -55,16 +55,7 @@ CHI_Huabei_Peoples_Gov_Modifier = {
 		always = yes
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -83,16 +74,7 @@ CHI_Chongqing_City_Hu_Ziang = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -111,16 +93,7 @@ CHI_Nanjing_City_Huang_Xuchu = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -139,16 +112,7 @@ CHI_Guizhou_Province_Gu_Zhenglun = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -167,16 +131,7 @@ CHI_Hunan_Province_Cheng_Qian = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -195,16 +150,7 @@ CHI_Guangxi_Province_Huang_Qihan = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -223,16 +169,7 @@ CHI_Guangdong_Province_Wu_Tiecheng = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -251,16 +188,7 @@ CHI_Fujian_Province_Chen_Shaokuan = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -279,16 +207,7 @@ CHI_Jiangxi_Province_Cheng_Tianfang = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -307,16 +226,7 @@ CHI_Hubei_Province_Wu_Guozhen = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -335,16 +245,7 @@ CHI_Anhui_Province_election_undergoing = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -362,16 +263,7 @@ CHI_Anhui_Province_Wu_Zhongxin = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -389,16 +281,7 @@ CHI_Anhui_Province_Zhang_Jingfu = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -417,16 +300,7 @@ CHI_Jiangsu_Province_election_undergoing = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -444,16 +318,7 @@ CHI_Jiangsu_Province_Qian_Changzhao = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -471,16 +336,7 @@ CHI_Jiangsu_Province_Yun_Daiying = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -499,16 +355,7 @@ CHI_Shanghai_Province_election_undergoing = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -526,16 +373,7 @@ CHI_Shanghai_Province_Pan_Hannian = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -553,16 +391,7 @@ CHI_Shanghai_Province_Lu_Jingshi = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -580,16 +409,7 @@ CHI_Shanghai_Province_Yang_Xingfo = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -608,16 +428,7 @@ CHI_Taiwan_Province_election_undergoing = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -635,16 +446,7 @@ CHI_Taiwan_Province_Cai_Peihuo = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -662,16 +464,7 @@ CHI_Taiwan_Province_Xie_Xuehong = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -690,16 +483,7 @@ CHI_Zhejiang_Province_election_undergoing = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -717,16 +501,7 @@ CHI_Zhejiang_Province_Shao_Yuanchong = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2
@@ -744,16 +519,7 @@ CHI_Zhejiang_Province_Chen_Yi = {
 		}
 	}
 	remove_trigger = {
-		CHI = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
-		PRC = {
-			THIS = {
-				is_controlled_by_ROOT_or_ally = no
-			}
-		}
+		always = no
 	}
 	state_resources_factor = 0.15
 	local_building_slots = 2

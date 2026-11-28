@@ -122,6 +122,8 @@ set_variable = { TNW_Bureaucracy_value = 50 }
 set_variable = { TNW_Bureaucracy_monthly_value = 0 }
 # 食粮危机：粮储变量（决议组使用）
 set_variable = { JAP_food_crisis_stash_var = 0 }
+# R66 台湾选举权重基线：1=默认/蔡培火(成功率25%)，选举谢雪红后覆盖为9(成功率75%)
+set_variable = { TNW_CHI_Taiwan_election_note_var = 1 }
 
 # 工团实验：生产管理模式在工厂中的占比（0-100），由 JAP_consumer_production_command 推高，1951 审查用作判定指标
 set_variable = { JAP_production_management_ratio_var = 0 }

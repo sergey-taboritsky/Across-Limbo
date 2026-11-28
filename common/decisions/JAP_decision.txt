@@ -187,19 +187,13 @@ JAP_food_crisis_category = {
 		fixed_random_seed = no
 		complete_effect = {
 			random_list = {
-				1 = {
+				TNW_CHI_Taiwan_election_note_var = {
 					custom_effect_tooltip = JAP_food_crisis_Taiwan_negotiation_decision_tt_a
 					add_political_power = 5
-					add_to_variable = {
-						TNW_CHI_Taiwan_election_note_var = 1
-					}
 				}
 				3 = {
 					custom_effect_tooltip = JAP_food_crisis_Taiwan_negotiation_decision_tt_b
 					add_political_power = -5
-					add_to_variable = {
-						TNW_CHI_Taiwan_election_note_var = -1
-					}
 				}
 			}
 			set_country_flag = JAP_food_crisis_Taiwan_success_flag

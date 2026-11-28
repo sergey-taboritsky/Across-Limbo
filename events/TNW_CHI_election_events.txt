@@ -1,0 +1,215 @@
+add_namespace = CHI_event
+# R66 省级选举事件：5 省，日期分散，全部早于中原大战爆发（开局第359天）。
+# 候选人等概率（random_list 各分支权重=1）。台湾最早，确保结果在食粮危机开门(1948.5.1)前就位。
+
+# 台湾省省长选举（1948.2.5）
+country_event = {
+	id = CHI_event.20
+	title = CHI_event.20.t
+	desc = CHI_event.20.d
+	picture = GFX_PUM_game_2
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		date = 1948.2.5
+	}
+	immediate = {
+		random_list = {
+			1 = {
+				524 = {
+					remove_dynamic_modifier = { modifier = CHI_Taiwan_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Taiwan_Province_Cai_Peihuo }
+				}
+				1311 = {
+					remove_dynamic_modifier = { modifier = CHI_Taiwan_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Taiwan_Province_Cai_Peihuo }
+				}
+				1526 = {
+					remove_dynamic_modifier = { modifier = CHI_Taiwan_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Taiwan_Province_Cai_Peihuo }
+				}
+				JAP = {
+					set_country_flag = JAP_Taiwan_election_Cai_Peihuo_flag
+					set_variable = { TNW_CHI_Taiwan_election_note_var = 1 }
+				}
+			}
+			1 = {
+				524 = {
+					remove_dynamic_modifier = { modifier = CHI_Taiwan_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Taiwan_Province_Xie_Xuehong }
+				}
+				1311 = {
+					remove_dynamic_modifier = { modifier = CHI_Taiwan_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Taiwan_Province_Xie_Xuehong }
+				}
+				1526 = {
+					remove_dynamic_modifier = { modifier = CHI_Taiwan_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Taiwan_Province_Xie_Xuehong }
+				}
+				JAP = {
+					set_country_flag = JAP_Taiwan_election_Xie_Xuehong_flag
+					set_variable = { TNW_CHI_Taiwan_election_note_var = 9 }
+				}
+			}
+		}
+	}
+	option = {
+		name = CHI_event.20.a
+	}
+}
+
+# 安徽省省长选举（1948.4.10）
+country_event = {
+	id = CHI_event.21
+	title = CHI_event.21.t
+	desc = CHI_event.21.d
+	picture = GFX_PUM_game_2
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		date = 1948.4.10
+	}
+	immediate = {
+		random_list = {
+			1 = {
+				606 = {
+					remove_dynamic_modifier = { modifier = CHI_Anhui_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Anhui_Province_Wu_Zhongxin }
+				}
+				749 = {
+					remove_dynamic_modifier = { modifier = CHI_Anhui_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Anhui_Province_Wu_Zhongxin }
+				}
+			}
+			1 = {
+				606 = {
+					remove_dynamic_modifier = { modifier = CHI_Anhui_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Anhui_Province_Zhang_Jingfu }
+				}
+				749 = {
+					remove_dynamic_modifier = { modifier = CHI_Anhui_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Anhui_Province_Zhang_Jingfu }
+				}
+			}
+		}
+	}
+	option = {
+		name = CHI_event.21.a
+	}
+}
+
+# 江苏省省长选举（1948.6.15）
+country_event = {
+	id = CHI_event.22
+	title = CHI_event.22.t
+	desc = CHI_event.22.d
+	picture = GFX_PUM_game_2
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		date = 1948.6.15
+	}
+	immediate = {
+		random_list = {
+			1 = {
+				1620 = {
+					remove_dynamic_modifier = { modifier = CHI_Jiangsu_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Jiangsu_Province_Qian_Changzhao }
+				}
+				1621 = {
+					remove_dynamic_modifier = { modifier = CHI_Jiangsu_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Jiangsu_Province_Qian_Changzhao }
+				}
+			}
+			1 = {
+				1620 = {
+					remove_dynamic_modifier = { modifier = CHI_Jiangsu_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Jiangsu_Province_Yun_Daiying }
+				}
+				1621 = {
+					remove_dynamic_modifier = { modifier = CHI_Jiangsu_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Jiangsu_Province_Yun_Daiying }
+				}
+			}
+		}
+	}
+	option = {
+		name = CHI_event.22.a
+	}
+}
+
+# 上海市省长选举（1948.8.20）
+country_event = {
+	id = CHI_event.23
+	title = CHI_event.23.t
+	desc = CHI_event.23.d
+	picture = GFX_PUM_game_2
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		date = 1948.8.20
+	}
+	immediate = {
+		random_list = {
+			1 = {
+				868 = {
+					remove_dynamic_modifier = { modifier = CHI_Shanghai_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Shanghai_Province_Pan_Hannian }
+				}
+			}
+			1 = {
+				868 = {
+					remove_dynamic_modifier = { modifier = CHI_Shanghai_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Shanghai_Province_Lu_Jingshi }
+				}
+			}
+			1 = {
+				868 = {
+					remove_dynamic_modifier = { modifier = CHI_Shanghai_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Shanghai_Province_Yang_Xingfo }
+				}
+			}
+		}
+	}
+	option = {
+		name = CHI_event.23.a
+	}
+}
+
+# 浙江省省长选举（1948.10.25）
+country_event = {
+	id = CHI_event.24
+	title = CHI_event.24.t
+	desc = CHI_event.24.d
+	picture = GFX_PUM_game_2
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		date = 1948.10.25
+	}
+	immediate = {
+		random_list = {
+			1 = {
+				596 = {
+					remove_dynamic_modifier = { modifier = CHI_Zhejiang_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Zhejiang_Province_Shao_Yuanchong }
+				}
+			}
+			1 = {
+				596 = {
+					remove_dynamic_modifier = { modifier = CHI_Zhejiang_Province_election_undergoing }
+					add_dynamic_modifier = { modifier = CHI_Zhejiang_Province_Chen_Yi }
+				}
+			}
+		}
+	}
+	option = {
+		name = CHI_event.24.a
+	}
+}
+
