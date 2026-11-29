@@ -3222,4 +3222,20 @@ spriteTypes = {
 		name = "GFX_portrait_large_JAP_Suzuki_Mosaburo"
 		texturefile = "gfx/characters/JAP_Suzuki_Mosaburo.png"
 	}
+
+	#CUB_Ramon_Grau_San_Martin
+	spriteType = {
+		name = "GFX_portrait_large_CUB_Ramon_Grau_San_Martin"
+		texturefile = "gfx/characters/CUB_Ramon_Grau_San_Martin.png"
+	}
+	#USR_Emilio_Frugoni
+	spriteType = {
+		name = "GFX_portrait_large_Emilio_Frugoni"
+		texturefile = "gfx/characters/USR_Emilio_Frugoni.png"
+	}
+	#JAM_Norman_Manley
+	spriteType = {
+		name = "GFX_portrait_large_JAM_Norman_Manley"
+		texturefile = "gfx/characters/JAM_Norman_Manley.png"
+	}
 }

@@ -544,6 +544,29 @@ JAP_socialist_econ_path = {
 }
 
 ### South Asia & Oceania ###
+INS_presidential_candidate = {
+	name = INS_PRESIDENTIAL_CANDIDATE
+	group = RULE_GROUP_TNW_RULES_SOUTH_ASIA_OCEANIA
+	default = {
+		name = DEFAULT
+		text = RULE_OPTION_INS_PRESIDENTIAL_CANDIDATE_RANDOM
+		desc = RULE_OPTION_INS_PRESIDENTIAL_CANDIDATE_RANDOM_DESC
+		allow_achievements = yes
+	}
+	option = {
+		name = INS_PRESIDENTIAL_CANDIDATE_SUKARNO
+		text = RULE_OPTION_INS_PRESIDENTIAL_CANDIDATE_SUKARNO
+		desc = RULE_OPTION_INS_PRESIDENTIAL_CANDIDATE_SUKARNO_DESC
+		allow_achievements = yes
+	}
+	option = {
+		name = INS_PRESIDENTIAL_CANDIDATE_YAMIN
+		text = RULE_OPTION_INS_PRESIDENTIAL_CANDIDATE_YAMIN
+		desc = RULE_OPTION_INS_PRESIDENTIAL_CANDIDATE_YAMIN_DESC
+		allow_achievements = yes
+	}
+}
+
 AFG_war = {
 	name = AFG_WAR
 	group = RULE_GROUP_TNW_RULES_SOUTH_ASIA_OCEANIA

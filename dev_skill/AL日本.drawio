@@ -196,7 +196,7 @@
     <mxCell id="JAP_consumer_production_command" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="消费品生产指令" vertex="1">
       <mxGeometry height="60" width="120" x="2040" y="1100" as="geometry" />
     </mxCell>
-    <mxCell id="JAP_report_on_Matsukawa_incident" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="松川事件报告书" vertex="1">
+    <mxCell id="JAP_report_on_Shibukawa_incident" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="涩川事件报告书" vertex="1">
       <mxGeometry height="60" width="120" x="4800" y="0" as="geometry" />
     </mxCell>
     <mxCell id="JAP_worse_than_imagined" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="拆分自卫队武装与警察职责" vertex="1">
@@ -598,7 +598,7 @@
     <mxCell id="edge_98_JAP_consumer_production_command" edge="1" parent="1" source="JAP_combined_manufacturing" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="JAP_consumer_production_command">
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
-    <mxCell id="edge_99_JAP_worse_than_imagined" edge="1" parent="1" source="JAP_report_on_Matsukawa_incident" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="JAP_worse_than_imagined">
+    <mxCell id="edge_99_JAP_worse_than_imagined" edge="1" parent="1" source="JAP_report_on_Shibukawa_incident" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="JAP_worse_than_imagined">
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
     <mxCell id="edge_100_JAP_republic_security_council" edge="1" parent="1" source="JAP_worse_than_imagined" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="JAP_republic_security_council">

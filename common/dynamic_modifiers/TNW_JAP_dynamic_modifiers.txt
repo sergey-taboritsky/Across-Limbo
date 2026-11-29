@@ -1,5 +1,5 @@
 # R33：日本国策树民族精神融合（2026-11-14）
-# 变量由 JAP_event.3 / 国策 JAP_report_on_Matsukawa_incident 归零，
+# 变量由 JAP_event.3 / 国策 JAP_report_on_Shibukawa_incident 归零，
 # 后续国策用 add_to_variable 逐级累加；每日刷新（rulebook:5922-5979）。
 
 JAP_socialist_reconstruction_dm = {

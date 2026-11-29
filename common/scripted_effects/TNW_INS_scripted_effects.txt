@@ -161,6 +161,22 @@ INS_calc_scores_effect = {
 
 # 苏托莫身后：双分数裁决（差距<5 = 军队出面，否则高分者就任）
 INS_succession_verdict_effect = {
+	# R69 路线选择：总统候选人由开局规则锁定（随机档保持原分数裁决；
+	# 分差<=5 的军队接管/内战不作为规则选项对外展示，仍隐藏在随机档中）
+	if = {
+		limit = {
+			has_game_rule = { rule = INS_presidential_candidate option = INS_PRESIDENTIAL_CANDIDATE_SUKARNO }
+		}
+		set_variable = { INS_sukarno_score = 100 }
+		set_variable = { INS_yamin_score = 0 }
+	}
+	else_if = {
+		limit = {
+			has_game_rule = { rule = INS_presidential_candidate option = INS_PRESIDENTIAL_CANDIDATE_YAMIN }
+		}
+		set_variable = { INS_sukarno_score = 0 }
+		set_variable = { INS_yamin_score = 100 }
+	}
 	set_temp_variable = { INS_score_gap = INS_sukarno_score }
 	subtract_from_variable = { var = INS_score_gap value = INS_yamin_score }
 	if = {

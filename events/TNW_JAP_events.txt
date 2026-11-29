@@ -724,7 +724,20 @@ country_event = {
 		has_country_flag = JAP_reconstruction_success_flag
 	}
 	immediate = {
+		# R69 路线选择：成功档强制 AI 兑现改造成功（选对线之外，1951 审查也由规则保证）
 		if = {
+			limit = {
+				is_ai = yes
+				has_game_rule = { rule = JAP_path option = JAP_PATH_BISSON_SUCCESS }
+				has_country_flag = JAP_yamakawa_econ_flag
+			}
+			set_country_flag = JAP_experiment_success_flag
+			subtract_from_variable = { var = JAP_ruins_level_var value = 2 }
+			clamp_variable = { var = JAP_ruins_level_var min = 0 max = 8 }
+			country_event = { id = JAP_event.200 days = 5 }
+			add_stability = 0.05
+		}
+		else_if = {
 			limit = {
 				has_country_flag = JAP_yamakawa_econ_flag
 				has_country_flag = JAP_metropolitan_renovation_done_flag
@@ -1091,9 +1104,8 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = JAP_event.306.a
-		# R48：松川/三鹰事件后解锁一阶段军事树
-		set_country_flag = JAP_Matsukawa_incident_flag
-		mark_focus_tree_layout_dirty = yes
+		# R72：启动器已挪到涩川事件 408；此处只保留接线
+		country_event = { id = JAP_event.408 days = 20 }
 	}
 }
 
@@ -1155,5 +1167,200 @@ country_event = {
 		subtract_from_variable = { var = JAP_ruins_level_var value = 1 }
 		clamp_variable = { var = JAP_ruins_level_var min = 0 max = 8 }
 		activate_mission = JAP_Uno_28days_mission
+	}
+}
+
+
+# ===== R70: docx 事件文本(1)_102727 新增治安·涉鲜·国铁后续线（400-412）=====
+country_event = {
+	id = JAP_event.400
+	title = JAP_event.400.t
+	desc = JAP_event.400.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		tag = JAP
+		date = 1948.8.1
+	}
+	option = {
+		name = JAP_event.400.a
+		country_event = { id = JAP_event.401 days = 2 }
+	}
+}
+
+country_event = {
+	id = JAP_event.401
+	title = JAP_event.401.t
+	desc = JAP_event.401.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_event.401.a
+		country_event = { id = JAP_event.402 days = 5 }
+	}
+	option = {
+		name = JAP_event.401.b
+		country_event = { id = JAP_event.402 days = 5 }
+	}
+}
+
+country_event = {
+	id = JAP_event.402
+	title = JAP_event.402.t
+	desc = JAP_event.402.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_event.402.a
+		country_event = { id = JAP_event.403 days = 7 }
+	}
+	option = {
+		name = JAP_event.402.b
+		country_event = { id = JAP_event.403 days = 7 }
+	}
+}
+
+country_event = {
+	id = JAP_event.403
+	title = JAP_event.403.t
+	desc = JAP_event.403.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_event.403.a
+		country_event = { id = JAP_event.404 days = 1 }
+	}
+}
+
+country_event = {
+	id = JAP_event.404
+	title = JAP_event.404.t
+	desc = JAP_event.404.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_event.404.a
+		set_country_flag = JAP_buken_sejin_ignored_flag
+		country_event = { id = JAP_event.405 days = 15 }
+	}
+	option = {
+		name = JAP_event.404.b
+		country_event = { id = JAP_event.405 days = 15 }
+	}
+	option = {
+		name = JAP_event.404.c
+		country_event = { id = JAP_event.405 days = 15 }
+	}
+}
+
+country_event = {
+	id = JAP_event.405
+	title = JAP_event.405.t
+	desc = JAP_event.405.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_event.405.a
+		if = {
+			limit = { has_country_flag = JAP_buken_sejin_ignored_flag }
+			random_list = {
+				70 = { country_event = { id = JAP_event.406 days = 3 } }
+				30 = { country_event = { id = JAP_event.407 days = 3 } }
+			}
+		}
+		else = {
+			random_list = {
+				40 = { country_event = { id = JAP_event.406 days = 3 } }
+				60 = { country_event = { id = JAP_event.407 days = 3 } }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = JAP_event.406
+	title = JAP_event.406.t
+	desc = JAP_event.406.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_event.406.a
+	}
+}
+
+country_event = {
+	id = JAP_event.407
+	title = JAP_event.407.t
+	desc = JAP_event.407.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_event.407.a
+	}
+}
+
+country_event = {
+	id = JAP_event.408
+	title = JAP_event.408.t
+	desc = JAP_event.408.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_event.408.a
+		# R72：涩川事件本身作为一阶段军事树 + 涩川报告书国策的启动器
+		set_country_flag = JAP_Shibukawa_incident_flag
+		mark_focus_tree_layout_dirty = yes
+		country_event = { id = JAP_event.409 days = 2 }
+	}
+}
+
+country_event = {
+	id = JAP_event.409
+	title = JAP_event.409.t
+	desc = JAP_event.409.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_event.409.a
+		country_event = { id = JAP_event.410 days = 5 }
+	}
+}
+
+country_event = {
+	id = JAP_event.410
+	title = JAP_event.410.t
+	desc = JAP_event.410.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = CLOSE
+		country_event = { id = JAP_event.411 days = 3 }
+	}
+}
+
+country_event = {
+	id = JAP_event.411
+	title = JAP_event.411.t
+	desc = JAP_event.411.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_event.411.a
+		country_event = { id = JAP_event.412 days = 7 }
+	}
+}
+
+country_event = {
+	id = JAP_event.412
+	title = JAP_event.412.t
+	desc = JAP_event.412.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_event.412.a
+	}
+	option = {
+		name = JAP_event.412.b
 	}
 }
