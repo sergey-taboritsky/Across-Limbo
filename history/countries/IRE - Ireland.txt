@@ -16,8 +16,8 @@ set_politics = {
 }
 set_popularities = {
 	syndicalism = 12
-	socialism = 15
-	Social_democracy = 49
+	socialism = 49
+	Social_democracy = 15
 	Authoritarianism = 24
 }
 
