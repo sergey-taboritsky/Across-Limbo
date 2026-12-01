@@ -11,6 +11,12 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				stability_factor = 0.15
+				political_power_factor = 0.1
+				consumer_goods_expected_value = -0.05
+				army_org_factor = 0.05
+				drift_defence_factor = 0.1
+				improve_relations_maintain_cost_factor = -0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -21,6 +27,12 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				improve_relations_maintain_cost_factor = -0.1
+				drift_defence_factor = -0.1
+				subversive_activites_upkeep = -0.05
+				war_support_factor = -0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -34,6 +46,13 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.05
+				war_support_factor = 0.1
+				conscription_factor = 0.05
+				army_org_factor = 0.05
+				subversive_activites_upkeep = -0.05
+				agency_upgrade_time = -0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -44,6 +63,12 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				political_power_factor = 0.2
+				stability_factor = -0.05
+				war_support_factor = 0.1
+				drift_defence_factor = 0.1
+				subversive_activites_upkeep = -0.1
+				production_speed_arms_factory_factor = 0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -54,6 +79,13 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				stability_factor = 0.1
+				consumer_goods_expected_value = -0.1
+				army_org_factor = 0.1
+				army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.05
+				conscription_factor = 0.05
+				political_power_factor = -0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -64,6 +96,202 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.15
+				consumer_goods_expected_value = -0.1
+				production_factory_efficiency_gain_factor = 0.05
+				production_speed_arms_factory_factor = 0.1
+				army_core_defence_factor = 0.1
+				drift_defence_factor = 0.15
+				subversive_activites_upkeep = -0.05
+			}
+			cancel_if_invalid = no
+		}
+		absolute_monarchy = {
+			#专制君主国
+			available = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.25
+				stability_factor = -0.05
+				war_support_factor = 0.05
+				conscription_factor = 0.1
+				drift_defence_factor = 0.2
+				subversive_activites_upkeep = 0.1
+				army_org_factor = 0.1
+				improve_relations_maintain_cost_factor = -0.05
+			}
+			cancel_if_invalid = no
+		}
+		theocratic_state = {
+			#神权国度
+			available = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.2
+				war_support_factor = 0.15
+				drift_defence_factor = 0.25
+				political_power_factor = 0.05
+				consumer_goods_expected_value = 0.1
+				subversive_activites_upkeep = 0.05
+				agency_upgrade_time = 0.1
+				operative_slot = 1
+			}
+			cancel_if_invalid = no
+		}
+		workers_republic = {
+			#工人共和国
+			available = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.1
+				consumer_goods_expected_value = -0.15
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_start_efficiency_factor = 0.1
+				production_speed_arms_factory_factor = 0.15
+				army_core_attack_factor = 0.1
+				conscription_factor = 0.05
+			}
+			cancel_if_invalid = no
+		}
+		semi_presidential_republic = {
+			#半总统制共和国
+			available = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				drift_defence_factor = 0.05
+				subversive_activites_upkeep = -0.05
+				improve_relations_maintain_cost_factor = -0.1
+				army_org_factor = 0.05
+				agency_upgrade_time = -0.05
+			}
+			cancel_if_invalid = no
+		}
+		nationalist_populist_republic = {
+			#民族民粹主义共和国
+			available = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.25
+				political_power_factor = 0.1
+				stability_factor = -0.1
+				conscription_factor = 0.15
+				army_core_attack_factor = 0.15
+				army_org_factor = 0.05
+				drift_defence_factor = 0.1
+				subversive_activites_upkeep = 0.05
+			}
+			cancel_if_invalid = no
+		}
+		provisional_government = {
+			#临时政府
+			available = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.1
+				stability_factor = -0.2
+				war_support_factor = -0.05
+				consumer_goods_expected_value = 0.15
+				conscription_factor = -0.05
+				production_factory_efficiency_gain_factor = -0.1
+				army_org_factor = -0.15
+				subversive_activites_upkeep = 0.15
+				improve_relations_maintain_cost_factor = 0.1
+			}
+			cancel_if_invalid = no
+		}
+		revolutionary_front = {
+			#革命阵线
+			available = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.2
+				political_power_factor = 0.15
+				stability_factor = -0.05
+				conscription_factor = 0.2
+				army_core_attack_factor = 0.2
+				army_core_defence_factor = 0.05
+				army_org_factor = 0.1
+				production_factory_efficiency_gain_factor = -0.05
+				consumer_goods_expected_value = 0.05
+			}
+			cancel_if_invalid = no
+		}
+		military_dictatorship = {
+			#军事独裁政体
+			available = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.2
+				stability_factor = 0.05
+				war_support_factor = 0.1
+				conscription_factor = 0.1
+				army_org_factor = 0.2
+				army_core_defence_factor = 0.1
+				drift_defence_factor = 0.15
+				subversive_activites_upkeep = 0.05
+				production_factory_efficiency_gain_factor = -0.05
+				operative_slot = 1
+			}
+			cancel_if_invalid = no
+		}
+		nationalist_dictatorship = {
+			#民族主义独裁政体
+			available = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				war_support_factor = 0.2
+				conscription_factor = 0.15
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+				army_org_factor = 0.15
+				drift_defence_factor = 0.2
+				subversive_activites_upkeep = 0.1
+				agency_upgrade_time = -0.05
+			}
+			cancel_if_invalid = no
+		}
+		integralist_monarchy = {
+			#整体民族主义君主制
+			available = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.2
+				stability_factor = 0.15
+				war_support_factor = 0.2
+				conscription_factor = 0.2
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+				army_org_factor = 0.2
+				drift_defence_factor = 0.25
+				subversive_activites_upkeep = 0.1
+				operative_slot = 2
 			}
 			cancel_if_invalid = no
 		}
@@ -79,6 +307,13 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_start_efficiency_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_arms_factory_factor = -0.05
+				consumer_goods_expected_value = 0.1
+				political_power_factor = 0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -89,6 +324,14 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_max_efficiency_factor = 0.15
+				production_speed_arms_factory_factor = 0.25
+				production_speed_industrial_complex_factor = -0.1
+				production_speed_buildings_factor = 0.05
+				consumer_goods_expected_value = -0.15
+				political_power_factor = 0.1
+				stability_factor = -0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -99,6 +342,14 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_start_efficiency_factor = 0.05
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.05
+				consumer_goods_expected_value = -0.1
+				stability_factor = 0.1
+				political_power_factor = 0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -109,6 +360,14 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				consumer_goods_expected_value = -0.2
+				production_factory_efficiency_gain_factor = -0.05
+				production_factory_max_efficiency_factor = -0.1
+				production_speed_buildings_factor = -0.1
+				production_speed_arms_factory_factor = -0.15
+				conscription_factor = -0.05
+				stability_factor = -0.1
+				army_org_factor = -0.1
 			}
 			cancel_if_invalid = no
 		}
@@ -119,6 +378,14 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_speed_buildings_factor = 0.15
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.1
+				consumer_goods_expected_value = 0.05
+				political_power_factor = 0.1
+				stability_factor = 0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -132,6 +399,14 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				production_factory_efficiency_gain_factor = -0.1
+				production_factory_start_efficiency_factor = -0.05
+				production_speed_buildings_factor = 0.05
+				production_speed_arms_factory_factor = 0.1
+				consumer_goods_expected_value = 0.15
+				political_power_factor = -0.1
+				stability_factor = -0.1
+				improve_relations_maintain_cost_factor = -0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -145,6 +420,15 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_speed_buildings_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_arms_factory_factor = 0.1
+				consumer_goods_expected_value = -0.05
+				stability_factor = 0.15
+				political_power_factor = 0.05
+				war_support_factor = 0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -160,6 +444,13 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.1
+				conscription_factor = 0.05
+				army_core_defence_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+				drift_defence_factor = 0.1
+				subversive_activites_upkeep = -0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -173,6 +464,14 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				political_power_factor = -0.05
+				stability_factor = -0.1
+				conscription_factor = 0.05
+				army_core_defence_factor = -0.05
+				production_speed_buildings_factor = 0.05
+				consumer_goods_expected_value = 0.05
+				improve_relations_maintain_cost_factor = 0.05
+				drift_defence_factor = -0.1
 			}
 			cancel_if_invalid = no
 		}
@@ -183,6 +482,14 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.05
+				conscription_factor = 0.1
+				army_core_defence_factor = 0.05
+				army_core_attack_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				drift_defence_factor = -0.05
+				subversive_activites_upkeep = -0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -193,6 +500,14 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				political_power_factor = -0.1
+				stability_factor = 0.05
+				conscription_factor = 0.1
+				army_core_attack_factor = -0.05
+				army_core_defence_factor = -0.05
+				improve_relations_maintain_cost_factor = 0.15
+				subversive_activites_upkeep = 0.05
+				agency_upgrade_time = 0.05
 			}
 			cancel_if_invalid = no
 		}
@@ -203,6 +518,14 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				political_power_factor = 0.05
+				stability_factor = -0.1
+				conscription_factor = 0.15
+				army_core_defence_factor = 0.15
+				army_org_factor = 0.1
+				production_factory_efficiency_gain_factor = -0.1
+				production_speed_buildings_factor = -0.1
+				consumer_goods_expected_value = 0.1
 			}
 			cancel_if_invalid = no
 		}
@@ -213,6 +536,16 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
+				political_power_factor = -0.25
+				stability_factor = -0.25
+				war_support_factor = -0.15
+				conscription_factor = -0.1
+				production_factory_efficiency_gain_factor = -0.15
+				production_speed_buildings_factor = -0.2
+				army_core_defence_factor = -0.2
+				army_org_factor = -0.2
+				subversive_activites_upkeep = 0.2
+				consumer_goods_expected_value = 0.1
 			}
 			cancel_if_invalid = no
 		}
