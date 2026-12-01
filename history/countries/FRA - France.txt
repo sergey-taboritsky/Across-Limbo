@@ -108,6 +108,14 @@ recruit_character = FRA_Roger_Ginsburger
 recruit_character = FRA_Henri_Rol_Tanguy
 recruit_character = FRA_Charles_Tillon
 recruit_character = FRA_Martial_Henri_Valin
+recruit_character = FRA_Andre_Marty
+recruit_character = FRA_Auguste_Lecoeur
+recruit_character = FRA_Leon_Mauvais
+recruit_character = FRA_Pierre_Villon
+recruit_character = FRA_Lucie_Aubrac
+recruit_character = FRA_Raymond_Aubrac
+recruit_character = FRA_Alain_Savary
+recruit_character = FRA_Raymond_Guyot
 
 add_ideas = {
 	soviet_republic

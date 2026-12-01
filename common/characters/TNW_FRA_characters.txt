@@ -566,5 +566,125 @@ characters = {
 				FRA_Coriolanus
 			}
 		}
+	#安德烈·马蒂
+	FRA_Andre_Marty = {
+		name = FRA_Andre_Marty
+		corps_commander = {
+			desc = FRA_Andre_Marty_desc
+			traits = {
+			}
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+
+	#奥古斯特·勒克尔
+	FRA_Auguste_Lecoeur = {
+		name = FRA_Auguste_Lecoeur
+		corps_commander = {
+			desc = FRA_Auguste_Lecoeur_desc
+			traits = {
+			}
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+
+	#莱昂·莫沃
+	FRA_Leon_Mauvais = {
+		name = FRA_Leon_Mauvais
+		corps_commander = {
+			desc = FRA_Leon_Mauvais_desc
+			traits = {
+			}
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+
+	#皮埃尔·维永
+	FRA_Pierre_Villon = {
+		name = FRA_Pierre_Villon
+		corps_commander = {
+			desc = FRA_Pierre_Villon_desc
+			traits = {
+			}
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+
+	#露西·奥布拉克
+	FRA_Lucie_Aubrac = {
+		name = FRA_Lucie_Aubrac
+		corps_commander = {
+			desc = FRA_Lucie_Aubrac_desc
+			traits = {
+			}
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+
+	#雷蒙·奥布拉克
+	FRA_Raymond_Aubrac = {
+		name = FRA_Raymond_Aubrac
+		corps_commander = {
+			desc = FRA_Raymond_Aubrac_desc
+			traits = {
+			}
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+
+	#阿兰·萨瓦里
+	FRA_Alain_Savary = {
+		name = FRA_Alain_Savary
+		corps_commander = {
+			desc = FRA_Alain_Savary_desc
+			traits = {
+			}
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+
+	#雷蒙·居约
+	FRA_Raymond_Guyot = {
+		name = FRA_Raymond_Guyot
+		corps_commander = {
+			desc = FRA_Raymond_Guyot_desc
+			traits = {
+			}
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+
 	}
 }
