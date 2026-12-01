@@ -119,6 +119,14 @@ add_ideas = {
 	FRA_Home_of_the_Revolution
 	FRA_Growing_demographic_problems
 	FRA_Legacy_of_Levose_Cachin
+	FRA_Victorious_Avenger
+	FRA_National_Guard
+	FRA_West_African_Autonomy_Question
+	FRA_Committee_Hegemony
+	FRA_Collective_Discussion_Unified_Action
+	FRA_Union_Schism
+	FRA_Festering_Sore
+	FRA_Communal_Integrity
 
 	#cabinet
 	FRA_Albert_Treint_hog
@@ -131,3 +139,7 @@ add_ideas = {
 	FRA_Charles_Tillon_navy_chief
 	FRA_Martial_Henri_Valin_air_chief
 }
+# R76: 开局动态修正
+add_dynamic_modifier = { modifier = FRA_democratic_centralism_dm }
+add_dynamic_modifier = { modifier = FRA_peoples_army_dm }
+add_dynamic_modifier = { modifier = FRA_planned_economy_dm }

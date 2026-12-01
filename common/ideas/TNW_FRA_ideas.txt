@@ -51,5 +51,73 @@ ideas = {
 				communist_drift = 0.01
 			}
 		}
+		#公社廉洁原则
+		FRA_Communal_Integrity = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+		#胜利的复仇者
+		FRA_Victorious_Avenger = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {}
+		}
+		#国民自卫军
+		FRA_National_Guard = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {}
+		}
+		#西非自治难题
+		FRA_West_African_Autonomy_Question = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {}
+		}
+		#委员会霸权
+		FRA_Committee_Hegemony = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {}
+		}
+		#集中讨论-一致行动
+		FRA_Collective_Discussion_Unified_Action = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {}
+		}
+		#工会分裂
+		FRA_Union_Schism = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {}
+		}
+		#癣疖之疾
+		FRA_Festering_Sore = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {}
+		}
 	}
 }

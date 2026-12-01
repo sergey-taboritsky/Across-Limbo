@@ -1,0 +1,30 @@
+# R76: 法国开局动态修正（静态值，提示框直接显示）
+# 注释中的设定依据见 AL法国初步设定_1948开局_2026-11-29.md §11-§14
+
+FRA_democratic_centralism_dm = {
+	icon = GFX_idea_generic_army_war_college
+	enable = { always = yes }
+	political_power_factor = 0.10
+	stability_factor = 0.05
+	drift_defence_factor = 0.10
+	resistance_growth = -0.05
+}
+
+FRA_peoples_army_dm = {
+	icon = GFX_idea_generic_army_war_college
+	enable = { always = yes }
+	army_attack_factor = 0.05
+	army_defence_factor = 0.05
+	army_org_factor = 0.05
+	army_morale_factor = 0.05
+	training_time_army_factor = -0.05
+}
+
+FRA_planned_economy_dm = {
+	icon = GFX_idea_generic_production_bonus
+	enable = { always = yes }
+	industrial_capacity_factory = 0.10
+	production_speed_buildings_factor = 0.05
+	research_speed_factor = 0.05
+	consumer_goods_factor = -0.05
+}
