@@ -86,8 +86,8 @@ set_popularities = {
 
 add_ideas = {
 	parliamentary_republic
-	free_market_economy
-	united_federation
+	oligarchic_market_economy
+	city_state
 
 	MAL_Li_Zhendian_hog
 

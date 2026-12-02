@@ -47,6 +47,9 @@ set_autonomy = {
 }
 
 add_ideas = {
+	constitutional_monarchy
+	corporatist_economy
+	unitary_state
 	EGY_chained_constitution
 	EGY_Suez_catastrophe
 	EGY_world_falling_apart

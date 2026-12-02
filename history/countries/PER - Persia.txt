@@ -41,6 +41,9 @@ set_popularities = {
 }
 
 add_ideas = {
+	theocratic_state
+	oligarchic_market_economy
+	unitary_state
 	moscow_aligned_nation
 }
 

@@ -523,6 +523,11 @@ JAP_Uno_debate_category = {
 					check_variable = { var = JAP_uno_debate_intensity_var value = 50 compare = greater_than_or_equals }
 				}
 				set_country_flag = JAP_Uno_route_planned_economy_flag
+				# R84 宇野结局经济体制切换
+				swap_ideas = {
+					remove_idea = market_socialist_economy
+					add_idea = planned_market_economy
+				}
 				custom_effect_tooltip = JAP_Uno_route_planned_economy_tt
 			complete_national_focus = JAP_Uno_debate_28_days
 			complete_national_focus = JAP_Uno_koza_school_return
@@ -532,6 +537,11 @@ JAP_Uno_debate_category = {
 					check_variable = { var = JAP_uno_debate_stance_var value = 50 compare = less_than }
 				}
 				set_country_flag = JAP_Uno_route_korouha_flag
+				# R84 宇野结局经济体制切换
+				swap_ideas = {
+					remove_idea = market_socialist_economy
+					add_idea = planned_market_economy
+				}
 				custom_effect_tooltip = JAP_Uno_route_korouha_tt
 			complete_national_focus = JAP_Uno_debate_28_days
 			complete_national_focus = JAP_Uno_korouha_economics_continued
@@ -541,6 +551,11 @@ JAP_Uno_debate_category = {
 					check_variable = { var = JAP_uno_debate_intensity_var value = 50 compare = greater_than_or_equals }
 				}
 				set_country_flag = JAP_Uno_route_cybernetics_flag
+				# R84 宇野结局经济体制切换
+				swap_ideas = {
+					remove_idea = market_socialist_economy
+					add_idea = command_economy
+				}
 				custom_effect_tooltip = JAP_Uno_route_cybernetics_tt
 			complete_national_focus = JAP_Uno_debate_28_days
 			complete_national_focus = JAP_Uno_mathematical_marxist_economics

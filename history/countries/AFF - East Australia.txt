@@ -36,3 +36,8 @@ set_oob = "AFF_1948"
 		type = civil_war
 	}
 
+add_ideas = {
+	parliamentary_republic
+	free_market_economy
+	united_federation
+}

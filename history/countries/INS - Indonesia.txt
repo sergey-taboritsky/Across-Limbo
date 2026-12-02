@@ -68,6 +68,9 @@ recruit_character = INS_Adolf_Lembong
 recruit_character = INS_D_I_Panjaitan
 
 add_ideas = {
+	nationalist_dictatorship
+	oligarchic_market_economy
+	unitary_state
 	INS_Republik_yang_Belum_Selesai
 	INS_Mata_dari_Seberang
 	INS_Oposisi_Berkepala_Tiga

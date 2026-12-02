@@ -19,6 +19,9 @@ set_technology = {
 
 
 add_ideas = {
+	nationalist_dictatorship
+	corporatist_economy
+	unitary_state
 	moscow_aligned_nation
 }
 

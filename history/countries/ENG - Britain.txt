@@ -64,8 +64,8 @@ set_country_flag = has_second_leader_flag
 set_country_flag = TNW_ENG_Labour_Chair_Diana_Mitford_flag
 
 add_ideas = {
-	presidental_republic
-	mosleyism_economy
+	workers_republic
+	controlled_economy
 	unitary_state
 	socialist_leaning
 

@@ -53,6 +53,9 @@ add_to_faction = PRE
 
 
 add_ideas = {
+	nationalist_populist_republic
+	oligarchic_market_economy
+	unitary_state
 	moscow_aligned_nation
 
 	RUS_Aleksandr_Dikgof_Derental_hog

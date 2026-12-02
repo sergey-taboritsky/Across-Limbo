@@ -1,0 +1,9 @@
+﻿l_simp_chinese:
+ feudal_manor: "封建庄园"
+ feudal_manor_desc: "以地主庄园为基本生产与治理单位的封建经济形态。"
+ village_commune_economy: "村社经济"
+ village_commune_economy_desc: "以村社共同占有土地与互助协作为基础的经济形态。"
+ no_economic_activity: "无经济活动"
+ no_economic_activity_desc: "生产与交换几近停滞、社会依靠存量与外援维持的状态。"
+ military_controlled_economy: "军队掌控经济"
+ military_controlled_economy_desc: "军队直接接管生产计划、资源调配与企业管理的经济体制。"

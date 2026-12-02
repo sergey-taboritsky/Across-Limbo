@@ -26,6 +26,9 @@ set_popularities = {
 }
 
 add_ideas = {
+	workers_republic
+	command_economy
+	unitary_state
 	phalanstere_aligned_nation
 	#DDR_Fragile_peace
 	#DDR_Route_battles

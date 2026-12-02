@@ -120,7 +120,7 @@ recruit_character = FRA_Raymond_Guyot
 add_ideas = {
 	soviet_republic
 	planned_market_economy
-	united_federation
+	unitary_state
 	socialist_leaning
 
 	phalanstere_aligned_nation

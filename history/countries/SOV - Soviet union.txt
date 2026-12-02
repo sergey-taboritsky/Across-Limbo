@@ -589,6 +589,9 @@ set_war_support = 0.3
 set_country_flag = SOV_TEST_REMOVE_VANILLA_ADVISORS_flag
 
 add_ideas = {	
+	soviet_republic
+	command_economy
+	union_states
 	RUS_birthplace_revolution
 	RUS_chenxiang_maodun
 	RUS_zongjiao_wenti

@@ -44,6 +44,9 @@ set_popularities = {
 }
 
 add_ideas = {
+	absolute_monarchy
+	oligarchic_market_economy
+	unitary_state
 	TNW_IRQ_tribalism_culture
 	TNW_IRQ_strong_ottoman_influence
 }

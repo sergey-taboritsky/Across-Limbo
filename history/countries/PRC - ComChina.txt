@@ -43,6 +43,9 @@ set_popularities = {
 }
 
 add_ideas = {
+	provisional_government
+	controlled_economy
+	military_district
 	closed_economy
 	service_by_requirement
 	partial_economic_mobilisation

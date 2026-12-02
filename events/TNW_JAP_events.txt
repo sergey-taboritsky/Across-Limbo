@@ -9,6 +9,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = JAP_event.3.a
+		# R84 远东委员会成立：军管下的自由市场 → 市场社会主义＋单一制
+		swap_ideas = {
+			remove_idea = free_market_economy
+			add_idea = market_socialist_economy
+		}
+		swap_ideas = {
+			remove_idea = military_district
+			add_idea = unitary_state
+		}
 		set_politics = {
 			ruling_party = syndicalism
 			elections_allowed = no

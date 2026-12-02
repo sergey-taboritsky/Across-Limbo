@@ -52,6 +52,9 @@ recruit_character = GRE_Regency_Council
 recruit_character = GRE_Georgios_Siantos
 
 add_ideas = {
+	workers_republic
+	market_socialist_economy
+	unitary_state
 	phalanstere_aligned_nation
 	GRE_Proud_winner
 	GRE_Industrial_Despair

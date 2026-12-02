@@ -453,6 +453,11 @@
 				popularity = 0.05
 			}
 			# 正式定名 + 开放选举
+			# R84 宪法完成、日本人民共和国定名：军管领地 → 工人共和国
+			swap_ideas = {
+				remove_idea = military_territory
+				add_idea = workers_republic
+			}
 			set_cosmetic_tag = JAP_peoples_republic
 			set_politics = {
 				ruling_party = Authoritarianism

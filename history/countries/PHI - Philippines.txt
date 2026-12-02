@@ -25,6 +25,9 @@ recruit_character = PHI_pelagio_cruz
 recruit_character = PHI_jesus_lava
 
 add_ideas = {
+	workers_republic
+	market_socialist_economy
+	unitary_state
 	phalanstere_aligned_nation
 }
 

@@ -43,6 +43,9 @@ recruit_character = SYR_Sami_al_Hinnawi
 recruit_character = SYR_Adib_Shishakli
 
 add_ideas = {
+	absolute_monarchy
+	oligarchic_market_economy
+	unitary_state
 	SYR_german_dependence
 	SYR_pipeline_corridor
 	SYR_mountain_autonomy

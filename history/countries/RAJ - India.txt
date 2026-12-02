@@ -60,3 +60,9 @@ set_popularities = {
 	Absolutism = 6
 	Nationalism = 13
 }
+
+add_ideas = {
+	presidental_republic
+	oligarchic_market_economy
+	united_federation
+}

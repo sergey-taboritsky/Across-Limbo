@@ -38,6 +38,9 @@ recruit_character = WGR_Erwin_Rommel
 recruit_character = WGR_Erich_von_Manstein
 recruit_character = WGR_Gerd_von_Rundstedt
 add_ideas = {
+	semi_presidential_republic
+	social_market_economy
+	united_federation
 	moscow_aligned_nation
 	WGR_Fragile_peace
 	WGR_Bavarian_independence_crisis

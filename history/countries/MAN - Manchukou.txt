@@ -36,3 +36,9 @@ set_popularities = {
 add_ideas ={
 	moscow_aligned_nation
 }
+
+add_ideas = {
+	military_territory
+	controlled_economy
+	military_district
+}
