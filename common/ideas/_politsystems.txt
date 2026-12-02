@@ -297,7 +297,7 @@ ideas = {
 		}
 	}
 	economy_system = {
-		#工业化等级 
+		#经济体制 
 		law = yes
 		use_list_view = yes
 		free_market_economy = {
