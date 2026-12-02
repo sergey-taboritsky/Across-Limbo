@@ -3238,4 +3238,10 @@ spriteTypes = {
 		name = "GFX_portrait_large_JAM_Norman_Manley"
 		texturefile = "gfx/characters/JAM_Norman_Manley.png"
 	}
+	#阿根廷
+	#佩德罗·巴勃罗·拉米雷斯
+	spriteType = {
+		name = "GFX_portrait_large_Pedro_Pablo_Ramirez"
+		texturefile = "gfx/characters/ARG_Pedro_Pablo_Ramirez.png"
+	}
 }
