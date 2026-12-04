@@ -275,6 +275,11 @@ characters = {
 	#绀野与次郎（军事局派）
 	JAP_Konno_Yojuro = {
 		name = JAP_Konno_Yojuro
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_JAP_Konno_Yojuro
+			}
+		}
 		desc = JAP_Konno_Yojuro_desc
 		role = field_marshal
 		skill = 2
@@ -286,6 +291,11 @@ characters = {
 	#细谷松太（产别派）
 	JAP_Hosoya_Matsuta = {
 		name = JAP_Hosoya_Matsuta
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_JAP_Hosoya_Matsuta
+			}
+		}
 		desc = JAP_Hosoya_Matsuta_desc
 		role = general
 		skill = 2
@@ -297,6 +307,11 @@ characters = {
 	#市川诚（产别派）
 	JAP_Ichikawa_Makoto = {
 		name = JAP_Ichikawa_Makoto
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_JAP_Ichikawa_Makoto
+			}
+		}
 		desc = JAP_Ichikawa_Makoto_desc
 		role = general
 		skill = 2
@@ -324,6 +339,11 @@ characters = {
 	#椎野悦朗（产别派）
 	JAP_Shiino_Etsuro = {
 		name = JAP_Shiino_Etsuro
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_JAP_Shiino_Etsuro
+			}
+		}
 		desc = JAP_Shiino_Etsuro_desc
 		role = general
 		skill = 2
@@ -381,6 +401,11 @@ characters = {
 	#前田光繁（中式指导）
 	JAP_Maeda_Mitsufusa = {
 		name = JAP_Maeda_Mitsufusa
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_JAP_Maeda_Mitsufusa
+			}
+		}
 		desc = JAP_Maeda_Mitsufusa_desc
 	}
 	#小林武夫（中式指导）
@@ -390,6 +415,11 @@ characters = {
 	#坂口喜一郎（桅杆派）
 	JAP_Sakaguchi_Kiichiro = {
 		name = JAP_Sakaguchi_Kiichiro
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_JAP_Sakaguchi_Kiichiro
+			}
+		}
 		desc = JAP_Sakaguchi_Kiichiro_desc
 		role = admiral
 		skill = 3
@@ -410,6 +440,11 @@ characters = {
 	#宮内謙吉（桅杆派）
 	JAP_Miyauchi_Kenkichi = {
 		name = JAP_Miyauchi_Kenkichi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_JAP_Miyauchi_Kenkichi
+			}
+		}
 	}
 	#久保田英一（转向派）
 	JAP_Kubota_Eiichi = {

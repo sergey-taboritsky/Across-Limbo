@@ -147,6 +147,27 @@ add_ideas = {
 	FRA_Charles_Tillon_navy_chief
 	FRA_Martial_Henri_Valin_air_chief
 }
+# R91 党内六派权力／行动力／月度恢复值（行动力初值=权力；两主流派系权力上调至 55/52）
+set_variable = { FRA_faction_lhumanite_power_var = 55 }
+set_variable = { FRA_faction_lhumanite_action_var = 55 }
+set_variable = { FRA_faction_lhumanite_recover_var = 5 }
+set_variable = { FRA_faction_new_program_power_var = 52 }
+set_variable = { FRA_faction_new_program_action_var = 52 }
+set_variable = { FRA_faction_new_program_recover_var = 5 }
+set_variable = { FRA_faction_mobilisation_power_var = 18 }
+set_variable = { FRA_faction_mobilisation_action_var = 18 }
+set_variable = { FRA_faction_mobilisation_recover_var = 3 }
+set_variable = { FRA_faction_municipal_power_var = 12 }
+set_variable = { FRA_faction_municipal_action_var = 12 }
+set_variable = { FRA_faction_municipal_recover_var = 2 }
+set_variable = { FRA_faction_migrant_power_var = 10 }
+set_variable = { FRA_faction_migrant_action_var = 10 }
+set_variable = { FRA_faction_migrant_recover_var = 2 }
+set_variable = { FRA_faction_union_council_power_var = 18 }
+set_variable = { FRA_faction_union_council_action_var = 18 }
+set_variable = { FRA_faction_union_council_recover_var = 3 }
+set_variable = { FRA_democratic_centralism_ideology_resist_var = 0.10 }
+
 # R76: 开局动态修正
 add_dynamic_modifier = { modifier = FRA_democratic_centralism_dm }
 add_dynamic_modifier = { modifier = FRA_peoples_army_dm }

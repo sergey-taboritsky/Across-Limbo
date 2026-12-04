@@ -1,0 +1,223 @@
+FRA_party_faction_decision_category = {
+	FRA_party_faction_union_council_control_cgtu = {
+		icon = GFX_decision_generic_factory
+		days_re_enable = 30
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				check_variable = { var = FRA_faction_union_council_action_var value = 8 compare = greater_than_or_equals }
+				check_variable = { var = FRA_faction_lhumanite_action_var value = 5 compare = greater_than_or_equals }
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = FRA_party_faction_union_council_control_cgtu_tt
+			add_popularity = { ideology = syndicalism popularity = -0.005 }
+			add_popularity = { ideology = communist popularity = 0.005 }
+			hidden_effect = {
+				subtract_from_variable = { var = FRA_faction_union_council_action_var value = 8 }
+				if = {
+					limit = { check_variable = { FRA_faction_union_council_action_var < 0 } }
+					set_variable = { FRA_faction_union_council_action_var = 0 }
+				}
+				subtract_from_variable = { var = FRA_faction_lhumanite_action_var value = 5 }
+				if = {
+					limit = { check_variable = { FRA_faction_lhumanite_action_var < 0 } }
+					set_variable = { FRA_faction_lhumanite_action_var = 0 }
+				}
+				add_to_variable = { var = FRA_democratic_centralism_ideology_resist_var value = 0.02 }
+				if = {
+					limit = { check_variable = { FRA_democratic_centralism_ideology_resist_var < 0 } }
+					set_variable = { FRA_democratic_centralism_ideology_resist_var = 0 }
+				}
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	FRA_party_faction_lhumanite_press_line = {
+		icon = GFX_decision_generic_factory
+		days_re_enable = 30
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				check_variable = { var = FRA_faction_lhumanite_action_var value = 8 compare = greater_than_or_equals }
+				check_variable = { var = FRA_faction_new_program_action_var value = 5 compare = greater_than_or_equals }
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = FRA_party_faction_lhumanite_press_line_tt
+			add_popularity = { ideology = socialism popularity = -0.005 }
+			add_popularity = { ideology = communist popularity = 0.005 }
+			hidden_effect = {
+				subtract_from_variable = { var = FRA_faction_lhumanite_action_var value = 8 }
+				if = {
+					limit = { check_variable = { FRA_faction_lhumanite_action_var < 0 } }
+					set_variable = { FRA_faction_lhumanite_action_var = 0 }
+				}
+				subtract_from_variable = { var = FRA_faction_new_program_action_var value = 5 }
+				if = {
+					limit = { check_variable = { FRA_faction_new_program_action_var < 0 } }
+					set_variable = { FRA_faction_new_program_action_var = 0 }
+				}
+				add_to_variable = { var = FRA_democratic_centralism_ideology_resist_var value = 0.01 }
+				if = {
+					limit = { check_variable = { FRA_democratic_centralism_ideology_resist_var < 0 } }
+					set_variable = { FRA_democratic_centralism_ideology_resist_var = 0 }
+				}
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	FRA_party_faction_mobilisation_cell_drive = {
+		icon = GFX_decision_generic_factory
+		days_re_enable = 30
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				check_variable = { var = FRA_faction_mobilisation_action_var value = 8 compare = greater_than_or_equals }
+				check_variable = { var = FRA_faction_new_program_action_var value = 5 compare = greater_than_or_equals }
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = FRA_party_faction_mobilisation_cell_drive_tt
+			add_popularity = { ideology = syndicalism popularity = -0.005 }
+			add_popularity = { ideology = communist popularity = 0.005 }
+			hidden_effect = {
+				subtract_from_variable = { var = FRA_faction_mobilisation_action_var value = 8 }
+				if = {
+					limit = { check_variable = { FRA_faction_mobilisation_action_var < 0 } }
+					set_variable = { FRA_faction_mobilisation_action_var = 0 }
+				}
+				subtract_from_variable = { var = FRA_faction_new_program_action_var value = 5 }
+				if = {
+					limit = { check_variable = { FRA_faction_new_program_action_var < 0 } }
+					set_variable = { FRA_faction_new_program_action_var = 0 }
+				}
+				add_to_variable = { var = FRA_democratic_centralism_ideology_resist_var value = 0.02 }
+				if = {
+					limit = { check_variable = { FRA_democratic_centralism_ideology_resist_var < 0 } }
+					set_variable = { FRA_democratic_centralism_ideology_resist_var = 0 }
+				}
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	FRA_party_faction_new_program_commune_autonomy = {
+		icon = GFX_decision_generic_factory
+		days_re_enable = 30
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				check_variable = { var = FRA_faction_new_program_action_var value = 8 compare = greater_than_or_equals }
+				check_variable = { var = FRA_faction_municipal_action_var value = 5 compare = greater_than_or_equals }
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = FRA_party_faction_new_program_commune_autonomy_tt
+			add_popularity = { ideology = socialism popularity = 0.005 }
+			add_popularity = { ideology = communist popularity = -0.005 }
+			hidden_effect = {
+				subtract_from_variable = { var = FRA_faction_new_program_action_var value = 8 }
+				if = {
+					limit = { check_variable = { FRA_faction_new_program_action_var < 0 } }
+					set_variable = { FRA_faction_new_program_action_var = 0 }
+				}
+				subtract_from_variable = { var = FRA_faction_municipal_action_var value = 5 }
+				if = {
+					limit = { check_variable = { FRA_faction_municipal_action_var < 0 } }
+					set_variable = { FRA_faction_municipal_action_var = 0 }
+				}
+				add_to_variable = { var = FRA_democratic_centralism_ideology_resist_var value = -0.01 }
+				if = {
+					limit = { check_variable = { FRA_democratic_centralism_ideology_resist_var < 0 } }
+					set_variable = { FRA_democratic_centralism_ideology_resist_var = 0 }
+				}
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	FRA_party_faction_municipal_charter = {
+		icon = GFX_decision_generic_factory
+		days_re_enable = 30
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				check_variable = { var = FRA_faction_municipal_action_var value = 8 compare = greater_than_or_equals }
+				check_variable = { var = FRA_faction_migrant_action_var value = 5 compare = greater_than_or_equals }
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = FRA_party_faction_municipal_charter_tt
+			add_popularity = { ideology = socialism popularity = 0.005 }
+			add_popularity = { ideology = communist popularity = -0.005 }
+			hidden_effect = {
+				subtract_from_variable = { var = FRA_faction_municipal_action_var value = 8 }
+				if = {
+					limit = { check_variable = { FRA_faction_municipal_action_var < 0 } }
+					set_variable = { FRA_faction_municipal_action_var = 0 }
+				}
+				subtract_from_variable = { var = FRA_faction_migrant_action_var value = 5 }
+				if = {
+					limit = { check_variable = { FRA_faction_migrant_action_var < 0 } }
+					set_variable = { FRA_faction_migrant_action_var = 0 }
+				}
+				add_to_variable = { var = FRA_democratic_centralism_ideology_resist_var value = -0.01 }
+				if = {
+					limit = { check_variable = { FRA_democratic_centralism_ideology_resist_var < 0 } }
+					set_variable = { FRA_democratic_centralism_ideology_resist_var = 0 }
+				}
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	FRA_party_faction_migrant_overseas_bureau = {
+		icon = GFX_decision_generic_factory
+		days_re_enable = 30
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				check_variable = { var = FRA_faction_migrant_action_var value = 8 compare = greater_than_or_equals }
+				check_variable = { var = FRA_faction_union_council_action_var value = 5 compare = greater_than_or_equals }
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = FRA_party_faction_migrant_overseas_bureau_tt
+			add_popularity = { ideology = syndicalism popularity = -0.005 }
+			add_popularity = { ideology = communist popularity = 0.005 }
+			hidden_effect = {
+				subtract_from_variable = { var = FRA_faction_migrant_action_var value = 8 }
+				if = {
+					limit = { check_variable = { FRA_faction_migrant_action_var < 0 } }
+					set_variable = { FRA_faction_migrant_action_var = 0 }
+				}
+				subtract_from_variable = { var = FRA_faction_union_council_action_var value = 5 }
+				if = {
+					limit = { check_variable = { FRA_faction_union_council_action_var < 0 } }
+					set_variable = { FRA_faction_union_council_action_var = 0 }
+				}
+				add_to_variable = { var = FRA_democratic_centralism_ideology_resist_var value = 0.01 }
+				if = {
+					limit = { check_variable = { FRA_democratic_centralism_ideology_resist_var < 0 } }
+					set_variable = { FRA_democratic_centralism_ideology_resist_var = 0 }
+				}
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+}

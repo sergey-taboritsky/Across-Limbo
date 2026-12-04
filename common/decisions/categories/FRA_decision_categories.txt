@@ -9,3 +9,14 @@ FRA_souvarine_treint_balance_decision_category = {
 	scripted_gui = TNW_FRA_souvarine_treint_balance_Scripted_GUI
 	priority = 100
 }
+
+FRA_party_faction_decision_category = {
+	icon = GFX_decision_generic_factory
+	allowed = {
+		original_tag = FRA
+	}
+	visible = {
+		always = yes
+	}
+	priority = 100
+}

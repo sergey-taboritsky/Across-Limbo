@@ -3244,4 +3244,39 @@ spriteTypes = {
 		name = "GFX_portrait_large_Pedro_Pablo_Ramirez"
 		texturefile = "gfx/characters/ARG_Pedro_Pablo_Ramirez.png"
 	}
+	#JAP_Sakaguchi_Kiichiro
+	spriteType = {
+		name = "GFX_portrait_large_JAP_Sakaguchi_Kiichiro"
+		texturefile = "gfx/characters/JAP_Sakaguchi_Kiichiro.png"
+	}
+	#JAP_Miyauchi_Kenkichi
+	spriteType = {
+		name = "GFX_portrait_large_JAP_Miyauchi_Kenkichi"
+		texturefile = "gfx/characters/JAP_Miyauchi_Kenkichi.png"
+	}
+	#JAP_Maeda_Mitsufusa
+	spriteType = {
+		name = "GFX_portrait_large_JAP_Maeda_Mitsufusa"
+		texturefile = "gfx/characters/JAP_Maeda_Mitsufusa.png"
+	}
+	#JAP_Shiino_Etsuro
+	spriteType = {
+		name = "GFX_portrait_large_JAP_Shiino_Etsuro"
+		texturefile = "gfx/characters/JAP_Shiino_Etsuro.png"
+	}
+	#JAP_Konno_Yojuro
+	spriteType = {
+		name = "GFX_portrait_large_JAP_Konno_Yojuro"
+		texturefile = "gfx/characters/JAP_Konno_Yojuro.png"
+	}
+	#JAP_Hosoya_Matsuta
+	spriteType = {
+		name = "GFX_portrait_large_JAP_Hosoya_Matsuta"
+		texturefile = "gfx/characters/JAP_Hosoya_Matsuta.png"
+	}
+	#JAP_Ichikawa_Makoto
+	spriteType = {
+		name = "GFX_portrait_large_JAP_Ichikawa_Makoto"
+		texturefile = "gfx/characters/JAP_Ichikawa_Makoto.png"
+	}
 }

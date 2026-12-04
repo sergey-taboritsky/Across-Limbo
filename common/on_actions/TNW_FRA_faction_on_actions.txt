@@ -1,0 +1,10 @@
+on_actions = {
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { tag = FRA }
+				FRA_party_faction_monthly_recovery = yes
+			}
+		}
+	}
+}

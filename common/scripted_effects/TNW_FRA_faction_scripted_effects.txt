@@ -1,0 +1,49 @@
+FRA_party_faction_monthly_recovery = {
+	# 人道报社派
+	add_to_variable = { FRA_faction_lhumanite_action_var = FRA_faction_lhumanite_recover_var }
+	clamp_variable = { var = FRA_faction_lhumanite_action_var min = 0 max = FRA_faction_lhumanite_power_var }
+	if = {
+		limit = { check_variable = { FRA_faction_lhumanite_power_var < 0 } }
+		set_variable = { FRA_faction_lhumanite_power_var = 0 }
+	}
+
+	# 新纲领联盟
+	add_to_variable = { FRA_faction_new_program_action_var = FRA_faction_new_program_recover_var }
+	clamp_variable = { var = FRA_faction_new_program_action_var min = 0 max = FRA_faction_new_program_power_var }
+	if = {
+		limit = { check_variable = { FRA_faction_new_program_power_var < 0 } }
+		set_variable = { FRA_faction_new_program_power_var = 0 }
+	}
+
+	# 动员系
+	add_to_variable = { FRA_faction_mobilisation_action_var = FRA_faction_mobilisation_recover_var }
+	clamp_variable = { var = FRA_faction_mobilisation_action_var min = 0 max = FRA_faction_mobilisation_power_var }
+	if = {
+		limit = { check_variable = { FRA_faction_mobilisation_power_var < 0 } }
+		set_variable = { FRA_faction_mobilisation_power_var = 0 }
+	}
+
+	# 市政委员会派
+	add_to_variable = { FRA_faction_municipal_action_var = FRA_faction_municipal_recover_var }
+	clamp_variable = { var = FRA_faction_municipal_action_var min = 0 max = FRA_faction_municipal_power_var }
+	if = {
+		limit = { check_variable = { FRA_faction_municipal_power_var < 0 } }
+		set_variable = { FRA_faction_municipal_power_var = 0 }
+	}
+
+	# 移民工委会
+	add_to_variable = { FRA_faction_migrant_action_var = FRA_faction_migrant_recover_var }
+	clamp_variable = { var = FRA_faction_migrant_action_var min = 0 max = FRA_faction_migrant_power_var }
+	if = {
+		limit = { check_variable = { FRA_faction_migrant_power_var < 0 } }
+		set_variable = { FRA_faction_migrant_power_var = 0 }
+	}
+
+	# 工会中央理事会
+	add_to_variable = { FRA_faction_union_council_action_var = FRA_faction_union_council_recover_var }
+	clamp_variable = { var = FRA_faction_union_council_action_var min = 0 max = FRA_faction_union_council_power_var }
+	if = {
+		limit = { check_variable = { FRA_faction_union_council_power_var < 0 } }
+		set_variable = { FRA_faction_union_council_power_var = 0 }
+	}
+}

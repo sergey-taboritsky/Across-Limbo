@@ -6,7 +6,7 @@ FRA_democratic_centralism_dm = {
 	enable = { always = yes }
 	political_power_factor = 0.10
 	stability_factor = 0.05
-	drift_defence_factor = 0.10
+	drift_defence_factor = var:FRA_democratic_centralism_ideology_resist_var
 	resistance_growth = -0.05
 }
 
