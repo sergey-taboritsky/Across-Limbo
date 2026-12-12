@@ -1,19 +1,11 @@
-### search_filters = {FOCUS_FILTER_POLITICAL}
-### search_filters = {FOCUS_FILTER_RESEARCH}
-### search_filters = {FOCUS_FILTER_INDUSTRY}
-### search_filters = {FOCUS_FILTER_STABILITY}
-### search_filters = {FOCUS_FILTER_WAR_SUPPORT}
-### search_filters = {FOCUS_FILTER_MANPOWER}
-### search_filters = {FOCUS_FILTER_ANNEXATION}
-### search_filters = {FOCUS_FILTER_INTERNAL_AFFAIRS}
-### search_filters = {FOCUS_FILTER_ARMY_XP}
-### search_filters = {FOCUS_FILTER_NAVY_XP}
-### search_filters = {FOCUS_FILTER_AIR_XP}
-### search_filters = {FOCUS_FILTER_BALANCE_OF_POWERS}
-### search_filters = {FOCUS_FILTER_POLITICAL_CHARACTER}
-### search_filters = {FOCUS_FILTER_MILITARY_CHARACTER}
-### search_filters = {FOCUS_FILTER_INTERNATIONAL_TRADE}
+# FRA 法兰西公社联邦国策全图（由 AL法国.drawio 1:1 转写）
+# R100 生成，R102 统一文件命名/语义 focus id/树 id/持续国策位置
+# 纯框架：仅 id / icon / prerequisite / x / y，无 cost、无 completion_reward
+# 横向 120=1、纵向 100=1；共 111 focus、149 前置链接
+# 树1：协调西欧重建（47 focus，x -11..6，y 0..14，根 FRA_al_rebuild_western_europe）
+# 树2：全法人民委员会（64 focus，x 12..38，y 0..12，根 FRA_al_all_peoples_committee）
 focus_tree = {
+	continuous_focus_position = { x = 100 y = 17 }
 	id = FRA_initial
 	country = {
 		factor = 0
@@ -22,615 +14,893 @@ focus_tree = {
 			tag = FRA
 		}
 	}
-	default = no
-	###撤出莱茵兰
+	default = yes
+	### ===== 第1棵树：协调西欧重建（47 focus）=====
+	### 协调西欧重建
 	focus = {
-		id = FRA_retreat_rhineland
-		icon = GFX_FRA_retreat_rhineland
-		x = 10
+		id = FRA_al_rebuild_western_europe
+		icon = GFX_goal_unknown
+		x = 0
 		y = 0
-		cost = 3
-		cancelable = no
-		select_effect = {
-		}
-		completion_reward = {
-			SAR = {
-				every_owned_state = {
-					if = {
-						limit = {
-							is_claimed_by = FRA
-						}
-						transfer_state_to = FRA
-					}
-				}
-			}
-			DDR = {
-				annex_country = {
-					target = SAR
-					transfer_troops = yes
-				}
-			}
-		}
 	}
-	###完成战后两年计划
+	### 解散德国工业资产清点委员会
 	focus = {
-		id = FRA_postwar_twoyears
-		icon = GFX_FRA_postwar_twoyears
-		prerequisite = {
-			focus = FRA_retreat_rhineland
-		}
-		relative_position_id = FRA_retreat_rhineland
-		x = 6
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_stabilize_commune_franc
-		icon = GFX_FRA_stabilize_commune_franc
-		prerequisite = {
-			focus = FRA_postwar_twoyears
-		}
-		relative_position_id = FRA_postwar_twoyears
+		id = FRA_al_dissolve_german_assets_board
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_rebuild_western_europe }
 		x = 0
 		y = 1
 	}
-	###
+	### 恢复莱茵河航运
 	focus = {
-		id = FRA_francoaustrian_econ_deal
-		icon = GFX_FRA_francoaustrian_econ_deal
-		prerequisite = {
-			focus = FRA_stabilize_commune_franc
-		}
-		mutually_exclusive = {
-			focus = FRA_deregulate_military_conversion
-		}
-		relative_position_id = FRA_stabilize_commune_franc
-		x = -1
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_deregulate_military_conversion
-		icon = GFX_FRA_deregulate_military_conversion
-		prerequisite = {
-			focus = FRA_stabilize_commune_franc
-		}
-		mutually_exclusive = {
-			focus = FRA_francoaustrian_econ_deal
-		}
-		relative_position_id = FRA_stabilize_commune_franc
-		x = 1
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_finish_econ_plan
-		icon = GFX_FRA_finish_econ_plan
-		prerequisite = {
-			focus = FRA_francoaustrian_econ_deal
-			focus = FRA_deregulate_military_conversion
-		}
-		relative_position_id = FRA_stabilize_commune_franc
+		id = FRA_al_restore_rhine_shipping
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_dissolve_german_assets_board }
 		x = 0
 		y = 2
 	}
-	###
+	### 重组法兰克福合作社委员会
 	focus = {
-		id = FRA_reform_united_reconstructionary
-		icon = GFX_FRA_reform_united_reconstructionary
-		prerequisite = {
-			focus = FRA_finish_econ_plan
-		}
-		relative_position_id = FRA_finish_econ_plan
-		x = 0
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_prepare_succession
-		icon = GFX_FRA_prepare_succession
-		prerequisite = {
-			focus = FRA_retreat_rhineland
-		}
-		relative_position_id = FRA_retreat_rhineland
-		x = 0
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_cutdown_communal_army
-		icon = GFX_FRA_cutdown_communal_army
-		prerequisite = {
-			focus = FRA_prepare_succession
-		}
-		relative_position_id = FRA_prepare_succession
-		x = -1
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_reorganize_wallonia
-		icon = GFX_FRA_reorganize_wallonia
-		prerequisite = {
-			focus = FRA_prepare_succession
-		}
-		relative_position_id = FRA_prepare_succession
-		x = 1
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_pcf_party_expansion
-		icon = GFX_FRA_reorganize_wallonia
-		prerequisite = {
-			focus = FRA_cutdown_communal_army
-		}
-		prerequisite = {
-			focus = FRA_reorganize_wallonia
-		}
-		available = {
-			has_country_flag = FRA_serge_dead_flag
-		}
-		relative_position_id = FRA_prepare_succession
-		x = 0
-		y = 2
-	}
-	###
-	focus = {
-		id = FRA_binding_unions
-		icon = GFX_FRA_reorganize_wallonia
-		prerequisite = {
-			focus = FRA_pcf_party_expansion
-		}
-		relative_position_id = FRA_pcf_party_expansion
+		id = FRA_al_reorganize_frankfurt_coops
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_dissolve_german_assets_board }
 		x = -2
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_mopup_psft_remnants
-		icon = GFX_FRA_reorganize_wallonia
-		prerequisite = {
-			focus = FRA_pcf_party_expansion
-		}
-		relative_position_id = FRA_pcf_party_expansion
-		x = 0
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_final_suppression_nationalists
-		icon = GFX_FRA_reorganize_wallonia
-		prerequisite = {
-			focus = FRA_pcf_party_expansion
-		}
-		relative_position_id = FRA_pcf_party_expansion
-		x = 2
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_expanded_party_congress
-		icon = GFX_FRA_reorganize_wallonia
-		prerequisite = {
-			focus = FRA_binding_unions
-		}
-		prerequisite = {
-			focus = FRA_mopup_psft_remnants
-		}
-		prerequisite = {
-			focus = FRA_final_suppression_nationalists
-		}
-		relative_position_id = FRA_pcf_party_expansion
-		x = 0
 		y = 2
 	}
-	###
+	### 移交鲁尔煤钢托管局
 	focus = {
-		id = FRA_middle_east_aflame
-		icon = GFX_FRA_middle_east_aflame
-		prerequisite = {
-			focus = FRA_retreat_rhineland
-		}
-		available = {
-			has_global_flag = TNW_Middle_East_War_begin_global_flag
-		}
-		bypass = {
-			has_global_flag = TNW_Middle_East_War_begin_global_flag
-		}
-		cost = 0
-		relative_position_id = FRA_retreat_rhineland
-		x = -6
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_against_ottoman_empire
-		icon = GFX_FRA_against_ottoman_empire
-		prerequisite = {
-			focus = FRA_middle_east_aflame
-		}
-		mutually_exclusive = {
-			focus = FRA_support_progressive_coalition
-		}
-		cost = 1
-		relative_position_id = FRA_middle_east_aflame
-		x = -2
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_footholds_Syria
-		icon = GFX_FRA_against_ottoman_empire
-		prerequisite = {
-			focus = FRA_against_ottoman_empire
-		}
-		cost = 2
-		relative_position_id = FRA_against_ottoman_empire
-		x = 0
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_support_progressive_coalition
-		icon = GFX_FRA_support_progressive_coalition
-		prerequisite = {
-			focus = FRA_middle_east_aflame
-		}
-		mutually_exclusive = {
-			focus = FRA_against_ottoman_empire
-		}
-		cost = 1
-		relative_position_id = FRA_middle_east_aflame
-		x = 2
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_sideline_THF_rightists
-		icon = GFX_FRA_sideline_THF_rightists
-		prerequisite = {
-			focus = FRA_support_progressive_coalition
-		}
-		cost = 2
-		relative_position_id = FRA_support_progressive_coalition
-		x = 0
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_support_action_legions
-		icon = GFX_FRA_support_action_legions
-		prerequisite = {
-			focus = FRA_middle_east_aflame
-		}
-		cost = 1
-		relative_position_id = FRA_middle_east_aflame
-		x = 0
-		y = 2
-	}
-	###
-	focus = {
-		id = FRA_unite_Syria_Turkish_revolutionaries
-		icon = GFX_FRA_unite_Syria_Turkish_revolutionaries
-		prerequisite = {
-			focus = FRA_support_action_legions
-		}
-		prerequisite = {
-			focus = FRA_footholds_Syria
-		}
-		cost = 2
-		relative_position_id = FRA_support_action_legions
+		id = FRA_al_transfer_ruhr_trust
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_restore_rhine_shipping }
 		x = -1
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_new_bases_in_cyprus
-		icon = GFX_FRA_new_bases_in_cyprus
-		prerequisite = {
-			focus = FRA_support_action_legions
-		}
-		prerequisite = {
-			focus = FRA_sideline_THF_rightists
-		}
-		available = {
-			GRE = {
-				owns_state = 1
-			}
-		}
-		cost = 2
-		relative_position_id = FRA_support_action_legions
-		x = 1
-		y = 1
-	}
-	###
-	focus = {
-		id = FRA_reassess_ME_situation
-		icon = GFX_FRA_reassess_ME_situation
-		prerequisite = {
-			focus = FRA_unite_Syria_Turkish_revolutionaries
-			focus = FRA_new_bases_in_cyprus
-		}
-		cost = 1
-		relative_position_id = FRA_support_action_legions
-		x = 0
-		y = 2
-		completion_reward = {
-			custom_effect_tooltip = FRA_reassess_ME_situation_tt
-		}
-	}
-	###
-	focus = {
-		id = FRA_solemn_farewell
-		icon = GFX_FRA_solemn_farewell
-		prerequisite = {
-			focus = FRA_reassess_ME_situation
-		}
-		prerequisite = {
-			focus = FRA_expanded_party_congress
-		}
-		prerequisite = {
-			focus = FRA_reform_united_reconstructionary
-		}
-		relative_position_id = FRA_retreat_rhineland
-		x = 0
-		y = 6
-		cost = 35
-		cancelable = no
-		select_effect = {
-			
-		}
-		completion_reward = {
-			
-		}
-	}
-}
-focus_tree = {
-	id = FRA_dual_regime
-	country = {
-		factor = 0
-		modifier = {
-			add = 0
-			tag = FRA
-		}
-	}
-	default = no
-	###双重政权
-	focus = {
-		id = FRA_the_dual_regime
-		icon = GFX_FRA_the_dual_regime
-		x = 10
-		y = 0
-		cost = 21
-		cancelable = no
-		select_effect = {
-		}
-		completion_reward = {
-		}
-	}
-	###党务革新
-	focus = {
-		id = FRA_renewal_of_party_affairs
-		icon = GFX_FRA_renewal_of_party_affairs
-		relative_position_id = FRA_the_dual_regime
-		x = -4
-		y = 1
-		prerequisite = {
-			focus = FRA_the_dual_regime
-		}
-		cost = 21
-		cancelable = no
-		select_effect = {
-		}
-		completion_reward = {
-		}
-	}
-	###筹备第四国际
-	focus = {
-		id = FRA_prepare_fourth_internationale
-		icon = GFX_FRA_prepare_fourth_internationale
-		relative_position_id = FRA_the_dual_regime
-		x = -7
-		y = 2
-		prerequisite = {
-			focus = FRA_renewal_of_party_affairs
-		}
-		mutually_exclusive = {
-			focus = FRA_stricten_internationale_membership
-		}
-		cost = 21
-		cancelable = no
-		select_effect = {
-		}
-		completion_reward = {
-		}
-	}
-	###严格审查第三国际资格
-	focus = {
-		id = FRA_stricten_internationale_membership
-		icon = GFX_FRA_stricten_internationale_membership
-		relative_position_id = FRA_the_dual_regime
-		x = -5
-		y = 2
-		prerequisite = {
-			focus = FRA_renewal_of_party_affairs
-		}
-		mutually_exclusive = {
-			focus = FRA_prepare_fourth_internationale
-		}
-		cost = 21
-		cancelable = no
-		select_effect = {
-		}
-		completion_reward = {
-		}
-	}
-	###裁撤工厂委员会
-	focus = {
-		id = FRA_cutdown_factory_committees
-		icon = GFX_FRA_cutdown_factory_committees
-		relative_position_id = FRA_the_dual_regime
-		x = -3
-		y = 2
-		prerequisite = {
-			focus = FRA_renewal_of_party_affairs
-		}
-		mutually_exclusive = {
-			focus = FRA_strengthen_committee_integration
-		}
-		cost = 21
-		cancelable = no
-		select_effect = {
-		}
-		completion_reward = {
-		}
-	}
-	###加强三委结合
-	focus = {
-		id = FRA_strengthen_committee_integration
-		icon = GFX_FRA_strengthen_committee_integration
-		relative_position_id = FRA_the_dual_regime
-		x = -1
-		y = 2
-		prerequisite = {
-			focus = FRA_renewal_of_party_affairs
-		}
-		mutually_exclusive = {
-			focus = FRA_cutdown_factory_committees
-		}
-		cost = 21
-		cancelable = no
-		select_effect = {
-		}
-		completion_reward = {
-		}
-	}
-	###维护公社体制
-	focus = {
-		id = FRA_maintain_commune_system
-		icon = GFX_FRA_maintain_commune_system
-		relative_position_id = FRA_the_dual_regime
-		x = 4
-		y = 1
-		prerequisite = {
-			focus = FRA_the_dual_regime
-		}
-		cost = 21
-		cancelable = no
-		select_effect = {
-		}
-		completion_reward = {
-		}
-	}
-	###整顿红军
-	focus = {
-		id = FRA_reorganize_red_army
-		icon = GFX_FRA_reorganize_red_army
-		relative_position_id = FRA_the_dual_regime
-		x = 1
-		y = 2
-		prerequisite = {
-			focus = FRA_maintain_commune_system
-		}
-		mutually_exclusive = {
-			focus = FRA_elite_militia_training
-		}
-		cost = 21
-		cancelable = no
-		select_effect = {
-		}
-		completion_reward = {
-		}
-	}
-	###训练精锐民兵
-	focus = {
-		id = FRA_elite_militia_training
-		icon = GFX_FRA_elite_militia_training
-		relative_position_id = FRA_the_dual_regime
-		x = 3
-		y = 2
-		prerequisite = {
-			focus = FRA_maintain_commune_system
-		}
-		mutually_exclusive = {
-			focus = FRA_reorganize_red_army
-		}
-		cost = 21
-		cancelable = no
-		select_effect = {
-		}
-		completion_reward = {
-		}
-	}
-	###拆分城市公社
-	focus = {
-		id = FRA_dismantle_urban_communes
-		icon = GFX_FRA_dismantle_urban_communes
-		relative_position_id = FRA_the_dual_regime
-		x = 5
-		y = 2
-		prerequisite = {
-			focus = FRA_maintain_commune_system
-		}
-		mutually_exclusive = {
-			focus = FRA_merge_micro_communes
-		}
-		cost = 21
-		cancelable = no
-		select_effect = {
-		}
-		completion_reward = {
-		}
-	}
-	###合并微型公社
-	focus = {
-		id = FRA_merge_micro_communes
-		icon = GFX_FRA_merge_micro_communes
-		relative_position_id = FRA_the_dual_regime
-		x = 7
-		y = 2
-		prerequisite = {
-			focus = FRA_maintain_commune_system
-		}
-		mutually_exclusive = {
-			focus = FRA_dismantle_urban_communes
-		}
-		cost = 21
-		cancelable = no
-		select_effect = {
-		}
-		completion_reward = {
-		}
-	}
-	###唯一领导权
-	focus = {
-		id = FRA_unique_leadership
-		icon = GFX_FRA_unique_leadership
-		relative_position_id = FRA_the_dual_regime
-		x = 0
 		y = 3
-		prerequisite = {
-			focus = FRA_prepare_fourth_internationale
-			focus = FRA_stricten_internationale_membership
-		}
-		prerequisite = {
-			focus = FRA_cutdown_factory_committees
-			focus = FRA_strengthen_committee_integration
-		}
-		prerequisite = {
-			focus = FRA_organize_red_army
-			focus = FRA_elite_militia_training
-		}
-		prerequisite = {
-			focus = FRA_dismantle_urban_communes
-			focus = FRA_merge_micro_communes
-		}
-		cost = 21
-		cancelable = no
-		select_effect = {
-		}
-		completion_reward = {
-		}
+	}
+	### 民选莱茵行政委员会
+	focus = {
+		id = FRA_al_elect_rhineland_council
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_restore_rhine_shipping }
+		x = 1
+		y = 3
+	}
+	### 解散莱茵托管领
+	focus = {
+		id = FRA_al_dissolve_rhineland_trust
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_transfer_ruhr_trust focus = FRA_al_elect_rhineland_council }
+		x = 0
+		y = 4
+	}
+	### 稳定法郎币值
+	focus = {
+		id = FRA_al_stabilize_franc
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_rebuild_western_europe }
+		x = -3
+		y = 1
+	}
+	### 资助复员军人安置总署
+	focus = {
+		id = FRA_al_fund_demob_agency
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_stabilize_franc }
+		x = -4
+		y = 2
+	}
+	### 鼓励合作社的消费品生产
+	focus = {
+		id = FRA_al_promote_coops_consumer_goods
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_stabilize_franc }
+		x = -3
+		y = 3
+	}
+	### 启动工人住房三年计划
+	focus = {
+		id = FRA_al_workers_housing_three_year
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_reorganize_frankfurt_coops focus = FRA_al_promote_coops_consumer_goods }
+		x = -2
+		y = 4
+	}
+	### 解除大宗物资的配给制
+	focus = {
+		id = FRA_al_end_bulk_rationing
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_fund_demob_agency }
+		x = -4
+		y = 4
+	}
+	### 推广残障军人合作社
+	focus = {
+		id = FRA_al_disabled_veteran_coops
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_fund_demob_agency }
+		x = -5
+		y = 3
+	}
+	### 实现欧陆电网互联
+	focus = {
+		id = FRA_al_european_grid_interconnect
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_dissolve_german_assets_board }
+		x = 2
+		y = 2
+	}
+	### 欧洲铁路网协定
+	focus = {
+		id = FRA_al_european_rail_pact
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_european_grid_interconnect focus = FRA_al_food_mutual_aid_pact }
+		x = 2
+		y = 4
+	}
+	### 社会主义国际重建基金
+	focus = {
+		id = FRA_al_socialist_int_reconstruction
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_rebuild_western_europe }
+		x = 3
+		y = 1
+	}
+	### 粮食互助公约
+	focus = {
+		id = FRA_al_food_mutual_aid_pact
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_socialist_int_reconstruction }
+		x = 3
+		y = 3
+	}
+	### 工会国际的劳动调配
+	focus = {
+		id = FRA_al_union_int_labor_allocation
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_socialist_int_reconstruction }
+		x = 4
+		y = 2
+	}
+	### 重建成果国际博览会
+	focus = {
+		id = FRA_al_reconstruction_exposition
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_union_int_labor_allocation }
+		x = 4
+		y = 4
+	}
+	### 请求追加美利坚投资
+	focus = {
+		id = FRA_al_request_american_investment
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_union_int_labor_allocation }
+		x = 5
+		y = 3
+	}
+	### 重新激活法伦斯泰尔国际欧洲局
+	focus = {
+		id = FRA_al_reactivate_phalanstery_bureau
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_dissolve_rhineland_trust focus = FRA_al_end_bulk_rationing focus = FRA_al_reconstruction_exposition }
+		x = 0
+		y = 5
+	}
+	### 重启达摩克利斯计划
+	focus = {
+		id = FRA_al_restart_damocles
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_reactivate_phalanstery_bureau }
+		x = -6
+		y = 6
+	}
+	### 扩张约里奥·居里国家实验室
+	focus = {
+		id = FRA_al_expand_joliot_curie_lab
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_restart_damocles }
+		x = -8
+		y = 7
+	}
+	### 吸收海森堡的研究成果
+	focus = {
+		id = FRA_al_absorb_heisenberg_research
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_expand_joliot_curie_lab }
+		x = -9
+		y = 8
+	}
+	### 招揽威廉皇帝学会的前成员
+	focus = {
+		id = FRA_al_recruit_kaiser_wilhelm_fellows
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_expand_joliot_curie_lab }
+		x = -7
+		y = 8
+	}
+	### 解决裂变材料困境
+	focus = {
+		id = FRA_al_solve_fissile_material
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_restart_damocles }
+		x = -4
+		y = 7
+	}
+	### 成立重工委本土核材料勘探总局
+	focus = {
+		id = FRA_al_nuclear_material_survey
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_solve_fissile_material }
+		x = -5
+		y = 8
+	}
+	### 抢购国际市场材料库存
+	focus = {
+		id = FRA_al_buy_material_stockpiles
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_solve_fissile_material }
+		x = -3
+		y = 8
+	}
+	### 原子武器理论物理组
+	focus = {
+		id = FRA_al_atomic_theory_group
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_absorb_heisenberg_research focus = FRA_al_recruit_kaiser_wilhelm_fellows }
+		x = -8
+		y = 9
+	}
+	### 兴建同位素分离中试厂
+	focus = {
+		id = FRA_al_isotope_separation_pilot
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_nuclear_material_survey focus = FRA_al_buy_material_stockpiles }
+		x = -4
+		y = 9
+	}
+	### 重点投资离心分离
+	focus = {
+		id = FRA_al_invest_centrifuge
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_atomic_theory_group focus = FRA_al_isotope_separation_pilot focus = FRA_al_invest_gas_diffusion }
+		x = -6
+		y = 10
+	}
+	### 重点投资气体扩散
+	focus = {
+		id = FRA_al_invest_gas_diffusion
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_atomic_theory_group focus = FRA_al_isotope_separation_pilot }
+		x = -8
+		y = 10
+	}
+	### 重点投资重水慢化
+	focus = {
+		id = FRA_al_invest_heavy_water
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_atomic_theory_group focus = FRA_al_isotope_separation_pilot focus = FRA_al_invest_gas_diffusion focus = FRA_al_invest_centrifuge }
+		x = -4
+		y = 10
+	}
+	### 建成首个钚生产反应堆
+	focus = {
+		id = FRA_al_first_plutonium_reactor
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_invest_centrifuge focus = FRA_al_invest_gas_diffusion focus = FRA_al_invest_heavy_water }
+		x = -6
+		y = 11
+	}
+	### 成立原子能利用监督委员会
+	focus = {
+		id = FRA_al_atomic_oversight_committee
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_first_plutonium_reactor }
+		x = -10
+		y = 12
+	}
+	### 开展常规爆轰实验
+	focus = {
+		id = FRA_al_conventional_detonation_tests
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_first_plutonium_reactor }
+		x = -6
+		y = 12
+	}
+	### 核能民用的理论可能
+	focus = {
+		id = FRA_al_civil_nuclear_theory
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_first_plutonium_reactor }
+		x = -2
+		y = 12
+	}
+	### 动员流体力学研究员
+	focus = {
+		id = FRA_al_mobilize_fluid_dynamics
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_conventional_detonation_tests }
+		x = -7
+		y = 13
+	}
+	### 临界实验
+	focus = {
+		id = FRA_al_criticality_experiments
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_conventional_detonation_tests }
+		x = -5
+		y = 13
+	}
+	### 引爆一号试验装置
+	focus = {
+		id = FRA_al_device_one_test
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_mobilize_fluid_dynamics focus = FRA_al_criticality_experiments }
+		x = -6
+		y = 14
+	}
+	### 对东方阵营的严格保密条例
+	focus = {
+		id = FRA_al_secrecy_east_bloc
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_atomic_oversight_committee }
+		x = -11
+		y = 13
+	}
+	### 核材料国际管制倡议
+	focus = {
+		id = FRA_al_int_nuclear_control
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_atomic_oversight_committee }
+		x = -9
+		y = 13
+	}
+	### 投资核防护与民防体系
+	focus = {
+		id = FRA_al_nuclear_protection_civil_defense
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_secrecy_east_bloc focus = FRA_al_int_nuclear_control }
+		x = -10
+		y = 14
+	}
+	### 试制核能发电设施
+	focus = {
+		id = FRA_al_nuclear_power_plant
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_civil_nuclear_theory }
+		x = -3
+		y = 13
+	}
+	### 核动力舰船与飞行器
+	focus = {
+		id = FRA_al_nuclear_ships_aircraft
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_civil_nuclear_theory }
+		x = -1
+		y = 13
+	}
+	### 热核聚变实验
+	focus = {
+		id = FRA_al_thermonuclear_experiments
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_nuclear_power_plant focus = FRA_al_nuclear_ships_aircraft }
+		x = -2
+		y = 14
+	}
+	### ===== 第2棵树：全法人民委员会（64 focus）=====
+	### 全法人民委员会
+	focus = {
+		id = FRA_al_all_peoples_committee
+		icon = GFX_goal_unknown
+		x = 31
+		y = 0
+	}
+	### 完成战后经济恢复三年计划
+	focus = {
+		id = FRA_al_complete_three_year_recovery
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_economic_planning_commissariat }
+		x = 23
+		y = 2
+	}
+	### 第二个五年计划
+	focus = {
+		id = FRA_al_second_five_year_plan
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_complete_three_year_recovery focus = FRA_al_complete_industrial_census }
+		x = 24
+		y = 3
+	}
+	### 经济计划人民委员部
+	focus = {
+		id = FRA_al_economic_planning_commissariat
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_all_peoples_committee }
+		x = 24
+		y = 1
+	}
+	### 完成工业门类普查
+	focus = {
+		id = FRA_al_complete_industrial_census
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_economic_planning_commissariat }
+		x = 25
+		y = 2
+	}
+	### 移民与海外省工人委员会
+	focus = {
+		id = FRA_al_migrant_overseas_workers_committee
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_all_peoples_committee }
+		x = 31
+		y = 1
+	}
+	### 外交人民委员部
+	focus = {
+		id = FRA_al_foreign_affairs_commissariat
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_all_peoples_committee }
+		x = 38
+		y = 1
+	}
+	### 重组对阿尔及利亚共产党指导小组
+	focus = {
+		id = FRA_al_reorganize_algiers_pcf_group
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_migrant_overseas_workers_committee }
+		x = 30
+		y = 2
+	}
+	### 正式化海外属地指导署
+	focus = {
+		id = FRA_al_formalize_overseas_territory_office
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_migrant_overseas_workers_committee focus = FRA_al_reorganize_algiers_pcf_group }
+		x = 32
+		y = 2
+	}
+	### 指导委员部分选举制
+	focus = {
+		id = FRA_al_partial_election_of_guides
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_reorganize_algiers_pcf_group }
+		x = 29
+		y = 3
+	}
+	### 扩张内陆各市政委员会
+	focus = {
+		id = FRA_al_expand_inland_municipal_councils
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_reorganize_algiers_pcf_group focus = FRA_al_formalize_overseas_territory_office }
+		x = 31
+		y = 3
+	}
+	### 打通阿尔及利亚移民工人登记机制
+	focus = {
+		id = FRA_al_algerian_migrant_registration
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_formalize_overseas_territory_office }
+		x = 33
+		y = 3
+	}
+	### 扩充阿拉伯裔国民自卫军
+	focus = {
+		id = FRA_al_expand_arab_national_guard
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_partial_election_of_guides focus = FRA_al_expand_inland_municipal_councils }
+		x = 30
+		y = 4
+	}
+	### 改编人民军的阿尔及尔军团
+	focus = {
+		id = FRA_al_reorganize_algiers_legion
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_expand_inland_municipal_councils focus = FRA_al_algerian_migrant_registration }
+		x = 32
+		y = 4
+	}
+	### 对齐海外领地兵役标准
+	focus = {
+		id = FRA_al_align_overseas_conscription
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_expand_arab_national_guard focus = FRA_al_reorganize_algiers_legion }
+		x = 31
+		y = 5
+	}
+	### 重订阿尔及尔的财政关系
+	focus = {
+		id = FRA_al_renegotiate_algiers_finances
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_align_overseas_conscription }
+		x = 30
+		y = 6
+	}
+	### 赋权阿尔及利亚人民委员部
+	focus = {
+		id = FRA_al_empower_algerian_commissariat
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_align_overseas_conscription }
+		x = 32
+		y = 6
+	}
+	### 限制移民工委会权限
+	focus = {
+		id = FRA_al_curb_migrant_committee
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_empower_algerian_commissariat }
+		x = 31
+		y = 7
+	}
+	### 成立阿尔及利亚全体人民委员会
+	focus = {
+		id = FRA_al_algerian_all_peoples_committee
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_empower_algerian_commissariat }
+		x = 33
+		y = 7
+	}
+	### 北部海岸粮食自给计划
+	focus = {
+		id = FRA_al_north_coast_food_self_sufficiency
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_renegotiate_algiers_finances }
+		x = 30
+		y = 8
+	}
+	### 成立宗教事物人民委员会阿尔及尔办公室
+	focus = {
+		id = FRA_al_religious_affairs_algiers_office
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_curb_migrant_committee focus = FRA_al_algerian_all_peoples_committee }
+		x = 32
+		y = 8
+	}
+	### 君士坦丁计划
+	focus = {
+		id = FRA_al_plan_de_constantine
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_renegotiate_algiers_finances focus = FRA_al_material_supply_balance }
+		x = 27
+		y = 7
+	}
+	### 推进南方土地国有化
+	focus = {
+		id = FRA_al_southern_land_nationalization
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_plan_de_constantine }
+		x = 26
+		y = 8
+	}
+	### 阿特拉斯山脉北麓水利工程
+	focus = {
+		id = FRA_al_atlas_north_waterworks
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_plan_de_constantine }
+		x = 28
+		y = 8
+	}
+	### 港口建设与城市化方案
+	focus = {
+		id = FRA_al_port_construction_urbanization
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_southern_land_nationalization focus = FRA_al_atlas_north_waterworks }
+		x = 27
+		y = 9
+	}
+	### 勘探撒哈拉沙漠资源
+	focus = {
+		id = FRA_al_survey_sahara_resources
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_port_construction_urbanization }
+		x = 25
+		y = 10
+	}
+	### 处理本地教育的双轨制问题
+	focus = {
+		id = FRA_al_local_education_dual_track
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_port_construction_urbanization }
+		x = 29
+		y = 10
+	}
+	### 对主要公社的拆分重组
+	focus = {
+		id = FRA_al_split_major_communes
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_port_construction_urbanization }
+		x = 27
+		y = 10
+	}
+	### 启动跨撒哈拉建设计划
+	focus = {
+		id = FRA_al_trans_sahara_project
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_survey_sahara_resources focus = FRA_al_split_major_communes }
+		x = 26
+		y = 11
+	}
+	### 对南方农民的工业化改进
+	focus = {
+		id = FRA_al_industrialize_southern_farmers
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_local_education_dual_track focus = FRA_al_split_major_communes }
+		x = 28
+		y = 11
+	}
+	### 开发撒哈拉油气资源
+	focus = {
+		id = FRA_al_develop_sahara_oil_gas
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_trans_sahara_project focus = FRA_al_industrialize_southern_farmers }
+		x = 27
+		y = 12
+	}
+	### 统一公社与合作社报表
+	focus = {
+		id = FRA_al_unify_commune_coops_reports
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_second_five_year_plan }
+		x = 21
+		y = 4
+	}
+	### 设立平行核算机构
+	focus = {
+		id = FRA_al_parallel_accounting_body
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_second_five_year_plan focus = FRA_al_unify_commune_coops_reports }
+		x = 23
+		y = 4
+	}
+	### 统一实物与工时尺度
+	focus = {
+		id = FRA_al_unify_physical_labor_metrics
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_second_five_year_plan }
+		x = 26
+		y = 4
+	}
+	### 归并合作社采购网
+	focus = {
+		id = FRA_al_merge_coops_procurement
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_unify_commune_coops_reports focus = FRA_al_parallel_accounting_body }
+		x = 22
+		y = 5
+	}
+	### 核准基本生活保障定额
+	focus = {
+		id = FRA_al_subsistence_quota
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_unify_physical_labor_metrics }
+		x = 26
+		y = 5
+	}
+	### 开放指标申诉通道
+	focus = {
+		id = FRA_al_target_appeal_channel
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_second_five_year_plan }
+		x = 24
+		y = 5
+	}
+	### 重建物资供应综合平衡
+	focus = {
+		id = FRA_al_material_supply_balance
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_merge_coops_procurement focus = FRA_al_subsistence_quota focus = FRA_al_target_appeal_channel }
+		x = 24
+		y = 6
+	}
+	### 完成被打断的经济转型
+	focus = {
+		id = FRA_al_finish_interrupted_transition
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_material_supply_balance focus = FRA_al_worker_reps_in_accounting }
+		x = 21
+		y = 7
+	}
+	### 提高核算机构的工人代表权
+	focus = {
+		id = FRA_al_worker_reps_in_accounting
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_material_supply_balance }
+		x = 15
+		y = 7
+	}
+	### 实现欧洲统一
+	focus = {
+		id = FRA_al_european_unification
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_reactivate_phalanstery_bureau }
+		x = 6
+		y = 6
+	}
+	### 试点下放指标修订权
+	focus = {
+		id = FRA_al_devolve_target_revision
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_worker_reps_in_accounting }
+		x = 15
+		y = 8
+	}
+	### 复核复杂劳动评定标准
+	focus = {
+		id = FRA_al_review_complex_labor_grade
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_worker_reps_in_accounting }
+		x = 17
+		y = 8
+	}
+	### 施行核算与管理岗轮换制
+	focus = {
+		id = FRA_al_rotate_accounting_management
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_worker_reps_in_accounting }
+		x = 13
+		y = 8
+	}
+	### 工人参与管理
+	focus = {
+		id = FRA_al_workers_manage
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_devolve_target_revision }
+		x = 14
+		y = 9
+	}
+	### 干部参与劳动
+	focus = {
+		id = FRA_al_cadres_work
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_devolve_target_revision }
+		x = 16
+		y = 9
+	}
+	### 公开经济指标与核算尺度
+	focus = {
+		id = FRA_al_publish_accounting_metrics
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_rotate_accounting_management }
+		x = 13
+		y = 10
+	}
+	### 技术管理生产三岗结合
+	focus = {
+		id = FRA_al_three_post_combine
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_workers_manage focus = FRA_al_cadres_work }
+		x = 15
+		y = 10
+	}
+	### 提高地方公社的经济反馈权限
+	focus = {
+		id = FRA_al_local_commune_economic_feedback
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_review_complex_labor_grade }
+		x = 17
+		y = 10
+	}
+	### 减少管理岗位的额外配给
+	focus = {
+		id = FRA_al_cut_managerial_perks
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_review_complex_labor_grade }
+		x = 18
+		y = 9
+	}
+	### 掐灭核算凭证的资本化萌芽
+	focus = {
+		id = FRA_al_block_voucher_capitalization
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_cadres_work focus = FRA_al_local_commune_economic_feedback }
+		x = 16
+		y = 11
+	}
+	### 生产计划的车间例会
+	focus = {
+		id = FRA_al_workshop_plan_meeting
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_workers_manage focus = FRA_al_publish_accounting_metrics }
+		x = 14
+		y = 11
+	}
+	### 建立错误指标问责机制
+	focus = {
+		id = FRA_al_wrong_target_accountability
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_publish_accounting_metrics }
+		x = 12
+		y = 11
+	}
+	### 推广合作社的独立核算制
+	focus = {
+		id = FRA_al_coops_independent_accounting
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_finish_interrupted_transition }
+		x = 19
+		y = 8
+	}
+	### 推动成本会计标准化
+	focus = {
+		id = FRA_al_cost_accounting_standard
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_finish_interrupted_transition }
+		x = 21
+		y = 8
+	}
+	### 以订货合同取代摊派任务
+	focus = {
+		id = FRA_al_contracts_replace_levies
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_finish_interrupted_transition }
+		x = 23
+		y = 8
+	}
+	### 确立社员基金分配制度
+	focus = {
+		id = FRA_al_member_fund_distribution
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_coops_independent_accounting }
+		x = 19
+		y = 10
+	}
+	### 增加厂内专家的话语权
+	focus = {
+		id = FRA_al_expert_voice_in_factory
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_contracts_replace_levies }
+		x = 22
+		y = 9
+	}
+	### 核定工序与岗位劳动定额
+	focus = {
+		id = FRA_al_labor_quota_by_post
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_contracts_replace_levies }
+		x = 24
+		y = 9
+	}
+	### 施行经济要素效率的额外考核
+	focus = {
+		id = FRA_al_factor_efficiency_assessment
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_cost_accounting_standard }
+		x = 21
+		y = 10
+	}
+	### 开展全行业成本对标
+	focus = {
+		id = FRA_al_industry_cost_benchmark
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_cost_accounting_standard }
+		x = 20
+		y = 9
+	}
+	### 确立核算指标淘汰制
+	focus = {
+		id = FRA_al_accounting_metric_pruning
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_contracts_replace_levies }
+		x = 23
+		y = 10
+	}
+	### 构建行业联合社
+	focus = {
+		id = FRA_al_industry_federation
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_member_fund_distribution }
+		x = 20
+		y = 11
+	}
+	### 劳动监督转向审计机构
+	focus = {
+		id = FRA_al_labor_supervision_to_audit
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_accounting_metric_pruning }
+		x = 22
+		y = 11
+	}
+	### 设立经济仲裁法庭
+	focus = {
+		id = FRA_al_economic_arbitration_court
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_al_factor_efficiency_assessment focus = FRA_al_industry_federation focus = FRA_al_labor_supervision_to_audit }
+		x = 21
+		y = 12
 	}
 }

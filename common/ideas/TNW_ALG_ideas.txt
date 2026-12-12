@@ -1,0 +1,53 @@
+ideas = {
+	country = {
+		#自治海外省
+		ALG_autonomous_overseas_province = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+		}
+		#超额代表权
+		ALG_disproportionate_representation = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+		}
+		#工业化起步
+		ALG_industrialization_beginnings = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+		}
+		#公社覆盖率低
+		ALG_low_commune_coverage = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+		}
+		#乡村贫困问题
+		ALG_rural_poverty = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+		}
+		#伊斯兰主义-分离主义幽灵
+		ALG_islamist_separatist_specter = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+		}
+		#多重管理架构
+		ALG_multiple_administration = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+		}
+	}
+}
