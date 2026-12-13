@@ -13,10 +13,9 @@
 load_1 = {}
 load_2 = {}
 load_3 = {}
-mainmenu = {}
-
-# TNW 新增加载图
 load_4 = {}
 load_5 = {}
 load_6 = {}
 load_7 = {}
+
+mainmenu = {}
