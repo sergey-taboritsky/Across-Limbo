@@ -36,6 +36,7 @@ set_popularities = {
 add_ideas = {
 	phalanstere_aligned_nation
 	ALG_autonomous_overseas_province
+	ALG_traces_of_forgotten_years
 	ALG_disproportionate_representation
 	ALG_industrialization_beginnings
 	ALG_low_commune_coverage
@@ -46,3 +47,4 @@ add_ideas = {
 
 # R96: 开局动态修正
 add_dynamic_modifier = { modifier = ALG_overseas_province_dm }
+

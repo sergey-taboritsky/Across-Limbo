@@ -7,6 +7,13 @@ ideas = {
 			}
 			removal_cost = -1
 		}
+		#遗忘年代的痕迹
+		ALG_traces_of_forgotten_years = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+		}
 		#超额代表权
 		ALG_disproportionate_representation = {
 			allowed = {
@@ -51,3 +58,4 @@ ideas = {
 		}
 	}
 }
+
