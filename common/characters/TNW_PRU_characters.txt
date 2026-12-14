@@ -4,7 +4,7 @@ characters = {
 		name = PRU_Jose_Luis_Bustamante_y_Rivero
 		portraits = {
 			civilian = {
-				large = GFX_portrait_large_Jose_Luis_Bustamante_y_Rivero
+				large = GFX_portrait_large_PRU_Jose_Luis_Bustamante_y_Rivero
 			}
 		}
 		country_leader = {

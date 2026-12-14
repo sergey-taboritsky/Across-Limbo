@@ -1,4 +1,9 @@
 JHR_Sultan_Ibrahim_Johor = {
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_JHR_Sultan_Ibrahim_Johor
+			}
+		}
 	name = JHR_Sultan_Ibrahim_Johor
 	country_leader = {
 		desc = JHR_Sultan_Ibrahim_Johor_desc
@@ -9,3 +14,4 @@ JHR_Sultan_Ibrahim_Johor = {
 		}
 	}
 }
+

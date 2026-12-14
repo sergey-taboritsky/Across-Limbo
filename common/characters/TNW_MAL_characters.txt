@@ -442,6 +442,11 @@ characters = {
 	}
 	#苏丹易卜拉欣（柔佛）
 	MAL_Sultan_Ibrahim_Johor = {
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_MAL_Sultan_Ibrahim_Johor
+			}
+		}
 		name = MAL_Sultan_Ibrahim_Johor
 		country_leader = {
 			desc = MAL_Sultan_Ibrahim_Johor_desc

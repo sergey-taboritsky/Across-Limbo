@@ -3279,4 +3279,60 @@ spriteTypes = {
 		name = "GFX_portrait_large_JAP_Ichikawa_Makoto"
 		texturefile = "gfx/characters/JAP_Ichikawa_Makoto.png"
 	}
+	#SRL
+	#SRL_Solomon_Bandaranaike
+	spriteType = {
+		name = "GFX_portrait_large_SRL_Solomon_Bandaranaike"
+		texturefile = "gfx/characters/SRL_Solomon_Bandaranaike.png"
+	}
+
+	#BAH
+	#BAH_George_Beresford_Stooke
+	spriteType = {
+		name = "GFX_portrait_large_BAH_George_Beresford_Stooke"
+		texturefile = "gfx/characters/BAH_George_Beresford_Stooke.png"
+	}
+
+	#JHR
+	#JHR_Sultan_Ibrahim_Johor
+	spriteType = {
+		name = "GFX_portrait_large_JHR_Sultan_Ibrahim_Johor"
+		texturefile = "gfx/characters/JHR_Sultan_Ibrahim_Johor.png"
+	}
+
+	#MAL
+	#MAL_Sultan_Ibrahim_Johor
+	spriteType = {
+		name = "GFX_portrait_large_MAL_Sultan_Ibrahim_Johor"
+		texturefile = "gfx/characters/MAL_Sultan_Ibrahim_Johor.png"
+	}
+
+	#HAI
+	#HAI_jacques_roumain
+	spriteType = {
+		name = "GFX_portrait_large_HAI_jacques_roumain"
+		texturefile = "gfx/characters/HAI_jacques_roumain.png"
+	}
+
+	#DOM
+	#DOM_Rafael_Trujillo
+	spriteType = {
+		name = "GFX_portrait_large_DOM_Rafael_Trujillo"
+		texturefile = "gfx/characters/DOM_Rafael_Trujillo.png"
+	}
+
+	#HYD
+	#HYD_Swami_Ramanand_Tirtha
+	spriteType = {
+		name = "GFX_portrait_large_HYD_Swami_Ramanand_Tirtha"
+		texturefile = "gfx/characters/HYD_Swami_Ramanand_Tirtha.png"
+	}
+
+	#PRU
+	#PRU_Jose_Luis_Bustamante_y_Rivero
+	spriteType = {
+		name = "GFX_portrait_large_PRU_Jose_Luis_Bustamante_y_Rivero"
+		texturefile = "gfx/characters/PRU_Jose_Luis_Bustamante_y_Rivero.png"
+	}
 }
+
