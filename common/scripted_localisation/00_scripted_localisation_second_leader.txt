@@ -77,6 +77,20 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			original_tag = DEN
+			has_country_flag = DEN_Alsing_Andersen_PM_flag
+		}
+		localization_key = TNW_second_leader_name_DEN_Alsing_Andersen
+	}
+	text = {
+		trigger = {
+			original_tag = SWE
+			has_country_flag = SWE_Tage_Erland_PM_flag
+		}
+		localization_key = TNW_second_leader_name_SWE_Tage_Erland
+	}
+	text = {
+		trigger = {
 			original_tag = ENG
 		}
 		localization_key = TNW_second_leader_name_ENG_George_Catlin

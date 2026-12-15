@@ -1,4 +1,22 @@
 characters = {
+	#古斯塔夫五世
+	SWE_Gustaf_V = {
+		name = SWE_Gustaf_V
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_SWE_Gustaf_V
+			}
+		}
+		country_leader = {
+			desc = SWE_Gustaf_V_desc
+			ideology = Social_democratic
+			expire = "1999.1.1.1"
+			id = -1
+			traits = {
+			}
+		}
+	}
+
 	#塔格·埃兰德
 	SWE_Tage_Erland = {
 		name = SWE_Tage_Erland

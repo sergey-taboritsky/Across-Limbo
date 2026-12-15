@@ -44,7 +44,7 @@ set_popularities = {
 }
 
 add_ideas = {
-	absolute_monarchy
+	autocratic_monarchy
 	oligarchic_market_economy
 	unitary_state
 	TNW_IRQ_tribalism_culture

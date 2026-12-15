@@ -107,7 +107,7 @@ ideas = {
 			}
 			cancel_if_invalid = no
 		}
-		absolute_monarchy = {
+		autocratic_monarchy = {
 			#专制君主国
 			available = {
 				always = no
@@ -295,7 +295,7 @@ ideas = {
 			}
 			cancel_if_invalid = no
 		}
-		colonial_government = {
+		colonial_administration = {
 			#殖民政府
 			available = {
 				always = no

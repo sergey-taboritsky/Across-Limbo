@@ -3197,6 +3197,10 @@ spriteTypes = {
 		name = "GFX_portrait_large_SWE_Tage_Erland"
 		texturefile = "gfx/characters/SWE_Tage_Erland.png"
 	}
+	spriteType = {
+		name = "GFX_portrait_large_SWE_Gustaf_V"
+		texturefile = "gfx/characters/SWE_Gustaf_V.png"
+	}
 	#伊藤律
 	spriteType = {
 		name = "GFX_portrait_large_JAP_Ito_Ritsu"

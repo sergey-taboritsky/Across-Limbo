@@ -1,6 +1,6 @@
 ﻿l_simp_chinese:
- colonial_government: "殖民政府"
- colonial_government_desc: "由宗主国委派总督与殖民官僚直接统治的海外领地政体。"
+ colonial_administration: "殖民政府"
+ colonial_administration_desc: "由宗主国委派总督与殖民官僚直接统治的海外领地政体。"
  military_territory: "军管领地"
  military_territory_desc: "军队司令部凌驾于民政机关之上实施直接统治的占领或前线地区。"
  socialist_monarchy: "社会主义君主国"

@@ -3,6 +3,9 @@
 recruit_character = DEN_Frederick_IX
 recruit_character = DEN_Alsing_Andersen
 
+set_country_flag = has_second_leader_flag
+set_country_flag = DEN_Alsing_Andersen_PM_flag
+
 set_convoys = 55
 
 set_research_slots = 3

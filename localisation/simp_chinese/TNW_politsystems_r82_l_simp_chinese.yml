@@ -1,6 +1,6 @@
 ﻿l_simp_chinese:
- absolute_monarchy: "专制君主国"
- absolute_monarchy_desc: "君主独揽国家权力，以传统与秩序为统治根基。"
+ autocratic_monarchy: "专制君主国"
+ autocratic_monarchy_desc: "君主独揽国家权力，以传统与秩序为统治根基。"
  theocratic_state: "神权国度"
  theocratic_state_desc: "宗教权威直接行使国家权力，教义即法律。"
  workers_republic: "工人共和国"
