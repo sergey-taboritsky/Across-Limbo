@@ -6,6 +6,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = -0.05
+				resistance_growth = 0.1
+				democratic_drift = 0.05
+				improve_relations_maintain_cost_factor = -0.05
+				recruitable_population_factor = -0.05
+			}
 		}
 		#遗忘年代的痕迹
 		ALG_traces_of_forgotten_years = {
@@ -13,6 +21,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.1
+				research_speed_factor = -0.1
+				stability_factor = -0.05
+				political_power_factor = -0.05
+				drift_defence_factor = -0.1
+				communism_acceptance = -0.1
+			}
 		}
 		#超额代表权
 		ALG_disproportionate_representation = {
@@ -20,6 +36,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = -0.05
+				fascism_acceptance = 0.05
+				opinion_gain_monthly_factor = -0.05
+				democratic_drift = -0.05
+				resistance_growth = 0.05
+			}
 		}
 		#工业化起步
 		ALG_industrialization_beginnings = {
@@ -27,6 +51,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = -0.15
+				industrial_capacity_factory = -0.1
+				production_factory_max_efficiency_factor = -0.1
+				repair_speed_factor = -0.1
+				consumer_goods_factor = -0.05
+				production_factory_efficiency_gain_factor = -0.05
+			}
 		}
 		#公社覆盖率低
 		ALG_low_commune_coverage = {
@@ -34,6 +66,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
+			modifier = {
+				stability_factor = -0.05
+				war_support_factor = -0.05
+				conscription_factor = -0.1
+				political_power_factor = -0.05
+				production_factory_efficiency_gain_factor = -0.05
+				resistance_decay = -0.05
+			}
 		}
 		#乡村贫困问题
 		ALG_rural_poverty = {
@@ -41,6 +81,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.1
+				monthly_population = -0.05
+				supply_factor = -0.05
+				production_factory_efficiency_gain_factor = -0.05
+				communism_acceptance = -0.1
+				resistance_growth = 0.05
+			}
 		}
 		#伊斯兰主义-分离主义幽灵
 		ALG_islamist_separatist_specter = {
@@ -48,6 +96,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.15
+				stability_factor = -0.1
+				resistance_growth = 0.15
+				neutrality_acceptance = 0.05
+				communism_acceptance = -0.1
+				political_power_factor = -0.05
+			}
 		}
 		#多重管理架构
 		ALG_multiple_administration = {
@@ -55,7 +111,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.1
+				production_speed_buildings_factor = -0.05
+				improve_relations_maintain_cost_factor = 0.1
+				stability_factor = -0.05
+				political_advisor_cost_factor = 0.05
+				research_speed_factor = -0.05
+			}
 		}
 	}
 }
-
