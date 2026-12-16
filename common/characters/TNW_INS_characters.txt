@@ -523,6 +523,11 @@ characters = {
 	#苏哈托（营头中校·将军）
 	INS_Suharto = {
 		name = INS_Suharto
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_INS_Suharto
+			}
+		}
 		corps_commander = {
 			desc = INS_Suharto_commander_desc
 			traits = { trickster }

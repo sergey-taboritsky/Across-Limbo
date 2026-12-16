@@ -9,7 +9,6 @@ SOM = {
 }
 
 recruit_character = DJI_Mahamoud_Harbi
-ruling_party = Nationalism
 
 # Starting tech
 set_technology = {
@@ -61,7 +60,7 @@ set_convoys = 10
 }
 
 set_politics = {
-	ruling_party = Authoritarianism
+	ruling_party = Nationalism
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no

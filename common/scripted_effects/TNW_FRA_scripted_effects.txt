@@ -1,144 +1,146 @@
 FRA_souvarine_treint_balance_initiate_vars = {
-	set_variable = {
-		FRA_Commune_Council_weight_var = 15
-	}
-	set_variable = {
-		FRA_Commune_Council_index_var = 1
-	}
-	set_variable = {
-		FRA_Commune_Council_leaning_var = 54
-	}
+	# 5部门力量(weight)，每项100；总影响力 = Σ(倾向 × 力量)
+	set_variable = { FRA_Party_Central_weight_var = 100 }
+	set_variable = { FRA_Commune_Council_weight_var = 100 }
+	set_variable = { FRA_Department_Conference_weight_var = 100 }
+	set_variable = { FRA_Red_Army_High_Command_weight_var = 100 }
+	set_variable = { FRA_Third_International_weight_var = 100 }
+	# 5部门倾向(带符号)：正=倾向苏瓦林，负=倾向特雷特，0=中立
+	# 初值由旧0-100域映射：新值 = 50 - 旧值
+	set_variable = { FRA_Party_Central_leaning_var = -4 }
+	set_variable = { FRA_Commune_Council_leaning_var = 4 }
+	set_variable = { FRA_Department_Conference_leaning_var = 0 }
+	set_variable = { FRA_Red_Army_High_Command_leaning_var = -5 }
+	set_variable = { FRA_Third_International_leaning_var = 5 }
+	# 兼容旧事件用的index
+	set_variable = { FRA_Commune_Council_index_var = 1 }
+	FRA_calculate_total_balance_value_effect = yes
 }
 
 FRA_Commune_Council_leaning_change = {
+	# leaning_change_var：正=偏向苏瓦林，负=偏向特雷特
 	set_temp_variable = {
 		FRA_Commune_Council_leaning_tooltip_var = FRA_Commune_Council_leaning_change_var
 	}
 	if = {
-		limit = {
-			check_variable = { FRA_Commune_Council_leaning_tooltip_var < 0 }
-		}
-		multiply_temp_variable = {
-			var = FRA_Commune_Council_leaning_tooltip_var
-			value = -1
-		}
-		if = {
-			limit = {
-				check_variable = { FRA_Commune_Council_leaning_var < 50 }
-			}
-			custom_effect_tooltip = FRA_Commune_Council_leaning_increase_tt
-		}
-		else = {
-			custom_effect_tooltip = FRA_Commune_Council_leaning_decrease_tt
-		}
+		limit = { check_variable = { FRA_Commune_Council_leaning_tooltip_var < 0 } }
+		multiply_temp_variable = { var = FRA_Commune_Council_leaning_tooltip_var value = -1 }
 	}
-	else = {
-		if = {
-			limit = {
-				check_variable = { FRA_Commune_Council_leaning_var < 50 }
-			}
-			custom_effect_tooltip = FRA_Commune_Council_leaning_decrease_tt
-		}
-		else = {
-			custom_effect_tooltip = FRA_Commune_Council_leaning_increase_tt
-		}
-	}
-	set_temp_variable = {
-		FRA_Commune_Council_leaning_temp_var = FRA_Commune_Council_leaning_var
-	}
-	add_to_variable = {
-		FRA_Commune_Council_leaning_var = FRA_Commune_Council_leaning_change_var
-	}
+	set_temp_variable = { FRA_Commune_Council_leaning_temp_var = FRA_Commune_Council_leaning_var }
+	add_to_variable = { FRA_Commune_Council_leaning_var = FRA_Commune_Council_leaning_change_var }
+	# 倾向越过0点 = 支持对象翻转
 	if = {
 		limit = {
 			OR = {
 				AND = {
-					check_variable = { FRA_Commune_Council_leaning_var < 50 }
-					check_variable = { FRA_Commune_Council_leaning_temp_var > 49 }
+					check_variable = { FRA_Commune_Council_leaning_temp_var > 0 }
+					check_variable = { FRA_Commune_Council_leaning_var < 0 }
 				}
 				AND = {
-					check_variable = { FRA_Commune_Council_leaning_var > 50 }
-					check_variable = { FRA_Commune_Council_leaning_temp_var < 51 }
+					check_variable = { FRA_Commune_Council_leaning_temp_var < 0 }
+					check_variable = { FRA_Commune_Council_leaning_var > 0 }
 				}
 			}
 		}
-		set_temp_variable = {
-			FRA_Commune_Council_leaning_transfer_var = 1
-		}
+		set_temp_variable = { FRA_Commune_Council_leaning_transfer_var = 1 }
 	}
 	if = {
-		limit = {
-			check_variable = { FRA_Commune_Council_leaning_var < 50 }
-		}
-		set_variable = {
-			FRA_Commune_Council_leaning_showcase_var = 100
-		}
-		subtract_from_variable = {
-			FRA_Commune_Council_leaning_showcase_var = FRA_Commune_Council_leaning_var
-		}
-	}
-	else_if = {
-		limit = {
-			check_variable = { FRA_Commune_Council_leaning_var = 50 }
-		}
-		set_variable = {
-			FRA_Commune_Council_leaning_showcase_var = 0
-		}
+		limit = { check_variable = { FRA_Commune_Council_leaning_change_var > 0 } }
+		custom_effect_tooltip = FRA_Commune_Council_leaning_increase_tt
 	}
 	else = {
-		set_variable = {
-			FRA_Commune_Council_leaning_showcase_var = FRA_Commune_Council_leaning_var
-		}
+		custom_effect_tooltip = FRA_Commune_Council_leaning_decrease_tt
 	}
 	if = {
-		limit = {
-			has_variable = FRA_Commune_Council_leaning_transfer_var
-		}
+		limit = { has_variable = FRA_Commune_Council_leaning_transfer_var }
 		custom_effect_tooltip = FRA_Commune_Council_leaning_shifting_tt
 	}
-	clamp_variable = {
-		var = FRA_Commune_Council_leaning_var
-		min = 0
-		max = 100
-	}
+	clamp_variable = { var = FRA_Commune_Council_leaning_var min = -100 max = 100 }
 	FRA_calculate_total_balance_value_effect = yes
 }
 
 FRA_calculate_total_balance_value_effect = {
-	set_variable = {
-		FRA_internal_balance_total_var = 0
+	set_variable = { FRA_internal_balance_total_var = 0 }
+	# 各部门：带符号倾向 × 部门力量，直接累加（不归一化）
+	set_temp_variable = { FRA_Party_Central_leaning_total_temp_var = FRA_Party_Central_leaning_var }
+	multiply_temp_variable = { FRA_Party_Central_leaning_total_temp_var = FRA_Party_Central_weight_var }
+	set_temp_variable = { FRA_Commune_Council_leaning_total_temp_var = FRA_Commune_Council_leaning_var }
+	multiply_temp_variable = { FRA_Commune_Council_leaning_total_temp_var = FRA_Commune_Council_weight_var }
+	set_temp_variable = { FRA_Department_Conference_leaning_total_temp_var = FRA_Department_Conference_leaning_var }
+	multiply_temp_variable = { FRA_Department_Conference_leaning_total_temp_var = FRA_Department_Conference_weight_var }
+	set_temp_variable = { FRA_Red_Army_High_Command_leaning_total_temp_var = FRA_Red_Army_High_Command_leaning_var }
+	multiply_temp_variable = { FRA_Red_Army_High_Command_leaning_total_temp_var = FRA_Red_Army_High_Command_weight_var }
+	set_temp_variable = { FRA_Third_International_leaning_total_temp_var = FRA_Third_International_leaning_var }
+	multiply_temp_variable = { FRA_Third_International_leaning_total_temp_var = FRA_Third_International_weight_var }
+	add_to_variable = { FRA_internal_balance_total_var = FRA_Party_Central_leaning_total_temp_var }
+	add_to_variable = { FRA_internal_balance_total_var = FRA_Commune_Council_leaning_total_temp_var }
+	add_to_variable = { FRA_internal_balance_total_var = FRA_Department_Conference_leaning_total_temp_var }
+	add_to_variable = { FRA_internal_balance_total_var = FRA_Red_Army_High_Command_leaning_total_temp_var }
+	add_to_variable = { FRA_internal_balance_total_var = FRA_Third_International_leaning_total_temp_var }
+	# 判定：total > 0 苏瓦林；total <= 0 特雷特
+	# GUI进度条显示值：total 映射到 0-100，50为中线，量程 ±10000
+	set_variable = { FRA_internal_balance_display_var = 50 }
+	add_to_variable = { FRA_internal_balance_display_var = FRA_internal_balance_total_var }
+	divide_variable = { FRA_internal_balance_display_var = 200 }
+	clamp_variable = { var = FRA_internal_balance_display_var min = 0 max = 100 }
+	# 各部门倾向强度(绝对值)，供 tooltip 显示
+	set_temp_variable = { FRA_showcase_temp_var = FRA_Party_Central_leaning_var }
+	if = {
+		limit = { check_variable = { FRA_showcase_temp_var < 0 } }
+		multiply_temp_variable = { var = FRA_showcase_temp_var value = -1 }
 	}
-	set_temp_variable = {
-		FRA_Party_Central_leaning_total_temp_var = FRA_Party_Central_leaning_var
+	set_variable = { FRA_Party_Central_leaning_showcase_var = FRA_showcase_temp_var }
+	set_temp_variable = { FRA_showcase_temp_var = FRA_Commune_Council_leaning_var }
+	if = {
+		limit = { check_variable = { FRA_showcase_temp_var < 0 } }
+		multiply_temp_variable = { var = FRA_showcase_temp_var value = -1 }
 	}
-	multiply_temp_variable = {
-		FRA_Party_Central_leaning_total_temp_var = FRA_Party_Central_weight_var
+	set_variable = { FRA_Commune_Council_leaning_showcase_var = FRA_showcase_temp_var }
+	set_temp_variable = { FRA_showcase_temp_var = FRA_Department_Conference_leaning_var }
+	if = {
+		limit = { check_variable = { FRA_showcase_temp_var < 0 } }
+		multiply_temp_variable = { var = FRA_showcase_temp_var value = -1 }
 	}
-	set_temp_variable = {
-		FRA_Commune_Council_leaning_total_temp_var = FRA_Commune_Council_leaning_var
+	set_variable = { FRA_Department_Conference_leaning_showcase_var = FRA_showcase_temp_var }
+	set_temp_variable = { FRA_showcase_temp_var = FRA_Red_Army_High_Command_leaning_var }
+	if = {
+		limit = { check_variable = { FRA_showcase_temp_var < 0 } }
+		multiply_temp_variable = { var = FRA_showcase_temp_var value = -1 }
 	}
-	multiply_temp_variable = {
-		FRA_Commune_Council_leaning_total_temp_var = FRA_Commune_Council_weight_var
+	set_variable = { FRA_Red_Army_High_Command_leaning_showcase_var = FRA_showcase_temp_var }
+	set_temp_variable = { FRA_showcase_temp_var = FRA_Third_International_leaning_var }
+	if = {
+		limit = { check_variable = { FRA_showcase_temp_var < 0 } }
+		multiply_temp_variable = { var = FRA_showcase_temp_var value = -1 }
 	}
-	set_temp_variable = {
-		FRA_Department_Conference_leaning_total_temp_var = FRA_Department_Conference_leaning_var
-	}
-	multiply_temp_variable = {
-		FRA_Department_Conference_leaning_total_temp_var = FRA_Department_Conference_weight_var
-	}
-	set_temp_variable = {
-		FRA_Red_Army_High_Command_leaning_total_temp_var = FRA_Red_Army_High_Command_leaning_var
-	}
-	multiply_temp_variable = {
-		FRA_Red_Army_High_Command_leaning_total_temp_var = FRA_Red_Army_High_Command_weight_var
-	}
-	set_temp_variable = {
-		FRA_Third_International_leaning_total_temp_var = FRA_Third_International_leaning_var
-	}
-	multiply_temp_variable = {
-		FRA_Third_International_leaning_total_temp_var = FRA_Third_International_weight_var
-	}
-	divide_variable = {
-		FRA_internal_balance_total_var = 500
-	}
+	set_variable = { FRA_Third_International_leaning_showcase_var = FRA_showcase_temp_var }
+}
+FRA_leaning_shift_effect = {
+	# 调用前 set_temp_variable FRA_leaning_shift_var = 变化量
+	# 正=偏向苏瓦林，负=偏向特雷特；HOI4无指针，拆成5个专用effect
+}
+FRA_shift_party_central_effect = {
+	add_to_variable = { FRA_Party_Central_leaning_var = FRA_leaning_shift_var }
+	clamp_variable = { var = FRA_Party_Central_leaning_var min = -100 max = 100 }
+	FRA_calculate_total_balance_value_effect = yes
+}
+FRA_shift_commune_council_effect = {
+	add_to_variable = { FRA_Commune_Council_leaning_var = FRA_leaning_shift_var }
+	clamp_variable = { var = FRA_Commune_Council_leaning_var min = -100 max = 100 }
+	FRA_calculate_total_balance_value_effect = yes
+}
+FRA_shift_department_conference_effect = {
+	add_to_variable = { FRA_Department_Conference_leaning_var = FRA_leaning_shift_var }
+	clamp_variable = { var = FRA_Department_Conference_leaning_var min = -100 max = 100 }
+	FRA_calculate_total_balance_value_effect = yes
+}
+FRA_shift_red_army_high_command_effect = {
+	add_to_variable = { FRA_Red_Army_High_Command_leaning_var = FRA_leaning_shift_var }
+	clamp_variable = { var = FRA_Red_Army_High_Command_leaning_var min = -100 max = 100 }
+	FRA_calculate_total_balance_value_effect = yes
+}
+FRA_shift_third_international_effect = {
+	add_to_variable = { FRA_Third_International_leaning_var = FRA_leaning_shift_var }
+	clamp_variable = { var = FRA_Third_International_leaning_var min = -100 max = 100 }
+	FRA_calculate_total_balance_value_effect = yes
 }

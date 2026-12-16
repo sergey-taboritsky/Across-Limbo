@@ -1,55 +1,140 @@
 FRA_souvarine_treint_balance_decision_category = {
-	FRA_souvarine_treint_balance_momentum_buildup_decision = {
+	FRA_influence_party_central_decision = {
+		icon = GFX_decision_generic_factory
+		days_re_enable = 20
+		fire_only_once = no
+		visible = { always = yes }
 		available = {
-			OR = {
-				power_balance_value = {
-					id = FRA_souvarine_treint_balance
-					value > 0.9
-				}
-				power_balance_value = {
-					id = FRA_souvarine_treint_balance
-					value < -0.9
-				}
+			AND = {
+				has_country_flag = FRA_souvarine_treint_balance_active_flag
+				original_tag = FRA
 			}
 		}
-		is_good = no
-		fired_only_once = no
-		days_mission_timeout = 30
-		timeout_effect = {
-			if = {
-				limit = {
-					power_balance_value = {
-						id = FRA_souvarine_treint_balance
-						value > 0
-					}
-				}
-				add_power_balance_value = {
-					id = my_bop
-					value = 0.05
-					tooltip_side = FRA_albert_treint_bop
-				}
-			}
-			else_if = {
-				limit = {
-					power_balance_value = {
-						id = FRA_souvarine_treint_balance
-						value < 0
-					}
-				}
-				add_power_balance_value = {
-					id = my_bop
-					value = -0.05
-					tooltip_side = FRA_boris_souvarine_bop
-				}
-			}
-			else = {
-				add_stability = -0.02
-				add_political_power = -10
-				custom_effect_tooltip = FRA_souvarine_treint_balance_dragging_on_tt
-			}
-			activate_mission = FRA_souvarine_treint_balance_momentum_buildup_decision
-		}
+		is_good = yes
 		complete_effect = {
+			add_political_power = -15
+			custom_effect_tooltip = FRA_influence_party_central_decision_tt
+			hidden_effect = {
+				set_temp_variable = { FRA_leaning_shift_var = 6 }
+				FRA_shift_party_central_effect = yes
+			}
 		}
+		ai_will_do = { base = 0 }
+	}
+
+	FRA_influence_commune_council_decision = {
+		icon = GFX_decision_generic_factory
+		days_re_enable = 20
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = FRA_souvarine_treint_balance_active_flag
+				original_tag = FRA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			add_political_power = -15
+			custom_effect_tooltip = FRA_influence_commune_council_decision_tt
+			hidden_effect = {
+				set_temp_variable = { FRA_leaning_shift_var = 6 }
+				FRA_shift_commune_council_effect = yes
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	FRA_influence_department_conference_decision = {
+		icon = GFX_decision_generic_factory
+		days_re_enable = 20
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = FRA_souvarine_treint_balance_active_flag
+				original_tag = FRA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			add_political_power = -15
+			custom_effect_tooltip = FRA_influence_department_conference_decision_tt
+			hidden_effect = {
+				set_temp_variable = { FRA_leaning_shift_var = 6 }
+				FRA_shift_department_conference_effect = yes
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	FRA_influence_red_army_high_command_decision = {
+		icon = GFX_decision_generic_factory
+		days_re_enable = 20
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = FRA_souvarine_treint_balance_active_flag
+				original_tag = FRA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			add_political_power = -15
+			custom_effect_tooltip = FRA_influence_red_army_high_command_decision_tt
+			hidden_effect = {
+				set_temp_variable = { FRA_leaning_shift_var = 6 }
+				FRA_shift_red_army_high_command_effect = yes
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	FRA_influence_third_international_decision = {
+		icon = GFX_decision_generic_factory
+		days_re_enable = 20
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = FRA_souvarine_treint_balance_active_flag
+				original_tag = FRA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			add_political_power = -15
+			custom_effect_tooltip = FRA_influence_third_international_decision_tt
+			hidden_effect = {
+				set_temp_variable = { FRA_leaning_shift_var = 6 }
+				FRA_shift_third_international_effect = yes
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	FRA_influence_party_central_rally_decision = {
+		icon = GFX_decision_generic_factory
+		days_re_enable = 45
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = FRA_souvarine_treint_balance_active_flag
+				original_tag = FRA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			add_political_power = -30
+			add_stability = -0.03
+			custom_effect_tooltip = FRA_influence_party_central_rally_decision_tt
+			hidden_effect = {
+				set_temp_variable = { FRA_leaning_shift_var = -12 }
+				FRA_shift_party_central_effect = yes
+			}
+		}
+		ai_will_do = { base = 0 }
 	}
 }

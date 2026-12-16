@@ -5,6 +5,34 @@ on_actions = {
 				limit = { tag = FRA }
 				FRA_party_faction_monthly_recovery = yes
 			}
+			if = {
+				limit = {
+					AND = {
+						has_country_flag = FRA_souvarine_treint_balance_active_flag
+						OR = {
+							has_completed_focus = FRA_socialist_international_tighten_membership_review
+							has_completed_focus = FRA_socialist_international_emphasize_institutional_reform
+						}
+						OR = {
+							has_completed_focus = FRA_dual_army_strengthen_peoples_army_germany
+							has_completed_focus = FRA_dual_army_upgrade_national_guard_equipment
+						}
+						OR = {
+							has_completed_focus = FRA_commune_system_merge_redundant_micro_communes
+							has_completed_focus = FRA_commune_system_split_oversized_communes
+						}
+						OR = {
+							has_completed_focus = FRA_municipal_committee_curtail_autonomy
+							has_completed_focus = FRA_municipal_committee_strengthen_executive
+						}
+						OR = {
+							check_variable = { FRA_internal_balance_total_var >= 5600 }
+							check_variable = { FRA_internal_balance_total_var <= -5600 }
+						}
+					}
+				}
+				country_event = { id = FRA_event.4 }
+			}
 		}
 	}
 }

@@ -27,33 +27,19 @@ country_event = {
 		promote_character = FRA_Communard_Central_Committee
 		custom_effect_tooltip = FRA_event_2_a_tt
 		set_country_flag = FRA_souvarine_treint_balance_active_flag
+		# 临行前背书倾向：只做小幅初始偏移，不决定最终继承人（数值到位+四对国策才触发裁决）
 		if = {
 			limit = {
 				has_country_flag = FRA_cachin_era_souvarine_flag
 			}
-			add_power_balance_value = {
-				id = FRA_souvarine_treint_balance
-				value = -0.15
-			}
-		}
-		else_if = {
-			limit = {
-				has_country_flag = FRA_cachin_era_souvarine_flag
-			}
-			add_power_balance_value = {
-				id = FRA_souvarine_treint_balance
-				value = 0.15
-			}
-		}
-		else = {
-			add_power_balance_value = {
-				id = FRA_souvarine_treint_balance
-				value = 0
+			hidden_effect = {
+				set_variable = { FRA_Party_Central_leaning_var = 48 }
+				set_variable = { FRA_Third_International_leaning_var = 43 }
 			}
 		}
 		hidden_effect = {
 			FRA_souvarine_treint_balance_initiate_vars = yes
-			load_focus_tree = FRA_dual_regime
+			load_focus_tree = FRA_initial
 			activate_mission = FRA_souvarine_treint_balance_momentum_buildup_decision
 		}
 	}
@@ -74,7 +60,7 @@ country_event = {
 				}
 			}
 			set_temp_variable = {
-				FRA_Commune_Council_leaning_change_var = -5
+				FRA_Commune_Council_leaning_change_var = 5
 			}
 			FRA_Commune_Council_leaning_change = yes
 		}
@@ -85,7 +71,7 @@ country_event = {
 				}
 			}
 			set_temp_variable = {
-				FRA_Commune_Council_leaning_change_var = 5
+				FRA_Commune_Council_leaning_change_var = -5
 			}
 			FRA_Commune_Council_leaning_change = yes
 		}
@@ -99,7 +85,7 @@ country_event = {
 				}
 			}
 			set_temp_variable = {
-				FRA_Commune_Council_leaning_change_var = 5
+				FRA_Commune_Council_leaning_change_var = -5
 			}
 			FRA_Commune_Council_leaning_change = yes
 		}
@@ -110,7 +96,7 @@ country_event = {
 				}
 			}
 			set_temp_variable = {
-				FRA_Commune_Council_leaning_change_var = -5
+				FRA_Commune_Council_leaning_change_var = 5
 			}
 			FRA_Commune_Council_leaning_change = yes
 		}
@@ -261,5 +247,33 @@ country_event = {
 			}
 		}
 		add_political_power = 20
+	}
+}
+country_event = {
+	id = FRA_event.4
+	title = FRA_event.4.t
+	desc = FRA_event.4.d
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = FRA_event.4.a
+		# 四对互斥各完成一支 + 数值到位 → 对应阵营上台并完成终局国策
+		if = {
+			limit = {
+				check_variable = { FRA_internal_balance_total_var > 0 }
+			}
+			# 总影响力为正：苏瓦林上台
+			hidden_effect = {
+				set_country_leader = FRA_Boris_Souvarine
+				complete_national_focus = FRA_commune_council_emergency_agenda
+			}
+		}
+		else = {
+			# 总影响力为负或0：特雷特上台
+			hidden_effect = {
+				set_country_leader = FRA_Albert_Treint
+				complete_national_focus = FRA_pcf_central_committee_special_session
+			}
+		}
 	}
 }

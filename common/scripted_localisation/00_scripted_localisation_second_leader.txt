@@ -100,7 +100,7 @@ defined_text = {
 			original_tag = FRA
 			has_country_flag = FRA_souvarine_treint_balance_active_flag
 			check_variable = {
-				FRA_internal_balance_total_var < 50
+				FRA_internal_balance_total_var > 0
 			}
 		}
 		localization_key = TNW_second_leader_name_FRA_Boris_Souvarine
@@ -110,7 +110,7 @@ defined_text = {
 			original_tag = FRA
 			has_country_flag = FRA_souvarine_treint_balance_active_flag
 			check_variable = {
-				FRA_internal_balance_total_var > 50
+				FRA_internal_balance_total_var < 0
 			}
 		}
 		localization_key = TNW_second_leader_name_FRA_Edward_Treint

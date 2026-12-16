@@ -5,7 +5,7 @@ scripted_gui = {
 
 		properties = {
 			FRA_internal_balance_gui_window_progress = {
-				frame = FRA_internal_balance_total_var
+				frame = FRA_internal_balance_display_var
 			}
 		}
 		effects = {

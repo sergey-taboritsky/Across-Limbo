@@ -3338,5 +3338,16 @@ spriteTypes = {
 		name = "GFX_portrait_large_PRU_Jose_Luis_Bustamante_y_Rivero"
 		texturefile = "gfx/characters/PRU_Jose_Luis_Bustamante_y_Rivero.png"
 	}
+
+	#苏哈托
+	spriteType = {
+		name = "GFX_portrait_large_INS_Suharto"
+		texturefile = "gfx/characters/INS_Suharto.png"
+	}
+	#弗洛勒斯拉惹
+	spriteType = {
+		name = "GFX_portrait_large_FLO_Don_Thomas_Ximenes_da_Silva"
+		texturefile = "gfx/characters/FLO_Don_Thomas_Ximenes_da_Silva.png"
+	}
 }
 

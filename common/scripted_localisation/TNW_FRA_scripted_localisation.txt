@@ -1,45 +1,81 @@
 defined_text = { #中央委员会倾向
 	name = Get_FRA_Party_Central_leaning_sploc
 	text = {
-		#苏瓦林
-		trigger = {
-			check_variable = {
-				FRA_Party_Central_leaning_var < 50
-			}
-		}
+		#苏瓦林（倾向为正）
+		trigger = { check_variable = { FRA_Party_Central_leaning_var > 0 } }
 		localization_key = FRA_Boris_Souvarine
 	}
 	text = {
-		#特雷特
-		trigger = {
-			check_variable = {
-				FRA_Party_Central_leaning_var > 50
-			}
-		}
+		#特雷特（倾向为负）
+		trigger = { check_variable = { FRA_Party_Central_leaning_var < 0 } }
 		localization_key = FRA_Albert_Treint
 	}
 	text = {
 		localization_key = TNW_FRA_leaning_neutral_tt
 	}
 }
+
 defined_text = { #中央理事会倾向
 	name = Get_FRA_Commune_Council_leaning_sploc
 	text = {
-		#苏瓦林
-		trigger = {
-			check_variable = {
-				FRA_Commune_Council_leaning_var < 50
-			}
-		}
+		#苏瓦林（倾向为正）
+		trigger = { check_variable = { FRA_Commune_Council_leaning_var > 0 } }
 		localization_key = FRA_Boris_Souvarine
 	}
 	text = {
-		#特雷特
-		trigger = {
-			check_variable = {
-				FRA_Commune_Council_leaning_var > 50
-			}
-		}
+		#特雷特（倾向为负）
+		trigger = { check_variable = { FRA_Commune_Council_leaning_var < 0 } }
+		localization_key = FRA_Albert_Treint
+	}
+	text = {
+		localization_key = TNW_FRA_leaning_neutral_tt
+	}
+}
+
+defined_text = { #部长会议倾向
+	name = Get_FRA_Department_Conference_leaning_sploc
+	text = {
+		#苏瓦林（倾向为正）
+		trigger = { check_variable = { FRA_Department_Conference_leaning_var > 0 } }
+		localization_key = FRA_Boris_Souvarine
+	}
+	text = {
+		#特雷特（倾向为负）
+		trigger = { check_variable = { FRA_Department_Conference_leaning_var < 0 } }
+		localization_key = FRA_Albert_Treint
+	}
+	text = {
+		localization_key = TNW_FRA_leaning_neutral_tt
+	}
+}
+
+defined_text = { #红军最高统帅部倾向
+	name = Get_FRA_Red_Army_High_Command_leaning_sploc
+	text = {
+		#苏瓦林（倾向为正）
+		trigger = { check_variable = { FRA_Red_Army_High_Command_leaning_var > 0 } }
+		localization_key = FRA_Boris_Souvarine
+	}
+	text = {
+		#特雷特（倾向为负）
+		trigger = { check_variable = { FRA_Red_Army_High_Command_leaning_var < 0 } }
+		localization_key = FRA_Albert_Treint
+	}
+	text = {
+		localization_key = TNW_FRA_leaning_neutral_tt
+	}
+}
+
+defined_text = { #第三国际倾向
+	name = Get_FRA_Third_International_leaning_sploc
+	text = {
+		#苏瓦林（倾向为正）
+		trigger = { check_variable = { FRA_Third_International_leaning_var > 0 } }
+		localization_key = FRA_Boris_Souvarine
+	}
+	text = {
+		#特雷特（倾向为负）
+		trigger = { check_variable = { FRA_Third_International_leaning_var < 0 } }
 		localization_key = FRA_Albert_Treint
 	}
 	text = {
@@ -50,21 +86,13 @@ defined_text = { #中央理事会倾向
 defined_text = { #总倾向
 	name = Get_FRA_internal_general_leaning_sploc
 	text = {
-		#苏瓦林
-		trigger = {
-			check_variable = {
-				FRA_internal_balance_total_var < 50
-			}
-		}
+		#苏瓦林（总影响力为正）
+		trigger = { check_variable = { FRA_internal_balance_total_var > 0 } }
 		localization_key = FRA_Boris_Souvarine
 	}
 	text = {
-		#特雷特
-		trigger = {
-			check_variable = {
-				FRA_internal_balance_total_var > 50
-			}
-		}
+		#特雷特（总影响力为负或0）
+		trigger = { check_variable = { FRA_internal_balance_total_var < 0 } }
 		localization_key = FRA_Albert_Treint
 	}
 	text = {

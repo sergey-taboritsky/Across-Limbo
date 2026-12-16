@@ -9,7 +9,7 @@ set_convoys = 10
 recruit_character = IRE_Peadar_ODonnell
 
 set_politics = {
-	ruling_party = Social_democracy
+	ruling_party = socialism
 	last_election = "1933.1.24"
 	election_frequency = 48
 	elections_allowed = no
