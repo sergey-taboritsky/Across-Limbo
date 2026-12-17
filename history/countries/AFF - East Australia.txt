@@ -26,9 +26,31 @@ set_popularities = {
 	Authoritarianism = 2
 	Nationalism = 0
 }
-
+set_technology = {
+	infantry_weapons = 1
+	tech_support = 1
+	tech_mountaineers = 1
+	tech_trucks = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+}
 set_convoys = 50
-
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 4654
+}
+add_equipment_to_stockpile = {
+	type = artillery_equipment_1
+	amount = 1454
+}
+add_equipment_to_stockpile = {
+	type = support_equipment_1
+	amount = 564
+}
+add_equipment_to_stockpile = {
+	type = motorized_equipment_0
+	amount = 24
+}
 set_oob = "AFF_1948"
 
 	declare_war_on = {

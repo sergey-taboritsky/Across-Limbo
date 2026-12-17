@@ -34,9 +34,31 @@ set_popularities = {
 	Authoritarianism = 13
 	Nationalism = 3
 }
-
+set_technology = {
+	infantry_weapons = 1
+	tech_support = 1
+	tech_mountaineers = 1
+	tech_trucks = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+}
 set_convoys = 100
-
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 5254
+}
+add_equipment_to_stockpile = {
+	type = artillery_equipment_1
+	amount = 1464
+}
+add_equipment_to_stockpile = {
+	type = support_equipment_1
+	amount = 524
+}
+add_equipment_to_stockpile = {
+	type = motorized_equipment_0
+	amount = 26
+}
 set_oob = "AST_1948"
 
 # 澳大利亚内战：AFF 在其自身 history/countries (AFF - East Australia.txt) 内 declare_war_on AST (type=civil_war)；AST 派系/旗标初始化仍由事件 AST_event.1 (on_startup) 负责
