@@ -40,7 +40,6 @@ country_event = {
 		hidden_effect = {
 			FRA_souvarine_treint_balance_initiate_vars = yes
 			load_focus_tree = FRA_initial
-			activate_mission = FRA_souvarine_treint_balance_momentum_buildup_decision
 		}
 	}
 }
@@ -274,6 +273,49 @@ country_event = {
 				set_country_leader = FRA_Albert_Treint
 				complete_national_focus = FRA_pcf_central_committee_special_session
 			}
+		}
+	}
+}
+
+# R117: 巴西三国策改由事件链自动完成（点完"筹备政治与农业团队"后依次延时触发）
+country_event = {
+	id = FRA_event.5
+	title = FRA_event.5.t
+	desc = FRA_event.5.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = FRA_event.5.a
+		hidden_effect = {
+			complete_national_focus = FRA_study_brazilian_bolshevism
+			country_event = { id = FRA_event.6 days = 20 }
+		}
+	}
+}
+country_event = {
+	id = FRA_event.6
+	title = FRA_event.6.t
+	desc = FRA_event.6.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = FRA_event.6.a
+		hidden_effect = {
+			complete_national_focus = FRA_observe_tropical_agriculture
+			country_event = { id = FRA_event.7 days = 20 }
+		}
+	}
+}
+country_event = {
+	id = FRA_event.7
+	title = FRA_event.7.t
+	desc = FRA_event.7.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = FRA_event.7.a
+		hidden_effect = {
+			complete_national_focus = FRA_visit_amazon_collectivization_pilot
 		}
 	}
 }

@@ -3,9 +3,11 @@ FRA_souvarine_treint_balance_decision_category = {
 	allowed = {
 		original_tag = FRA
 	}
+	# R117: 参照日本决议组范式——加香辞职(event.2置active_flag)/双头开启后才可见
 	visible = {
 		has_country_flag = FRA_souvarine_treint_balance_active_flag
 	}
+	visible_when_empty = yes
 	scripted_gui = TNW_FRA_souvarine_treint_balance_Scripted_GUI
 	priority = 100
 }
