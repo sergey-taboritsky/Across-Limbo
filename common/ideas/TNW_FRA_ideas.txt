@@ -48,7 +48,7 @@ ideas = {
 				army_morale_factor = 0.05
 				production_factory_start_efficiency_factor = 0.10
 				consumer_goods_factor = -0.05
-				communist_drift = 0.025
+				communist_drift = 0.03
 			}
 		}
 		#公社廉洁原则
@@ -180,14 +180,14 @@ ideas = {
 			name = FRA_planned_economy_dm
 			removal_cost = -1
 			modifier = {
-				industrial_capacity_factory = 0.025
+				industrial_capacity_factory = 0.03
 			}
 		}
 		FRA_planned_economy_dummy_2 = {
 			name = FRA_planned_economy_dm
 			removal_cost = -1
 			modifier = {
-				production_speed_buildings_factor = 0.025
+				production_speed_buildings_factor = 0.03
 			}
 		}
 		FRA_planned_economy_dummy_3 = {
@@ -201,21 +201,21 @@ ideas = {
 			name = FRA_planned_economy_dm
 			removal_cost = -1
 			modifier = {
-				research_speed_factor = 0.025
+				research_speed_factor = 0.03
 			}
 		}
 		FRA_planned_economy_dummy_5 = {
 			name = FRA_planned_economy_dm
 			removal_cost = -1
 			modifier = {
-				consumer_goods_factor = 0.025
+				consumer_goods_factor = 0.02
 			}
 		}
 		FRA_planned_economy_dummy_6 = {
 			name = FRA_planned_economy_dm
 			removal_cost = -1
 			modifier = {
-				production_factory_efficiency_gain_factor = 0.025
+				production_factory_efficiency_gain_factor = 0.02
 			}
 		}
 		# R124 经济线正面精神（3个，含阶梯）
@@ -247,6 +247,47 @@ ideas = {
 				production_factory_efficiency_gain_factor = 0.05
 				consumer_goods_factor = -0.05
 				political_advisor_cost_factor = 0.05
+			}
+		}
+
+		# R132 重建进程：接近结束（三层 debuff，逐层削弱，最终国策彻底移除）
+		FRA_reconstruction_nearing_completion = {
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.06
+				production_speed_buildings_factor = -0.06
+				industrial_capacity_factory = -0.05
+				repair_speed_factor = -0.05
+				supply_factor = -0.05
+				political_power_factor = -0.04
+				stability_factor = -0.03
+			}
+		}
+		FRA_reconstruction_nearing_completion_2 = {
+			name = FRA_reconstruction_nearing_completion
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.04
+				production_speed_buildings_factor = -0.04
+				industrial_capacity_factory = -0.03
+				repair_speed_factor = -0.03
+				supply_factor = -0.03
+				political_power_factor = -0.03
+				stability_factor = -0.02
+			}
+		}
+		FRA_reconstruction_nearing_completion_3 = {
+			name = FRA_reconstruction_nearing_completion
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.02
+				production_speed_buildings_factor = -0.02
+				industrial_capacity_factory = -0.02
+				repair_speed_factor = -0.02
+				supply_factor = -0.02
+				political_power_factor = -0.02
+				stability_factor = -0.01
 			}
 		}
 

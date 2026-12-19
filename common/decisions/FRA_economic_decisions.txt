@@ -14,11 +14,8 @@ FRA_second_five_year_plan_decision_category = {
 			}
 		}
 		complete_effect = {
-			custom_effect_tooltip = FRA_fyp_build_arms_tt
-			hidden_effect = {
-				add_political_power = -15
-				add_offsite_building = { type = arms_factory level = 1 }
-			}
+			add_political_power = -15
+			add_offsite_building = { type = arms_factory level = 1 }
 		}
 		ai_will_do = { base = 0 }
 	}
@@ -36,11 +33,8 @@ FRA_second_five_year_plan_decision_category = {
 			}
 		}
 		complete_effect = {
-			custom_effect_tooltip = FRA_fyp_build_civil_tt
-			hidden_effect = {
-				add_political_power = -15
-				add_offsite_building = { type = industrial_complex level = 1 }
-			}
+			add_political_power = -15
+			add_offsite_building = { type = industrial_complex level = 1 }
 		}
 		ai_will_do = { base = 0 }
 	}
@@ -58,11 +52,8 @@ FRA_second_five_year_plan_decision_category = {
 			}
 		}
 		complete_effect = {
-			custom_effect_tooltip = FRA_fyp_build_dockyard_tt
-			hidden_effect = {
-				add_political_power = -15
-				add_offsite_building = { type = dockyard level = 1 }
-			}
+			add_political_power = -15
+			add_offsite_building = { type = dockyard level = 1 }
 		}
 		ai_will_do = { base = 0 }
 	}
@@ -80,11 +71,8 @@ FRA_second_five_year_plan_decision_category = {
 			}
 		}
 		complete_effect = {
-			custom_effect_tooltip = FRA_fyp_build_infra_tt
-			hidden_effect = {
-				add_political_power = -10
-				add_offsite_building = { type = infrastructure level = 1 }
-			}
+			add_political_power = -10
+			add_offsite_building = { type = infrastructure level = 1 }
 		}
 		ai_will_do = { base = 0 }
 	}
@@ -102,10 +90,10 @@ FRA_second_five_year_plan_decision_category = {
 			}
 		}
 		complete_effect = {
+			add_political_power = -10
 			custom_effect_tooltip = FRA_fyp_invest_tt
 			hidden_effect = {
 				add_to_variable = { var = investment_willingness value = 0.05 }
-				add_political_power = -10
 			}
 		}
 		ai_will_do = { base = 0 }
@@ -124,10 +112,10 @@ FRA_second_five_year_plan_decision_category = {
 			}
 		}
 		complete_effect = {
+			add_political_power = -10
 			custom_effect_tooltip = FRA_fyp_savings_tt
 			hidden_effect = {
 				add_to_variable = { var = willingness_to_save value = 0.05 }
-				add_political_power = -10
 			}
 		}
 		ai_will_do = { base = 0 }
@@ -146,10 +134,10 @@ FRA_second_five_year_plan_decision_category = {
 			}
 		}
 		complete_effect = {
+			add_political_power = -10
 			custom_effect_tooltip = FRA_fyp_tax_tt
 			hidden_effect = {
-				add_to_variable = { var = tax_from_company_rate value = -0.025 }
-				add_political_power = -10
+				add_to_variable = { var = tax_from_company_rate value = -0.03 }
 			}
 		}
 		ai_will_do = { base = 0 }
@@ -168,21 +156,20 @@ FRA_second_five_year_plan_decision_category = {
 			}
 		}
 		complete_effect = {
-			custom_effect_tooltip = FRA_fyp_wallonia_integration_tt
+			add_political_power = -10
+			random_owned_state = {
+				limit = { state = 1204 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 province = 6537 instant_build = yes }
+			}
+			random_owned_state = {
+				limit = { state = 34 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 province = 3516 instant_build = yes }
+			}
 			custom_effect_tooltip = FRA_capital_cost_5_tt
 			hidden_effect = {
-				add_political_power = -10
 				add_to_variable = { var = capital_reserves value = -5 }
-				random_owned_state = {
-					limit = { state = 1204 }
-					add_extra_state_shared_building_slots = 1
-					add_building_construction = { type = industrial_complex level = 1 province = 6537 instant_build = yes }
-				}
-				random_owned_state = {
-					limit = { state = 34 }
-					add_extra_state_shared_building_slots = 1
-					add_building_construction = { type = arms_factory level = 1 province = 3516 instant_build = yes }
-				}
 			}
 		}
 		ai_will_do = { base = 0 }
@@ -201,21 +188,20 @@ FRA_second_five_year_plan_decision_category = {
 			}
 		}
 		complete_effect = {
-			custom_effect_tooltip = FRA_fyp_central_hills_industry_tt
+			add_political_power = -10
+			random_owned_state = {
+				limit = { state = 26 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 province = 590 instant_build = yes }
+			}
+			random_owned_state = {
+				limit = { state = 25 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 province = 620 instant_build = yes }
+			}
 			custom_effect_tooltip = FRA_capital_cost_4_tt
 			hidden_effect = {
-				add_political_power = -10
 				add_to_variable = { var = capital_reserves value = -4 }
-				random_owned_state = {
-					limit = { state = 26 }
-					add_extra_state_shared_building_slots = 1
-					add_building_construction = { type = industrial_complex level = 1 province = 590 instant_build = yes }
-				}
-				random_owned_state = {
-					limit = { state = 25 }
-					add_extra_state_shared_building_slots = 1
-					add_building_construction = { type = arms_factory level = 1 province = 620 instant_build = yes }
-				}
 			}
 		}
 		ai_will_do = { base = 0 }
@@ -234,21 +220,20 @@ FRA_second_five_year_plan_decision_category = {
 			}
 		}
 		complete_effect = {
-			custom_effect_tooltip = FRA_fyp_marseille_expansion_tt
+			add_political_power = -10
+			random_owned_state = {
+				limit = { state = 1030 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = dockyard level = 1 province = 11834 instant_build = yes }
+			}
+			random_owned_state = {
+				limit = { state = 1030 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = infrastructure level = 1 province = 11849 instant_build = yes }
+			}
 			custom_effect_tooltip = FRA_capital_cost_5_tt
 			hidden_effect = {
-				add_political_power = -10
 				add_to_variable = { var = capital_reserves value = -5 }
-				random_owned_state = {
-					limit = { state = 1030 }
-					add_extra_state_shared_building_slots = 1
-					add_building_construction = { type = dockyard level = 1 province = 11834 instant_build = yes }
-				}
-				random_owned_state = {
-					limit = { state = 1030 }
-					add_extra_state_shared_building_slots = 1
-					add_building_construction = { type = infrastructure level = 1 province = 11849 instant_build = yes }
-				}
 			}
 		}
 		ai_will_do = { base = 0 }
@@ -267,16 +252,15 @@ FRA_second_five_year_plan_decision_category = {
 			}
 		}
 		complete_effect = {
-			custom_effect_tooltip = FRA_fyp_lorraine_steel_tt
+			add_political_power = -10
+			random_owned_state = {
+				limit = { state = 763 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 province = 6545 instant_build = yes }
+			}
 			custom_effect_tooltip = FRA_capital_cost_4_tt
 			hidden_effect = {
-				add_political_power = -10
 				add_to_variable = { var = capital_reserves value = -4 }
-				random_owned_state = {
-					limit = { state = 763 }
-					add_extra_state_shared_building_slots = 1
-					add_building_construction = { type = arms_factory level = 1 province = 6545 instant_build = yes }
-				}
 			}
 		}
 		ai_will_do = { base = 0 }
@@ -295,16 +279,15 @@ FRA_second_five_year_plan_decision_category = {
 			}
 		}
 		complete_effect = {
-			custom_effect_tooltip = FRA_fyp_lehavre_port_tt
+			add_political_power = -10
+			random_owned_state = {
+				limit = { state = 1026 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = dockyard level = 1 province = 485 instant_build = yes }
+			}
 			custom_effect_tooltip = FRA_capital_cost_4_tt
 			hidden_effect = {
-				add_political_power = -10
 				add_to_variable = { var = capital_reserves value = -4 }
-				random_owned_state = {
-					limit = { state = 1026 }
-					add_extra_state_shared_building_slots = 1
-					add_building_construction = { type = dockyard level = 1 province = 485 instant_build = yes }
-				}
 			}
 		}
 		ai_will_do = { base = 0 }
@@ -323,20 +306,182 @@ FRA_second_five_year_plan_decision_category = {
 			}
 		}
 		complete_effect = {
-			custom_effect_tooltip = FRA_fyp_paris_decentralization_tt
+			add_political_power = -10
+			random_owned_state = {
+				limit = { state = 1027 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 province = 6949 instant_build = yes }
+			}
+			random_owned_state = {
+				limit = { state = 16 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 province = 9523 instant_build = yes }
+			}
 			custom_effect_tooltip = FRA_capital_cost_5_tt
 			hidden_effect = {
-				add_political_power = -10
 				add_to_variable = { var = capital_reserves value = -5 }
-				random_owned_state = {
-					limit = { state = 1027 }
-					add_extra_state_shared_building_slots = 1
-					add_building_construction = { type = industrial_complex level = 1 province = 6949 instant_build = yes }
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+}
+
+# R130: 君士坦丁计划·阿尔及利亚建设决议组
+# 由君士坦丁计划国策三阶段 flag 激活；效果作用于 ALG（附庸），州级建筑不带 province
+FRA_constantine_alg_decision_category = {
+	FRA_constantine_alg_arms = {
+		icon = GFX_decision_generic_factory
+		cost = 30
+		days_re_enable = 90
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				original_tag = FRA
+				OR = {
+					has_country_flag = FRA_constantine_phase1_flag
+					has_country_flag = FRA_constantine_phase2_flag
+					has_country_flag = FRA_constantine_phase3_flag
 				}
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			ALG = {
 				random_owned_state = {
-					limit = { state = 16 }
+					limit = { state = 460 }
 					add_extra_state_shared_building_slots = 1
-					add_building_construction = { type = industrial_complex level = 1 province = 9523 instant_build = yes }
+					add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+				}
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	FRA_constantine_alg_civil = {
+		icon = GFX_decision_generic_factory
+		cost = 30
+		days_re_enable = 90
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				original_tag = FRA
+				OR = {
+					has_country_flag = FRA_constantine_phase1_flag
+					has_country_flag = FRA_constantine_phase2_flag
+					has_country_flag = FRA_constantine_phase3_flag
+				}
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			ALG = {
+				random_owned_state = {
+					limit = { state = 459 }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				}
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	FRA_constantine_alg_dockyard = {
+		icon = GFX_decision_generic_factory
+		cost = 35
+		days_re_enable = 90
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				original_tag = FRA
+				OR = {
+					has_country_flag = FRA_constantine_phase1_flag
+					has_country_flag = FRA_constantine_phase2_flag
+					has_country_flag = FRA_constantine_phase3_flag
+				}
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			ALG = {
+				random_owned_state = {
+					limit = { state = 1213 }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = dockyard level = 1 instant_build = yes }
+				}
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	FRA_constantine_alg_infra = {
+		icon = GFX_decision_generic_factory
+		cost = 25
+		days_re_enable = 90
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				original_tag = FRA
+				OR = {
+					has_country_flag = FRA_constantine_phase1_flag
+					has_country_flag = FRA_constantine_phase2_flag
+					has_country_flag = FRA_constantine_phase3_flag
+				}
+			}
+		}
+		complete_effect = {
+			add_political_power = -10
+			ALG = {
+				random_owned_state = {
+					limit = { state = 842 }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				}
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	FRA_constantine_alg_cic = {
+		icon = GFX_decision_generic_factory
+		cost = 20
+		days_re_enable = 60
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				original_tag = FRA
+				has_country_flag = FRA_constantine_phase3_flag
+			}
+		}
+		complete_effect = {
+			add_political_power = -10
+			ALG = {
+				custom_effect_tooltip = ALG_constantine_cic_tt
+				hidden_effect = {
+					add_to_variable = { var = ALG_cic_to_overlord_var value = 0.05 }
+				}
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	FRA_constantine_alg_autonomy = {
+		icon = GFX_decision_generic_factory
+		cost = 20
+		days_re_enable = 60
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				original_tag = FRA
+				has_country_flag = FRA_constantine_phase3_flag
+			}
+		}
+		complete_effect = {
+			add_political_power = -10
+			ALG = {
+				custom_effect_tooltip = ALG_constantine_autonomy_tt
+				hidden_effect = {
+					add_to_variable = { var = ALG_autonomy_gain_global_var value = -0.05 }
 				}
 			}
 		}

@@ -1271,17 +1271,9 @@ focus_tree = {
 		y = 12
 		prerequisite = {
 			focus = MAL_Deny_Peoples_Assembly
-		}
-		prerequisite = {
 			focus = MAL_Arrest_Mackay
-		}
-		prerequisite = {
 			focus = MAL_Martial_Law_Volunteers
-		}
-		prerequisite = {
 			focus = MAL_Free_Port_Legislation
-		}
-		prerequisite = {
 			focus = MAL_Pingzhang_KMT_Merger
 		}
 		completion_reward = {
@@ -2829,11 +2821,7 @@ focus = {
 		y = 12
 		prerequisite = {
 			focus = MAL_Suppress_Unity_Separatism
-		}
-		prerequisite = {
 			focus = MAL_Sever_MIC_PMFTU_Ties
-		}
-		prerequisite = {
 			focus = MAL_Mobilize_CPC_South_Bureau
 		}
 		completion_reward = {

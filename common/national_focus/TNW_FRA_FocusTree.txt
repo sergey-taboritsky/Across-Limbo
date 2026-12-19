@@ -23,6 +23,16 @@ focus_tree = {
 		id = FRA_rebuild_western_europe
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_rebuild_western_europe"
+			add_idea = FRA_reconstruction_nearing_completion
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+		}
 		x = 0
 		y = 0
 	}
@@ -31,6 +41,17 @@ focus_tree = {
 		id = FRA_dissolve_german_assets_board
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_dissolve_german_assets_board"
+			swap_ideas = { remove_idea = FRA_reconstruction_nearing_completion add_idea = FRA_reconstruction_nearing_completion_2 }
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 6 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			add_political_power = 10
+		}
 		prerequisite = { focus = FRA_rebuild_western_europe }
 		x = 0
 		y = 1
@@ -40,6 +61,16 @@ focus_tree = {
 		id = FRA_restore_rhine_shipping
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_restore_rhine_shipping"
+			add_offsite_building = { type = infrastructure level = 1 }
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 6 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 6 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+		}
 		prerequisite = { focus = FRA_dissolve_german_assets_board }
 		x = 0
 		y = 2
@@ -49,6 +80,16 @@ focus_tree = {
 		id = FRA_reorganize_frankfurt_coops
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_reorganize_frankfurt_coops"
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 6 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+			add_political_power = 10
+		}
 		prerequisite = { focus = FRA_dissolve_german_assets_board }
 		x = -2
 		y = 2
@@ -58,6 +99,15 @@ focus_tree = {
 		id = FRA_transfer_ruhr_trust
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_transfer_ruhr_trust"
+			trigger_event = FRA_UROE_event.1
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			add_to_variable = { var = capital_reserves value = 5 }
+		}
 		prerequisite = { focus = FRA_restore_rhine_shipping }
 		x = -1
 		y = 3
@@ -67,6 +117,14 @@ focus_tree = {
 		id = FRA_elect_rhineland_council
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_elect_rhineland_council"
+			trigger_event = FRA_UROE_event.2
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			add_stability = 0.03
+		}
 		prerequisite = { focus = FRA_restore_rhine_shipping }
 		x = 1
 		y = 3
@@ -76,6 +134,16 @@ focus_tree = {
 		id = FRA_dissolve_rhineland_trust
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_dissolve_rhineland_trust"
+			swap_ideas = { remove_idea = FRA_reconstruction_nearing_completion_2 add_idea = FRA_reconstruction_nearing_completion_3 }
+			trigger_event = FRA_UROE_event.1
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			add_stability = 0.03
+			add_political_power = 10
+		}
 		prerequisite = { focus = FRA_transfer_ruhr_trust }
 		prerequisite = { focus = FRA_elect_rhineland_council }
 		x = 0
@@ -113,6 +181,14 @@ focus_tree = {
 		id = FRA_workers_housing_three_year
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_workers_housing_three_year"
+			add_offsite_building = { type = infrastructure level = 1 }
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 8 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+			add_stability = 0.03
+		}
 		prerequisite = { focus = FRA_reorganize_frankfurt_coops }
 		prerequisite = { focus = FRA_promote_coops_consumer_goods }
 		x = -2
@@ -141,6 +217,14 @@ focus_tree = {
 		id = FRA_european_grid_interconnect
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_european_grid_interconnect"
+			add_to_variable = { var = FRA_planned_prod_speed_var value = 0.03 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_2 } }
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+		}
 		prerequisite = { focus = FRA_dissolve_german_assets_board }
 		x = 2
 		y = 2
@@ -150,6 +234,16 @@ focus_tree = {
 		id = FRA_european_rail_pact
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_european_rail_pact"
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 6 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+			army_experience = 10
+		}
 		prerequisite = { focus = FRA_european_grid_interconnect }
 		prerequisite = { focus = FRA_food_mutual_aid_pact }
 		x = 2
@@ -160,6 +254,17 @@ focus_tree = {
 		id = FRA_socialist_int_reconstruction
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_socialist_int_reconstruction"
+			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			add_to_variable = { var = capital_reserves value = 5 }
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 6 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+		}
 		prerequisite = { focus = FRA_rebuild_western_europe }
 		x = 3
 		y = 1
@@ -169,6 +274,16 @@ focus_tree = {
 		id = FRA_food_mutual_aid_pact
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_food_mutual_aid_pact"
+			custom_effect_tooltip = TNW_dev_agr_prog_rise_tt
+			add_to_variable = { var = TNW_Agriculture_value value = 8 }
+			clamp_variable = { var = TNW_Agriculture_value max = 100 min = 0 }
+			add_stability = 0.03
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 4 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+		}
 		prerequisite = { focus = FRA_socialist_int_reconstruction }
 		x = 3
 		y = 3
@@ -178,6 +293,16 @@ focus_tree = {
 		id = FRA_union_int_labor_allocation
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_union_int_labor_allocation"
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 6 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			add_political_power = 10
+		}
 		prerequisite = { focus = FRA_socialist_int_reconstruction }
 		x = 4
 		y = 2
@@ -187,6 +312,14 @@ focus_tree = {
 		id = FRA_reconstruction_exposition
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_reconstruction_exposition"
+			add_offsite_building = { type = infrastructure level = 1 }
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 8 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+			add_stability = 0.03
+		}
 		prerequisite = { focus = FRA_union_int_labor_allocation }
 		x = 4
 		y = 4
@@ -196,6 +329,14 @@ focus_tree = {
 		id = FRA_request_american_investment
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_request_american_investment"
+			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			add_to_variable = { var = capital_reserves value = 10 }
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+		}
 		prerequisite = { focus = FRA_union_int_labor_allocation }
 		x = 5
 		y = 3
@@ -205,6 +346,18 @@ focus_tree = {
 		id = FRA_reactivate_phalanstery_bureau
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_reactivate_phalanstery_bureau"
+			remove_ideas = FRA_reconstruction_nearing_completion_3
+			add_offsite_building = { type = industrial_complex level = 1 }
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 10 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 10 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			add_stability = 0.05
+		}
 		prerequisite = { focus = FRA_dissolve_rhineland_trust }
 		prerequisite = { focus = FRA_end_bulk_rationing }
 		prerequisite = { focus = FRA_reconstruction_exposition }
@@ -216,7 +369,15 @@ focus_tree = {
 		id = FRA_restart_damocles
 		cost = 3
 		icon = GFX_goal_unknown
-		prerequisite = { focus = FRA_reactivate_phalanstery_bureau }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = FRA_reconstruction_final_layer_cleared_tt
+				NOT = { has_idea = FRA_reconstruction_nearing_completion_3 }
+			}
+			NOT = { has_idea = FRA_reconstruction_nearing_completion }
+			NOT = { has_idea = FRA_reconstruction_nearing_completion_2 }
+			NOT = { has_idea = FRA_reconstruction_nearing_completion_3 }
+		}
 		x = -6
 		y = 6
 	}
@@ -454,7 +615,13 @@ focus_tree = {
 		cost = 2
 		icon = GFX_goal_unknown
 		available = {
-			has_completed_focus = FRA_reactivate_phalanstery_bureau
+			custom_trigger_tooltip = {
+				tooltip = FRA_reconstruction_final_layer_cleared_tt
+				NOT = { has_idea = FRA_reconstruction_nearing_completion_3 }
+			}
+			NOT = { has_idea = FRA_reconstruction_nearing_completion }
+			NOT = { has_idea = FRA_reconstruction_nearing_completion_2 }
+			NOT = { has_idea = FRA_reconstruction_nearing_completion_3 }
 		}
 		x = 31
 		y = 0
@@ -516,7 +683,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_complete_industrial_census"
-			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.025 }
+			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.02 }
 			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_6 } }
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
@@ -531,6 +698,14 @@ focus_tree = {
 		id = FRA_migrant_overseas_workers_committee
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_migrant_overseas_workers_committee"
+			ALG = {
+				custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+				add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_all_peoples_committee }
 		x = 31
 		y = 1
@@ -549,6 +724,15 @@ focus_tree = {
 		id = FRA_reorganize_algiers_pcf_group
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_reorganize_algiers_pcf_group"
+			ALG = {
+				if = { limit = { has_idea = ALG_multiple_administration } swap_ideas = { remove_idea = ALG_multiple_administration add_idea = ALG_multiple_administration_2 } }
+				custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+				add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_migrant_overseas_workers_committee }
 		mutually_exclusive = { focus = FRA_formalize_overseas_territory_office }
 		x = 30
@@ -559,6 +743,15 @@ focus_tree = {
 		id = FRA_formalize_overseas_territory_office
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_formalize_overseas_territory_office"
+			ALG = {
+				if = { limit = { has_idea = ALG_multiple_administration } swap_ideas = { remove_idea = ALG_multiple_administration add_idea = ALG_multiple_administration_2 } }
+				custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+				add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_migrant_overseas_workers_committee }
 		mutually_exclusive = { focus = FRA_reorganize_algiers_pcf_group }
 		x = 32
@@ -569,6 +762,15 @@ focus_tree = {
 		id = FRA_partial_election_of_guides
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_partial_election_of_guides"
+			ALG = {
+				if = { limit = { has_idea = ALG_traces_of_forgotten_years_2 } swap_ideas = { remove_idea = ALG_traces_of_forgotten_years_2 add_idea = ALG_traces_of_forgotten_years_3 } }
+				custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
+				add_to_variable = { var = TNW_Literacy_value value = 6 }
+				clamp_variable = { var = TNW_Literacy_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_reorganize_algiers_pcf_group }
 		x = 29
 		y = 3
@@ -578,6 +780,15 @@ focus_tree = {
 		id = FRA_expand_inland_municipal_councils
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_expand_inland_municipal_councils"
+			ALG = {
+				if = { limit = { has_idea = ALG_low_commune_coverage } swap_ideas = { remove_idea = ALG_low_commune_coverage add_idea = ALG_low_commune_coverage_2 } }
+				custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+				add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_reorganize_algiers_pcf_group focus = FRA_formalize_overseas_territory_office }
 		x = 31
 		y = 3
@@ -587,6 +798,14 @@ focus_tree = {
 		id = FRA_algerian_migrant_registration
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_algerian_migrant_registration"
+			ALG = {
+				custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
+				add_to_variable = { var = TNW_Literacy_value value = 8 }
+				clamp_variable = { var = TNW_Literacy_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_formalize_overseas_territory_office }
 		x = 33
 		y = 3
@@ -596,6 +815,15 @@ focus_tree = {
 		id = FRA_expand_arab_national_guard
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_expand_arab_national_guard"
+			ALG = {
+				army_experience = 15
+				custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+				add_to_variable = { var = TNW_Bureaucracy_value value = 4 }
+				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_partial_election_of_guides }
 		prerequisite = { focus = FRA_expand_inland_municipal_councils }
 		x = 30
@@ -606,6 +834,15 @@ focus_tree = {
 		id = FRA_reorganize_algiers_legion
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_reorganize_algiers_legion"
+			ALG = {
+				army_experience = 15
+				custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+				add_to_variable = { var = TNW_Bureaucracy_value value = 4 }
+				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_expand_inland_municipal_councils }
 		prerequisite = { focus = FRA_algerian_migrant_registration }
 		x = 32
@@ -616,8 +853,17 @@ focus_tree = {
 		id = FRA_align_overseas_conscription
 		cost = 2
 		icon = GFX_goal_unknown
-		prerequisite = { focus = FRA_expand_arab_national_guard }
-		prerequisite = { focus = FRA_reorganize_algiers_legion }
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_align_overseas_conscription"
+			ALG = {
+				if = { limit = { has_idea = ALG_islamist_separatist_specter_2 } swap_ideas = { remove_idea = ALG_islamist_separatist_specter_2 add_idea = ALG_islamist_separatist_specter_3 } }
+				army_experience = 10
+				custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+				add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			}
+		}
+		prerequisite = { focus = FRA_expand_arab_national_guard focus = FRA_reorganize_algiers_legion }
 		x = 31
 		y = 5
 	}
@@ -626,6 +872,18 @@ focus_tree = {
 		id = FRA_renegotiate_algiers_finances
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_renegotiate_algiers_finances"
+			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			add_to_variable = { var = capital_reserves value = 4 }
+			ALG = {
+				custom_effect_tooltip = ALG_constantine_var_tt
+				add_to_variable = { var = ALG_extra_trade_to_overlord_var value = 0.05 }
+				custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+				add_to_variable = { var = TNW_Affluence_value value = 6 }
+				clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_align_overseas_conscription }
 		x = 30
 		y = 6
@@ -635,6 +893,15 @@ focus_tree = {
 		id = FRA_empower_algerian_commissariat
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_empower_algerian_commissariat"
+			ALG = {
+				if = { limit = { has_idea = ALG_multiple_administration_2 } swap_ideas = { remove_idea = ALG_multiple_administration_2 add_idea = ALG_multiple_administration_3 } }
+				custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+				add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
+				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_align_overseas_conscription }
 		x = 32
 		y = 6
@@ -644,6 +911,15 @@ focus_tree = {
 		id = FRA_curb_migrant_committee
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_curb_migrant_committee"
+			ALG = {
+				remove_ideas = ALG_multiple_administration_3
+				custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+				add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_empower_algerian_commissariat }
 		x = 31
 		y = 7
@@ -653,6 +929,15 @@ focus_tree = {
 		id = FRA_algerian_all_peoples_committee
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_algerian_all_peoples_committee"
+			ALG = {
+				if = { limit = { has_idea = ALG_low_commune_coverage_2 } swap_ideas = { remove_idea = ALG_low_commune_coverage_2 add_idea = ALG_low_commune_coverage_3 } }
+				custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+				add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
+				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_empower_algerian_commissariat }
 		x = 33
 		y = 7
@@ -662,6 +947,15 @@ focus_tree = {
 		id = FRA_north_coast_food_self_sufficiency
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_north_coast_food_self_sufficiency"
+			ALG = {
+				if = { limit = { has_idea = ALG_rural_poverty } swap_ideas = { remove_idea = ALG_rural_poverty add_idea = ALG_rural_poverty_2 } }
+				custom_effect_tooltip = TNW_dev_agr_prog_rise_tt
+				add_to_variable = { var = TNW_Agriculture_value value = 8 }
+				clamp_variable = { var = TNW_Agriculture_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_renegotiate_algiers_finances }
 		x = 30
 		y = 8
@@ -671,6 +965,20 @@ focus_tree = {
 		id = FRA_religious_affairs_algiers_office
 		cost = 2
 		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_religious_affairs_algiers_office"
+			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
+			add_to_variable = { var = TNW_Literacy_value value = 6 }
+			clamp_variable = { var = TNW_Literacy_value max = 100 min = 0 }
+			ALG = {
+				remove_ideas = ALG_traces_of_forgotten_years_3
+				remove_ideas = ALG_islamist_separatist_specter_3
+				remove_ideas = ALG_low_commune_coverage_3
+				custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
+				add_to_variable = { var = TNW_Literacy_value value = 8 }
+				clamp_variable = { var = TNW_Literacy_value max = 100 min = 0 }
+			}
+		}
 		prerequisite = { focus = FRA_curb_migrant_committee }
 		prerequisite = { focus = FRA_algerian_all_peoples_committee }
 		x = 32
@@ -688,9 +996,10 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed FRA_plan_de_constantine"
 			custom_effect_tooltip = FRA_capital_cost_5_tt
 			add_to_variable = { var = capital_reserves value = -5 }
+			set_country_flag = FRA_constantine_phase1_flag
+			unlock_decision_category_tooltip = FRA_constantine_alg_decision_category
 			ALG = {
 				if = { limit = { has_idea = ALG_industrialization_beginnings } swap_ideas = { remove_idea = ALG_industrialization_beginnings add_idea = ALG_industrialization_beginnings_2 } }
-				else = { swap_ideas = { remove_idea = ALG_industrialization_beginnings_2 add_idea = ALG_industrialization_beginnings_3 } }
 				custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 				add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
 				clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
@@ -715,7 +1024,7 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -3 }
 			ALG = {
 				if = { limit = { has_idea = ALG_rural_poverty } swap_ideas = { remove_idea = ALG_rural_poverty add_idea = ALG_rural_poverty_2 } }
-				else = { swap_ideas = { remove_idea = ALG_rural_poverty_2 add_idea = ALG_rural_poverty_3 } }
+				if = { limit = { has_idea = ALG_rural_poverty_2 } swap_ideas = { remove_idea = ALG_rural_poverty_2 add_idea = ALG_rural_poverty_3 } }
 				custom_effect_tooltip = TNW_dev_agr_prog_rise_tt
 				add_to_variable = { var = TNW_Agriculture_value value = 8 }
 				clamp_variable = { var = TNW_Agriculture_value max = 100 min = 0 }
@@ -738,6 +1047,8 @@ focus_tree = {
 			custom_effect_tooltip = FRA_capital_cost_4_tt
 			add_to_variable = { var = capital_reserves value = -4 }
 			ALG = {
+				if = { limit = { has_idea = ALG_rural_poverty_2 } swap_ideas = { remove_idea = ALG_rural_poverty_2 add_idea = ALG_rural_poverty_3 } }
+				if = { limit = { has_idea = ALG_rural_poverty_3 } swap_ideas = { remove_idea = ALG_rural_poverty_3 add_idea = ALG_rural_poverty_4 } }
 				custom_effect_tooltip = TNW_dev_agr_prog_rise_tt
 				add_to_variable = { var = TNW_Agriculture_value value = 6 }
 				clamp_variable = { var = TNW_Agriculture_value max = 100 min = 0 }
@@ -756,6 +1067,8 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed FRA_port_construction_urbanization"
 			custom_effect_tooltip = FRA_capital_reserves_gain_tt
 			add_to_variable = { var = capital_reserves value = 6 }
+			set_country_flag = FRA_constantine_phase2_flag
+			unlock_decision_category_tooltip = FRA_constantine_alg_decision_category
 			ALG = {
 				custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 				add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
@@ -797,7 +1110,8 @@ focus_tree = {
 			add_to_variable = { var = TNW_Literacy_value value = 6 }
 			clamp_variable = { var = TNW_Literacy_value max = 100 min = 0 }
 			ALG = {
-				remove_ideas = { ALG_traces_of_forgotten_years ALG_islamist_separatist_specter }
+				if = { limit = { has_idea = ALG_traces_of_forgotten_years } swap_ideas = { remove_idea = ALG_traces_of_forgotten_years add_idea = ALG_traces_of_forgotten_years_2 } }
+				if = { limit = { has_idea = ALG_islamist_separatist_specter } swap_ideas = { remove_idea = ALG_islamist_separatist_specter add_idea = ALG_islamist_separatist_specter_2 } }
 				custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
 				add_to_variable = { var = TNW_Literacy_value value = 8 }
 				clamp_variable = { var = TNW_Literacy_value max = 100 min = 0 }
@@ -817,8 +1131,9 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			set_country_flag = FRA_constantine_phase3_flag
+			unlock_decision_category_tooltip = FRA_constantine_alg_decision_category
 			ALG = {
-				remove_ideas = { ALG_low_commune_coverage ALG_multiple_administration }
 				custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 				add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
 				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
@@ -862,7 +1177,8 @@ focus_tree = {
 			custom_effect_tooltip = FRA_capital_reserves_gain_tt
 			add_to_variable = { var = capital_reserves value = 5 }
 			ALG = {
-				if = { limit = { has_idea = ALG_rural_poverty_2 } swap_ideas = { remove_idea = ALG_rural_poverty_2 add_idea = ALG_rural_poverty_3 } }
+				if = { limit = { has_idea = ALG_rural_poverty_3 } swap_ideas = { remove_idea = ALG_rural_poverty_3 add_idea = ALG_rural_poverty_4 } }
+				if = { limit = { has_idea = ALG_industrialization_beginnings_3 } swap_ideas = { remove_idea = ALG_industrialization_beginnings_3 add_idea = ALG_industrialization_beginnings_4 } }
 				custom_effect_tooltip = TNW_dev_agr_prog_rise_tt
 				add_to_variable = { var = TNW_Agriculture_value value = 8 }
 				clamp_variable = { var = TNW_Agriculture_value max = 100 min = 0 }
@@ -883,7 +1199,10 @@ focus_tree = {
 			custom_effect_tooltip = FRA_capital_reserves_gain_tt
 			add_to_variable = { var = capital_reserves value = 10 }
 			ALG = {
-				remove_ideas = { ALG_industrialization_beginnings_3 ALG_rural_poverty_3 }
+				remove_ideas = ALG_industrialization_beginnings_3
+				remove_ideas = ALG_industrialization_beginnings_4
+				remove_ideas = ALG_rural_poverty_3
+				remove_ideas = ALG_rural_poverty_4
 				custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 				add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
 				clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
@@ -901,7 +1220,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_unify_commune_coops_reports"
-			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.025 }
+			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.02 }
 			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_6 } }
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
@@ -919,7 +1238,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_parallel_accounting_body"
-			add_to_variable = { var = FRA_planned_research_var value = 0.025 }
+			add_to_variable = { var = FRA_planned_research_var value = 0.03 }
 			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_4 } }
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
@@ -937,7 +1256,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_unify_physical_labor_metrics"
-			add_to_variable = { var = FRA_planned_ind_cap_var value = 0.025 }
+			add_to_variable = { var = FRA_planned_ind_cap_var value = 0.03 }
 			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_1 } }
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
@@ -971,7 +1290,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_subsistence_quota"
-			add_to_variable = { var = FRA_planned_consumer_goods_var value = 0.025 }
+			add_to_variable = { var = FRA_planned_consumer_goods_var value = 0.02 }
 			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_5 } }
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 8 }
@@ -1005,7 +1324,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_material_supply_balance"
-			add_to_variable = { var = FRA_planned_prod_speed_var value = 0.025 }
+			add_to_variable = { var = FRA_planned_prod_speed_var value = 0.03 }
 			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_2 } }
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
@@ -1060,7 +1379,15 @@ focus_tree = {
 		id = FRA_european_unification
 		cost = 4
 		icon = GFX_goal_unknown
-		prerequisite = { focus = FRA_reactivate_phalanstery_bureau }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = FRA_reconstruction_final_layer_cleared_tt
+				NOT = { has_idea = FRA_reconstruction_nearing_completion_3 }
+			}
+			NOT = { has_idea = FRA_reconstruction_nearing_completion }
+			NOT = { has_idea = FRA_reconstruction_nearing_completion_2 }
+			NOT = { has_idea = FRA_reconstruction_nearing_completion_3 }
+		}
 		x = 6
 		y = 6
 	}
@@ -1071,7 +1398,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_devolve_target_revision"
-			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.025 }
+			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.02 }
 			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_6 } }
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
@@ -1088,7 +1415,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_review_complex_labor_grade"
-			add_to_variable = { var = FRA_planned_research_var value = 0.025 }
+			add_to_variable = { var = FRA_planned_research_var value = 0.03 }
 			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_4 } }
 			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
 			add_to_variable = { var = TNW_Literacy_value value = 8 }
@@ -1105,7 +1432,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_rotate_accounting_management"
-			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.025 }
+			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.02 }
 			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_6 } }
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
@@ -1138,7 +1465,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_cadres_work"
-			add_to_variable = { var = FRA_planned_ind_cap_var value = 0.025 }
+			add_to_variable = { var = FRA_planned_ind_cap_var value = 0.03 }
 			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_1 } }
 			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
 			add_to_variable = { var = TNW_Literacy_value value = 8 }
@@ -1155,7 +1482,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_publish_accounting_metrics"
-			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.025 }
+			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.02 }
 			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_6 } }
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
@@ -1172,7 +1499,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_three_post_combine"
-			add_to_variable = { var = FRA_planned_ind_cap_var value = 0.025 }
+			add_to_variable = { var = FRA_planned_ind_cap_var value = 0.03 }
 			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_1 } }
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
@@ -1529,8 +1856,10 @@ focus_tree = {
 		id = FRA_support_balkan_allies
 		cost = 2
 		icon = GFX_goal_unknown
-		prerequisite = { focus = FRA_maintain_german_demilitarization_consensus }
-		prerequisite = { focus = FRA_accelerate_red_germany_rearmament }
+		prerequisite = {
+			focus = FRA_maintain_german_demilitarization_consensus
+			focus = FRA_accelerate_red_germany_rearmament
+		}
 		x = 40
 		y = 5
 	}
@@ -1686,8 +2015,10 @@ focus_tree = {
 		id = FRA_weak_overpowering_strong_gamble
 		cost = 2
 		icon = GFX_goal_unknown
-		prerequisite = { focus = FRA_sanction_plata_alliance }
-		prerequisite = { focus = FRA_oppose_new_reactionary_nationalism_in_sea }
+		prerequisite = {
+			focus = FRA_sanction_plata_alliance
+			focus = FRA_oppose_new_reactionary_nationalism_in_sea
+		}
 		x = 43
 		y = 10
 	}
@@ -1723,8 +2054,10 @@ focus_tree = {
 		id = FRA_domino_effect
 		cost = 2
 		icon = GFX_goal_unknown
-		prerequisite = { focus = FRA_support_mafiao_archipelago_encirclement }
-		prerequisite = { focus = FRA_intervene_in_burma_cambodia }
+		prerequisite = {
+			focus = FRA_support_mafiao_archipelago_encirclement
+			focus = FRA_intervene_in_burma_cambodia
+		}
 		x = 42
 		y = 12
 	}
@@ -1787,8 +2120,10 @@ focus_tree = {
 		id = FRA_build_regional_revolutionary_radiation_center
 		cost = 2
 		icon = GFX_goal_unknown
-		prerequisite = { focus = FRA_southeast_asia_arbitration_action }
-		prerequisite = { focus = FRA_expand_pan_european_garrisons }
+		prerequisite = {
+			focus = FRA_southeast_asia_arbitration_action
+			focus = FRA_expand_pan_european_garrisons
+		}
 		x = 35
 		y = 9
 	}
@@ -1854,7 +2189,13 @@ focus_tree = {
 		cost = 2
 		icon = GFX_goal_unknown
 		available = {
-			has_completed_focus = FRA_reactivate_phalanstery_bureau
+			custom_trigger_tooltip = {
+				tooltip = FRA_reconstruction_final_layer_cleared_tt
+				NOT = { has_idea = FRA_reconstruction_nearing_completion_3 }
+			}
+			NOT = { has_idea = FRA_reconstruction_nearing_completion }
+			NOT = { has_idea = FRA_reconstruction_nearing_completion_2 }
+			NOT = { has_idea = FRA_reconstruction_nearing_completion_3 }
 		}
 		x = -20
 		y = 0
@@ -2013,7 +2354,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = -16 }
-			FRA_shift_third_international_effect = yes
+			unlock_decision_tooltip = FRA_influence_third_international_decision
 		}
 		prerequisite = { focus = FRA_council_president_treint }
 		mutually_exclusive = { focus = FRA_socialist_international_emphasize_institutional_reform }
@@ -2027,7 +2368,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = 16 }
-			FRA_shift_third_international_effect = yes
+			unlock_decision_tooltip = FRA_influence_third_international_decision
 		}
 		prerequisite = { focus = FRA_first_secretary_souvarine }
 		mutually_exclusive = { focus = FRA_socialist_international_tighten_membership_review }
@@ -2041,7 +2382,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = -16 }
-			FRA_shift_red_army_high_command_effect = yes
+			unlock_decision_tooltip = FRA_influence_red_army_high_command_decision
 		}
 		prerequisite = { focus = FRA_socialist_international_tighten_membership_review focus = FRA_socialist_international_emphasize_institutional_reform }
 		mutually_exclusive = { focus = FRA_dual_army_upgrade_national_guard_equipment }
@@ -2055,7 +2396,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = 16 }
-			FRA_shift_red_army_high_command_effect = yes
+			unlock_decision_tooltip = FRA_influence_red_army_high_command_decision
 		}
 		prerequisite = { focus = FRA_socialist_international_tighten_membership_review focus = FRA_socialist_international_emphasize_institutional_reform }
 		mutually_exclusive = { focus = FRA_dual_army_strengthen_peoples_army_germany }
@@ -2069,7 +2410,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = -16 }
-			FRA_shift_commune_council_effect = yes
+			unlock_decision_tooltip = FRA_influence_commune_council_decision
 		}
 		prerequisite = { focus = FRA_dual_army_strengthen_peoples_army_germany focus = FRA_dual_army_upgrade_national_guard_equipment }
 		mutually_exclusive = { focus = FRA_commune_system_split_oversized_communes }
@@ -2083,7 +2424,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = 16 }
-			FRA_shift_commune_council_effect = yes
+			unlock_decision_tooltip = FRA_influence_commune_council_decision
 		}
 		prerequisite = { focus = FRA_dual_army_strengthen_peoples_army_germany focus = FRA_dual_army_upgrade_national_guard_equipment }
 		mutually_exclusive = { focus = FRA_commune_system_merge_redundant_micro_communes }
@@ -2097,7 +2438,8 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = -16 }
-			FRA_shift_party_central_effect = yes
+			unlock_decision_tooltip = FRA_influence_party_central_decision
+			unlock_decision_tooltip = FRA_influence_party_central_rally_decision
 		}
 		prerequisite = { focus = FRA_commune_system_merge_redundant_micro_communes focus = FRA_commune_system_split_oversized_communes }
 		mutually_exclusive = { focus = FRA_municipal_committee_strengthen_executive }
@@ -2111,7 +2453,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = 16 }
-			FRA_shift_party_central_effect = yes
+			unlock_decision_tooltip = FRA_influence_party_central_decision
 		}
 		prerequisite = { focus = FRA_commune_system_merge_redundant_micro_communes focus = FRA_commune_system_split_oversized_communes }
 		mutually_exclusive = { focus = FRA_municipal_committee_curtail_autonomy }

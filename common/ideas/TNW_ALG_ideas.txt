@@ -129,23 +129,36 @@ ideas = {
 			removal_cost = -1
 			modifier = {
 				consumer_goods_factor = 0.05
-				monthly_population = -0.025
-				supply_factor = -0.025
-				production_factory_efficiency_gain_factor = -0.025
+				monthly_population = -0.03
+				supply_factor = -0.03
+				production_factory_efficiency_gain_factor = -0.03
 				communism_acceptance = -0.05
-				resistance_growth = 0.025
+				resistance_growth = 0.03
 			}
 		}
-		# 乡村贫困：第3级（debuff接近消除）
+		# 乡村贫困：第3级（残余debuff）
 		ALG_rural_poverty_3 = {
 			name = ALG_rural_poverty
 			removal_cost = -1
 			modifier = {
-				consumer_goods_factor = 0.02
+				consumer_goods_factor = 0.03
+				monthly_population = -0.02
+				supply_factor = -0.02
+				production_factory_efficiency_gain_factor = -0.02
+				communism_acceptance = -0.03
+				resistance_growth = 0.02
+			}
+		}
+		# 乡村贫困：第4级（微量残余，等最终国策彻底移除）
+		ALG_rural_poverty_4 = {
+			name = ALG_rural_poverty
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.01
 				monthly_population = -0.01
 				supply_factor = -0.01
 				production_factory_efficiency_gain_factor = -0.01
-				communism_acceptance = -0.02
+				communism_acceptance = -0.01
 				resistance_growth = 0.01
 			}
 		}
@@ -154,25 +167,139 @@ ideas = {
 			name = ALG_industrialization_beginnings
 			removal_cost = -1
 			modifier = {
-				production_speed_buildings_factor = -0.075
+				production_speed_buildings_factor = -0.08
 				industrial_capacity_factory = -0.05
 				production_factory_max_efficiency_factor = -0.05
 				repair_speed_factor = -0.05
-				consumer_goods_factor = 0.025
-				production_factory_efficiency_gain_factor = -0.025
+				consumer_goods_factor = 0.03
+				production_factory_efficiency_gain_factor = -0.03
 			}
 		}
-		# 工业化起步：第3级（debuff接近消除）
+		# 工业化起步：第3级（残余debuff）
 		ALG_industrialization_beginnings_3 = {
 			name = ALG_industrialization_beginnings
 			removal_cost = -1
 			modifier = {
-				production_speed_buildings_factor = -0.03
-				industrial_capacity_factory = -0.02
-				production_factory_max_efficiency_factor = -0.02
-				repair_speed_factor = -0.02
+				production_speed_buildings_factor = -0.04
+				industrial_capacity_factory = -0.03
+				production_factory_max_efficiency_factor = -0.03
+				repair_speed_factor = -0.03
+				consumer_goods_factor = 0.02
+				production_factory_efficiency_gain_factor = -0.02
+			}
+		}
+		# 工业化起步：第4级（微量残余，等最终国策彻底移除）
+		ALG_industrialization_beginnings_4 = {
+			name = ALG_industrialization_beginnings
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = -0.02
+				industrial_capacity_factory = -0.01
+				production_factory_max_efficiency_factor = -0.01
+				repair_speed_factor = -0.01
 				consumer_goods_factor = 0.01
 				production_factory_efficiency_gain_factor = -0.01
+			}
+		}
+
+		# R130 阶梯：遗忘年代的痕迹（debuff逐级减半，整数百分点）
+		ALG_traces_of_forgotten_years_2 = {
+			name = ALG_traces_of_forgotten_years
+			removal_cost = -1
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.05
+				research_speed_factor = -0.05
+				stability_factor = -0.02
+				political_power_factor = -0.02
+				drift_defence_factor = -0.05
+				communism_acceptance = -0.05
+			}
+		}
+		ALG_traces_of_forgotten_years_3 = {
+			name = ALG_traces_of_forgotten_years
+			removal_cost = -1
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.02
+				research_speed_factor = -0.02
+				stability_factor = -0.01
+				political_power_factor = -0.01
+				drift_defence_factor = -0.02
+				communism_acceptance = -0.02
+			}
+		}
+		# R130 阶梯：伊斯兰主义与分离主义幽灵
+		ALG_islamist_separatist_specter_2 = {
+			name = ALG_islamist_separatist_specter
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = -0.08
+				stability_factor = -0.05
+				resistance_growth = 0.08
+				neutrality_acceptance = 0.02
+				communism_acceptance = -0.05
+				political_power_factor = -0.02
+			}
+		}
+		ALG_islamist_separatist_specter_3 = {
+			name = ALG_islamist_separatist_specter
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = -0.03
+				stability_factor = -0.02
+				resistance_growth = 0.03
+				neutrality_acceptance = 0.01
+				communism_acceptance = -0.02
+				political_power_factor = -0.01
+			}
+		}
+		# R130 阶梯：多重管理架构
+		ALG_multiple_administration_2 = {
+			name = ALG_multiple_administration
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.05
+				production_speed_buildings_factor = -0.02
+				improve_relations_maintain_cost_factor = 0.05
+				stability_factor = -0.02
+				political_advisor_cost_factor = 0.02
+				research_speed_factor = -0.02
+			}
+		}
+		ALG_multiple_administration_3 = {
+			name = ALG_multiple_administration
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.02
+				production_speed_buildings_factor = -0.01
+				improve_relations_maintain_cost_factor = 0.02
+				stability_factor = -0.01
+				political_advisor_cost_factor = 0.01
+				research_speed_factor = -0.01
+			}
+		}
+		# R130 阶梯：公社覆盖率低
+		ALG_low_commune_coverage_2 = {
+			name = ALG_low_commune_coverage
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.02
+				war_support_factor = -0.02
+				conscription_factor = -0.05
+				political_power_factor = -0.02
+				production_factory_efficiency_gain_factor = -0.02
+				resistance_decay = -0.02
+			}
+		}
+		ALG_low_commune_coverage_3 = {
+			name = ALG_low_commune_coverage
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.01
+				war_support_factor = -0.01
+				conscription_factor = -0.02
+				political_power_factor = -0.01
+				production_factory_efficiency_gain_factor = -0.01
+				resistance_decay = -0.01
 			}
 		}
 
