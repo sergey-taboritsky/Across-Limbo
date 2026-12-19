@@ -723,7 +723,7 @@
 	}
 	focus = {
 		id = JAP_Farmer_Comrade_Organization
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_farmer
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_Accept_Social_Revolution_Linearity
@@ -752,7 +752,7 @@
 	}
 	focus = {
 		id = JAP_Farmer_Union_Organization
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_farmer
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_Accept_Social_Revolution_Linearity
@@ -803,7 +803,7 @@
 	}
 	focus = {
 		id = JAP_Labor_Reliance_System
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_labour_legislation
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_Accept_Social_Revolution_Linearity
@@ -836,7 +836,7 @@
 	}
 	focus = {
 		id = JAP_Combat_Aethiests_Union
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_hard_anticlericalism
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_Farmer_Comrade_Organization
@@ -879,7 +879,7 @@
 	}
 	focus = {
 		id = JAP_Production_Management_Model
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_improve_industry
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_Life_Sustaining_First
@@ -913,7 +913,7 @@
 	}
 	focus = {
 		id = JAP_Support_China_Revolution
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_Combat_Aethiests_Union
@@ -942,7 +942,7 @@
 	}
 	focus = {
 		id = JAP_physics_chemistry_lab
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_culture2
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_Support_China_Revolution
@@ -962,7 +962,7 @@
 	}
 	focus = {
 		id = JAP_economic_independence
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_autarky
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_Support_China_Revolution
@@ -988,7 +988,7 @@
 	}
 	focus = {
 		id = JAP_metropolitan_renovation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_build_housing
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_economic_independence
@@ -1081,7 +1081,7 @@
 	}
 	focus = {
 		id = JAP_manufacturing_economy
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_improve_industry
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_leaned_production
@@ -1107,7 +1107,7 @@
 	}
 	focus = {
 		id = JAP_evaluate_coalsteel_industry
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_coal_mining
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_leaned_production
@@ -1125,7 +1125,7 @@
 	}
 	focus = {
 		id = JAP_electroproduction_salary_mode
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_labour_legislation
 		cost = 7.00
 		prerequisite = {
 			focus = JAP_manufacturing_economy
@@ -1154,7 +1154,7 @@
 	}
 	focus = {
 		id = JAP_world_best_taxation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_postwar_econ_reform
@@ -1177,7 +1177,7 @@
 	}
 	focus = {
 		id = JAP_Tokyo_industry_belt
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_heavy_industry
 		cost = 7.00
 		prerequisite = {
 			focus = JAP_leaned_production
@@ -1212,7 +1212,7 @@
 	}
 	focus = {
 		id = JAP_southern_industry_belt
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_heavy_industry
 		cost = 7.00
 		prerequisite = {
 			focus = JAP_labour_rights_law
@@ -1404,7 +1404,7 @@
 	# ================= 右线：米山提携政府 =================
 	focus = {
 		id = JAP_american_absolute_government
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_stable_government
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_Elect_First_President
@@ -1493,7 +1493,7 @@
 	}
 	focus = {
 		id = JAP_labour_rights_law
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_labour_legislation
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_american_absolute_government
@@ -1519,7 +1519,7 @@
 	}
 	focus = {
 		id = JAP_american_economic_assistance
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_foreign_investments
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_american_absolute_government
@@ -1567,7 +1567,7 @@
 	}
 	focus = {
 		id = JAP_unite_farmer_association
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_agriculture
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_american_absolute_government
@@ -1593,7 +1593,7 @@
 	}
 	focus = {
 		id = JAP_american_experts
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_foreign_investments
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_american_economic_assistance
@@ -1619,7 +1619,7 @@
 	}
 	focus = {
 		id = JAP_force_farmer_membership
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_farmer
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_unite_farmer_association
@@ -1645,7 +1645,7 @@
 	}
 	focus = {
 		id = JAP_allow_farmer_autonomy
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_agriculture
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_unite_farmer_association
@@ -1687,7 +1687,7 @@
 	}
 	focus = {
 		id = JAP_consumer_production_command
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_light_industry
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_combined_manufacturing
@@ -1739,7 +1739,7 @@
 	}
 	focus = {
 		id = JAP_worse_than_imagined
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_paramilitary
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_report_on_Shibukawa_incident
@@ -1753,7 +1753,7 @@
 	}
 	focus = {
 		id = JAP_republic_security_council
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_red_guard
 		cost = 7.00
 		prerequisite = {
 			focus = JAP_worse_than_imagined
@@ -1815,7 +1815,7 @@
 	}
 	focus = {
 		id = JAP_survey_non_union_worker
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_labour_legislation
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_council_president_right
@@ -1842,7 +1842,7 @@
 	}
 	focus = {
 		id = JAP_identify_union_members
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_investigation
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_council_president_right
@@ -1867,7 +1867,7 @@
 		allow_branch = {
 			has_country_flag = JAP_Shibukawa_incident_flag
 		}
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_union_agreement
 		cost = 5.00
 		x = 39
 		y = 3
@@ -1886,7 +1886,7 @@
 	}
 	focus = {
 		id = JAP_farright_violence_deterrence
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_police_state
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_council_president_left
@@ -1931,7 +1931,7 @@
 	}
 	focus = {
 		id = JAP_national_security_act
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_police_state
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_survey_non_union_worker
@@ -1961,7 +1961,7 @@
 	# ================= 军线（劳动自卫队） =================
 	focus = {
 		id = JAP_assess_labour_defense_force
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_paramilitary
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_worse_than_imagined
@@ -1989,7 +1989,7 @@
 	}
 	focus = {
 		id = JAP_defense_negotiation_with_unions
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_debt_negotiations
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_calm_general_unions
@@ -2029,7 +2029,7 @@
 	}
 	focus = {
 		id = JAP_stick_with_worker_militia
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_paramilitary
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_defense_negotiation_with_unions
@@ -2049,7 +2049,7 @@
 	}
 	focus = {
 		id = JAP_fortify_border
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_castle
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_calm_general_unions
@@ -2082,7 +2082,7 @@
 	}
 	focus = {
 		id = JAP_hundred_thousand_recruitment
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_drafted_army
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_calm_general_unions
@@ -2102,7 +2102,7 @@
 	}
 	focus = {
 		id = JAP_independent_worker_airforce
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_air_command
 		cost = 7.00
 		prerequisite = {
 			focus = JAP_fortify_border
@@ -2129,7 +2129,7 @@
 	}
 	focus = {
 		id = JAP_reorganize_military_bureau
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_high_command
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_assess_labour_defense_force
@@ -2166,7 +2166,7 @@
 	}
 	focus = {
 		id = JAP_mechanized_red_army
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_mechanized_infantry
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_american_military_direction
@@ -2213,7 +2213,7 @@
 	}
 	focus = {
 		id = JAP_whampoa_experiences
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_officer
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_chinese_military_direction
@@ -2229,7 +2229,7 @@
 	}
 	focus = {
 		id = JAP_assess_frontline_squads
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_mobile_warfare
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_assess_labour_defense_force
@@ -2243,7 +2243,7 @@
 	}
 	focus = {
 		id = JAP_reinvite_imperial_officers
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_officer
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_assess_frontline_squads
@@ -2267,7 +2267,7 @@
 	}
 	focus = {
 		id = JAP_old_training_policy
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_training
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_reinvite_imperial_officers
@@ -2284,7 +2284,7 @@
 	}
 	focus = {
 		id = JAP_trust_military_bureau
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_high_command
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_assess_frontline_squads
@@ -2310,7 +2310,7 @@
 	}
 	focus = {
 		id = JAP_military_revolution_fervor
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_assess_frontline_squads
@@ -2352,7 +2352,7 @@
 	}
 	focus = {
 		id = JAP_reassess_worker_defense_force
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_paramilitary
 		cost = 10.00
 		prerequisite = {
 			focus = JAP_old_training_policy
@@ -2406,7 +2406,7 @@
 	}
 	focus = {
 		id = JAP_land_defense_forces
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_paramilitary
 		cost = 5.00
 		prerequisite = {
 			focus = JAP_posthumous_analysis_of_Nigata_battle
@@ -2546,7 +2546,7 @@
 	}
 	focus = {
 		id = JAP_Uno_korouha_economics_continued
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_culture2
 		cost = 5.00
 		x = 16
 		y = 16
@@ -2639,7 +2639,7 @@
 	}
 	focus = {
 		id = JAP_Uno_tax_and_monopoly_reform
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_privatization
 		cost = 6.00
 		x = 3
 		y = 17
@@ -2691,7 +2691,7 @@
 	}
 	focus = {
 		id = JAP_Uno_railway_nationalization
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_railroad
 		cost = 6.00
 		x = 6
 		y = 17
@@ -2748,7 +2748,7 @@
 	}
 	focus = {
 		id = JAP_Uno_reform_production_management
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_improve_industry
 		cost = 6.00
 		x = 13
 		y = 17
@@ -2773,7 +2773,7 @@
 	}
 	focus = {
 		id = JAP_Uno_improve_social_welfare_system
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_cash_stimulus_plan
 		cost = 6.00
 		x = 17
 		y = 17
@@ -2959,7 +2959,7 @@
 	}
 	focus = {
 		id = JAP_Uno_civil_publicness_program
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_government_deals
 		cost = 6.00
 		x = 32
 		y = 17
@@ -3035,7 +3035,7 @@
 	}
 	focus = {
 		id = JAP_Uno_secure_electricity_supply
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_electricity
 		cost = 7.00
 		x = 3
 		y = 18
@@ -3092,7 +3092,7 @@
 	}
 	focus = {
 		id = JAP_Uno_criticize_syndicalism
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_syndicalism
 		cost = 7.00
 		x = 5
 		y = 18
@@ -3117,7 +3117,7 @@
 	}
 	focus = {
 		id = JAP_Uno_adopt_labor_union_strengths
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_labour_legislation
 		cost = 7.00
 		x = 7
 		y = 18
@@ -3142,7 +3142,7 @@
 	}
 	focus = {
 		id = JAP_Uno_nationalize_output
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_takeover_industries
 		cost = 7.00
 		x = 9
 		y = 18
@@ -3175,7 +3175,7 @@
 	}
 	focus = {
 		id = JAP_Uno_nationalize_key_industries
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_takeover_industries
 		cost = 7.00
 		x = 11
 		y = 18
@@ -3258,7 +3258,7 @@
 	}
 	focus = {
 		id = JAP_Uno_food_rationing_and_price_control_act
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_price_controls
 		cost = 7.00
 		x = 17
 		y = 18
@@ -3314,7 +3314,7 @@
 	}
 	focus = {
 		id = JAP_Uno_socialist_party_backing
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_democratic_socialism
 		cost = 7.00
 		x = 19
 		y = 18
@@ -3336,7 +3336,7 @@
 	}
 	focus = {
 		id = JAP_Uno_national_economic_census
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_investigation
 		cost = 7.00
 		x = 21
 		y = 18
@@ -3450,7 +3450,7 @@
 	}
 	focus = {
 		id = JAP_Uno_mass_investment_in_research
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_design_equipment_standards
 		cost = 7.00
 		x = 27
 		y = 18
@@ -3501,7 +3501,7 @@
 	}
 	focus = {
 		id = JAP_Uno_law_of_value_and_freedom
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_market_socialism
 		cost = 7.00
 		x = 29
 		y = 18
@@ -3523,7 +3523,7 @@
 	}
 	focus = {
 		id = JAP_Uno_market_economy_intervention
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_market_socialism
 		cost = 7.00
 		x = 32
 		y = 18
@@ -3602,7 +3602,7 @@
 	}
 	focus = {
 		id = JAP_Uno_rationalize_state_industries
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_improve_industry
 		cost = 8.00
 		x = 4
 		y = 19
@@ -3625,7 +3625,7 @@
 	}
 	focus = {
 		id = JAP_Uno_central_fiscal_plan
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_banking_legislation
 		cost = 8.00
 		x = 6
 		y = 19
@@ -3644,7 +3644,7 @@
 	}
 	focus = {
 		id = JAP_Uno_equal_pay_policy
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_labour_legislation
 		cost = 8.00
 		x = 10
 		y = 19
@@ -3678,7 +3678,7 @@
 	}
 	focus = {
 		id = JAP_Uno_industry_specific_wage_program
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_labour_legislation
 		cost = 8.00
 		x = 12
 		y = 19
@@ -3724,7 +3724,7 @@
 	}
 	focus = {
 		id = JAP_Uno_farmer_worker_integration_program
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_farmer_and_worker
 		cost = 8.00
 		x = 17
 		y = 19
@@ -3777,7 +3777,7 @@
 	}
 	focus = {
 		id = JAP_Uno_eight_hour_workday
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_labour_legislation
 		cost = 8.00
 		x = 19
 		y = 19
@@ -3885,7 +3885,7 @@
 	}
 	focus = {
 		id = JAP_Uno_research_vacuum_tube_computer
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_culture2
 		cost = 8.00
 		x = 26
 		y = 19
@@ -3909,7 +3909,7 @@
 	}
 	focus = {
 		id = JAP_Uno_vocational_education_program
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_culture2
 		cost = 8.00
 		x = 28
 		y = 19
@@ -4030,7 +4030,7 @@
 	}
 	focus = {
 		id = JAP_Uno_rationalize_division_and_exchange
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_improve_industry
 		cost = 8.00
 		x = 33
 		y = 19
@@ -4052,7 +4052,7 @@
 	}
 	focus = {
 		id = JAP_Uno_japan_france_economic_pact
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_solidarity
 		cost = 9.00
 		x = 0
 		y = 20
@@ -4096,7 +4096,7 @@
 	}
 	focus = {
 		id = JAP_Uno_new_long_term_economic_plan
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_government_deals
 		cost = 9.00
 		x = 4
 		y = 20
@@ -4152,7 +4152,7 @@
 	}
 	focus = {
 		id = JAP_Uno_comprehensive_land_development_act
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_land_reform
 		cost = 9.00
 		x = 7
 		y = 20
@@ -4178,7 +4178,7 @@
 	}
 	focus = {
 		id = JAP_Uno_pigeonhole_housing_promotion
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_build_housing
 		cost = 9.00
 		x = 9
 		y = 20
@@ -4281,7 +4281,7 @@
 	}
 	focus = {
 		id = JAP_Uno_universal_pension_system
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_cash_stimulus_plan
 		cost = 9.00
 		x = 15
 		y = 20
@@ -4311,7 +4311,7 @@
 	}
 	focus = {
 		id = JAP_Uno_workers_education_and_culture_program
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_labour_legislation
 		cost = 9.00
 		x = 18
 		y = 20
@@ -4349,7 +4349,7 @@
 	}
 	focus = {
 		id = JAP_Uno_joint_industrial_revival_plan
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_improve_industry
 		cost = 9.00
 		x = 21
 		y = 20
@@ -4482,7 +4482,7 @@
 	}
 	focus = {
 		id = JAP_Uno_high_wage_regulation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_labour_legislation
 		cost = 9.00
 		x = 32
 		y = 20
@@ -4604,7 +4604,7 @@
 	}
 	focus = {
 		id = JAP_Uno_accelerate_urbanization
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_build_housing
 		cost = 10.00
 		x = 8
 		y = 21
@@ -4645,7 +4645,7 @@
 	}
 	focus = {
 		id = JAP_Uno_reform_education_system
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_culture2
 		cost = 10.00
 		x = 10
 		y = 21
@@ -4677,7 +4677,7 @@
 	}
 	focus = {
 		id = JAP_Uno_industrial_rise
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_heavy_industry
 		cost = 10.00
 		x = 12
 		y = 21
@@ -4704,7 +4704,7 @@
 	}
 	focus = {
 		id = JAP_Uno_occupational_safety_and_health_act
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_labour_legislation
 		cost = 10.00
 		x = 15
 		y = 21
@@ -4726,7 +4726,7 @@
 	}
 	focus = {
 		id = JAP_Uno_general_plan_outline
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_government_deals
 		cost = 10.00
 		x = 25
 		y = 21
@@ -4838,7 +4838,7 @@
 	}
 	focus = {
 		id = JAP_Uno_world_class_industrial_system
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 10.00
 		x = 11
 		y = 22
@@ -4879,7 +4879,7 @@
 	}
 	focus = {
 		id = JAP_Uno_innovative_urban_plan
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_build_housing
 		cost = 10.00
 		x = 18
 		y = 22
