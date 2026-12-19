@@ -13,6 +13,7 @@ ideas = {
 				democratic_drift = 0.05
 				improve_relations_maintain_cost_factor = -0.05
 				recruitable_population_factor = -0.05
+				can_master_build_for_us = 0
 			}
 		}
 		#遗忘年代的痕迹
@@ -120,5 +121,60 @@ ideas = {
 				research_speed_factor = -0.05
 			}
 		}
+
+		# R124 君士坦丁计划：负面精神阶梯（同名 idea 逐级减弱debuff，最后一段remove彻底消除）
+		# 乡村贫困：第2级（debuff减半）
+		ALG_rural_poverty_2 = {
+			name = ALG_rural_poverty
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.05
+				monthly_population = -0.025
+				supply_factor = -0.025
+				production_factory_efficiency_gain_factor = -0.025
+				communism_acceptance = -0.05
+				resistance_growth = 0.025
+			}
+		}
+		# 乡村贫困：第3级（debuff接近消除）
+		ALG_rural_poverty_3 = {
+			name = ALG_rural_poverty
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.02
+				monthly_population = -0.01
+				supply_factor = -0.01
+				production_factory_efficiency_gain_factor = -0.01
+				communism_acceptance = -0.02
+				resistance_growth = 0.01
+			}
+		}
+		# 工业化起步：第2级（debuff减半）
+		ALG_industrialization_beginnings_2 = {
+			name = ALG_industrialization_beginnings
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = -0.075
+				industrial_capacity_factory = -0.05
+				production_factory_max_efficiency_factor = -0.05
+				repair_speed_factor = -0.05
+				consumer_goods_factor = 0.025
+				production_factory_efficiency_gain_factor = -0.025
+			}
+		}
+		# 工业化起步：第3级（debuff接近消除）
+		ALG_industrialization_beginnings_3 = {
+			name = ALG_industrialization_beginnings
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = -0.03
+				industrial_capacity_factory = -0.02
+				production_factory_max_efficiency_factor = -0.02
+				repair_speed_factor = -0.02
+				consumer_goods_factor = 0.01
+				production_factory_efficiency_gain_factor = -0.01
+			}
+		}
+
 	}
 }

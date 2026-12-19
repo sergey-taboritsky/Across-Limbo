@@ -59,6 +59,9 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed INS_Sumatra_Planting_Expansion"
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = INS_capital_cost_2_tt
+			add_to_variable = { var = TNW_Agriculture_monthly_value value = 3 }
+			custom_effect_tooltip = TNW_dev_agr_month_rise_tt
+			add_manpower = 3000
 		}
 	}
 	focus = {
@@ -79,6 +82,8 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed INS_Raise_Procurement_Prices"
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = INS_capital_cost_2_tt
+			add_to_variable = { var = TNW_Affluence_monthly_value value = 3 }
+			custom_effect_tooltip = TNW_dev_wel_month_rise_tt
 		}
 	}
 	focus = {
@@ -211,6 +216,9 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed INS_Balance_Cash_Crops"
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
+			add_to_variable = { var = TNW_Agriculture_monthly_value value = 4 }
+			custom_effect_tooltip = TNW_dev_agr_month_rise_tt
+			add_manpower = 2000
 		}
 	}
 	focus = {
@@ -594,26 +602,7 @@ focus_tree = {
 			add_to_variable = { var = TNW_Literacy_level_monthly_value value = 5 }
 			custom_effect_tooltip = TNW_dev_edu_month_rise_tt
 			country_event = { id = INS_event.5 days = 1 }
-			if = {
-				limit = { has_idea = INS_five_year_plan_4 }
-				swap_ideas = { remove_idea = INS_five_year_plan_4 add_idea = INS_five_year_plan_5 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_3 }
-				swap_ideas = { remove_idea = INS_five_year_plan_3 add_idea = INS_five_year_plan_4 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_2 }
-				swap_ideas = { remove_idea = INS_five_year_plan_2 add_idea = INS_five_year_plan_3 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_1 }
-				swap_ideas = { remove_idea = INS_five_year_plan_1 add_idea = INS_five_year_plan_2 }
-			}
-			else = {
-				add_ideas = INS_five_year_plan_1
-			}
-			custom_effect_tooltip = INS_fyp_upgrade_tt
+			add_ideas = INS_five_year_plan
 		}
 	}
 	focus = {
@@ -635,22 +624,7 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed INS_Economic_Sovereignty_Movement"
 			add_to_variable = { var = capital_reserves value = -5 }
 			custom_effect_tooltip = INS_capital_cost_5_tt
-			if = {
-				limit = { has_idea = INS_econ_sovereignty_3 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_3 add_idea = INS_econ_sovereignty_4 }
-			}
-			else_if = {
-				limit = { has_idea = INS_econ_sovereignty_2 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_2 add_idea = INS_econ_sovereignty_3 }
-			}
-			else_if = {
-				limit = { has_idea = INS_econ_sovereignty_1 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_1 add_idea = INS_econ_sovereignty_2 }
-			}
-			else = {
-				add_ideas = INS_econ_sovereignty_1
-			}
-			custom_effect_tooltip = INS_econsov_upgrade_tt
+			add_ideas = INS_econ_sovereignty
 		}
 	}
 	focus = {
@@ -672,25 +646,12 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			if = {
-				limit = { has_idea = INS_five_year_plan_4 }
-				swap_ideas = { remove_idea = INS_five_year_plan_4 add_idea = INS_five_year_plan_5 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_3 }
-				swap_ideas = { remove_idea = INS_five_year_plan_3 add_idea = INS_five_year_plan_4 }
-			}
-			else_if = {
 				limit = { has_idea = INS_five_year_plan_2 }
 				swap_ideas = { remove_idea = INS_five_year_plan_2 add_idea = INS_five_year_plan_3 }
 			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_1 }
-				swap_ideas = { remove_idea = INS_five_year_plan_1 add_idea = INS_five_year_plan_2 }
-			}
 			else = {
-				add_ideas = INS_five_year_plan_1
+				swap_ideas = { remove_idea = INS_five_year_plan add_idea = INS_five_year_plan_2 }
 			}
-			custom_effect_tooltip = INS_fyp_upgrade_tt
 			add_offsite_building = { type = industrial_complex level = 1 }
 		}
 	}
@@ -715,25 +676,12 @@ focus_tree = {
 			add_to_variable = { var = TNW_Industrial_scale_monthly_value value = 5 }
 			custom_effect_tooltip = TNW_dev_ind_month_rise_tt
 			if = {
-				limit = { has_idea = INS_five_year_plan_4 }
-				swap_ideas = { remove_idea = INS_five_year_plan_4 add_idea = INS_five_year_plan_5 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_3 }
-				swap_ideas = { remove_idea = INS_five_year_plan_3 add_idea = INS_five_year_plan_4 }
-			}
-			else_if = {
 				limit = { has_idea = INS_five_year_plan_2 }
 				swap_ideas = { remove_idea = INS_five_year_plan_2 add_idea = INS_five_year_plan_3 }
 			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_1 }
-				swap_ideas = { remove_idea = INS_five_year_plan_1 add_idea = INS_five_year_plan_2 }
-			}
 			else = {
-				add_ideas = INS_five_year_plan_1
+				swap_ideas = { remove_idea = INS_five_year_plan add_idea = INS_five_year_plan_2 }
 			}
-			custom_effect_tooltip = INS_fyp_upgrade_tt
 			add_offsite_building = { type = industrial_complex level = 1 }
 		}
 	}
@@ -750,31 +698,13 @@ focus_tree = {
 				check_variable = { var = capital_reserves value = 10 compare = greater_than_or_equals }
 			}
 		}
-		prerequisite = { focus = INS_Import_Substitution focus = INS_Accelerate_Industrialization }
+		prerequisite = { focus = INS_Import_Substitution }
+		prerequisite = { focus = INS_Accelerate_Industrialization }
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed INS_Organize_Five_Year_Plan"
 			add_to_variable = { var = capital_reserves value = -10 }
 			custom_effect_tooltip = INS_capital_cost_10_tt
-			if = {
-				limit = { has_idea = INS_five_year_plan_4 }
-				swap_ideas = { remove_idea = INS_five_year_plan_4 add_idea = INS_five_year_plan_5 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_3 }
-				swap_ideas = { remove_idea = INS_five_year_plan_3 add_idea = INS_five_year_plan_4 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_2 }
-				swap_ideas = { remove_idea = INS_five_year_plan_2 add_idea = INS_five_year_plan_3 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_1 }
-				swap_ideas = { remove_idea = INS_five_year_plan_1 add_idea = INS_five_year_plan_2 }
-			}
-			else = {
-				add_ideas = INS_five_year_plan_1
-			}
-			custom_effect_tooltip = INS_fyp_upgrade_tt
+			swap_ideas = { remove_idea = INS_five_year_plan_3 add_idea = INS_five_year_plan_4 }
 			add_offsite_building = { type = industrial_complex level = 2 }
 		}
 	}
@@ -797,21 +727,12 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			if = {
-				limit = { has_idea = INS_econ_sovereignty_3 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_3 add_idea = INS_econ_sovereignty_4 }
-			}
-			else_if = {
 				limit = { has_idea = INS_econ_sovereignty_2 }
 				swap_ideas = { remove_idea = INS_econ_sovereignty_2 add_idea = INS_econ_sovereignty_3 }
 			}
-			else_if = {
-				limit = { has_idea = INS_econ_sovereignty_1 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_1 add_idea = INS_econ_sovereignty_2 }
-			}
 			else = {
-				add_ideas = INS_econ_sovereignty_1
+				swap_ideas = { remove_idea = INS_econ_sovereignty add_idea = INS_econ_sovereignty_2 }
 			}
-			custom_effect_tooltip = INS_econsov_upgrade_tt
 			add_offsite_building = { type = industrial_complex level = 1 }
 		}
 	}
@@ -834,21 +755,12 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			if = {
-				limit = { has_idea = INS_econ_sovereignty_3 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_3 add_idea = INS_econ_sovereignty_4 }
-			}
-			else_if = {
 				limit = { has_idea = INS_econ_sovereignty_2 }
 				swap_ideas = { remove_idea = INS_econ_sovereignty_2 add_idea = INS_econ_sovereignty_3 }
 			}
-			else_if = {
-				limit = { has_idea = INS_econ_sovereignty_1 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_1 add_idea = INS_econ_sovereignty_2 }
-			}
 			else = {
-				add_ideas = INS_econ_sovereignty_1
+				swap_ideas = { remove_idea = INS_econ_sovereignty add_idea = INS_econ_sovereignty_2 }
 			}
-			custom_effect_tooltip = INS_econsov_upgrade_tt
 		}
 	}
 	focus = {
@@ -864,27 +776,13 @@ focus_tree = {
 				check_variable = { var = capital_reserves value = 4 compare = greater_than_or_equals }
 			}
 		}
-		prerequisite = { focus = INS_Package_Confiscation focus = INS_Strengthen_Takeover }
+		prerequisite = { focus = INS_Package_Confiscation }
+		prerequisite = { focus = INS_Strengthen_Takeover }
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed INS_Manage_New_Enterprises"
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
-			if = {
-				limit = { has_idea = INS_econ_sovereignty_3 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_3 add_idea = INS_econ_sovereignty_4 }
-			}
-			else_if = {
-				limit = { has_idea = INS_econ_sovereignty_2 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_2 add_idea = INS_econ_sovereignty_3 }
-			}
-			else_if = {
-				limit = { has_idea = INS_econ_sovereignty_1 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_1 add_idea = INS_econ_sovereignty_2 }
-			}
-			else = {
-				add_ideas = INS_econ_sovereignty_1
-			}
-			custom_effect_tooltip = INS_econsov_upgrade_tt
+			swap_ideas = { remove_idea = INS_econ_sovereignty_3 add_idea = INS_econ_sovereignty_4 }
 			add_offsite_building = { type = industrial_complex level = 1 }
 		}
 	}
@@ -992,7 +890,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = INS_capital_cost_2_tt
 			add_to_variable = { INS_idf_research_speed = 0.05 }
-			#custom_effect_tooltip = INS_idf_research_speed_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1000,11 +897,7 @@ focus_tree = {
 				}
 			}
 			add_army_experience = 10
-			if = {
-				limit = { has_idea = INS_Tentara_Gado_Gado }
-				swap_ideas = { remove_idea = INS_Tentara_Gado_Gado add_idea = INS_Tentara_Gado_Gado_2 }
-			}
-			custom_effect_tooltip = INS_idf_upgrade_tt
+			swap_ideas = { remove_idea = INS_Tentara_Gado_Gado add_idea = INS_Tentara_Gado_Gado_2 }
 			army_experience = 10
 		}
 	}
@@ -1028,7 +921,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_xp_gain = 0.05 }
-			#custom_effect_tooltip = INS_idf_xp_gain_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1068,7 +960,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_army_org = 0.025 }
-			#custom_effect_tooltip = INS_idf_army_org_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1107,9 +998,7 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -5 }
 			custom_effect_tooltip = INS_capital_cost_5_tt
 			add_to_variable = { INS_idf_army_attack = 0.02 }
-			#custom_effect_tooltip = INS_idf_army_attack_tt
 			add_to_variable = { INS_idf_army_defence = 0.02 }
-			#custom_effect_tooltip = INS_idf_army_defence_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1140,7 +1029,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_army_defence = 0.03 }
-			#custom_effect_tooltip = INS_idf_army_defence_3_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1170,7 +1058,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_doctrine_cost = -0.05 }
-			#custom_effect_tooltip = INS_idf_doctrine_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1201,7 +1088,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_army_org = 0.025 }
-			#custom_effect_tooltip = INS_idf_army_org_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1232,7 +1118,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -5 }
 			custom_effect_tooltip = INS_capital_cost_5_tt
 			add_to_variable = { INS_idf_doctrine_cost = -0.05 }
-			#custom_effect_tooltip = INS_idf_doctrine_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1240,15 +1125,7 @@ focus_tree = {
 				}
 			}
 			add_army_experience = 10
-			if = {
-				limit = { has_idea = INS_Tentara_Gado_Gado_2 }
-				swap_ideas = { remove_idea = INS_Tentara_Gado_Gado_2 add_idea = INS_Tentara_Gado_Gado_3 }
-			}
-			else_if = {
-				limit = { has_idea = INS_Tentara_Gado_Gado }
-				swap_ideas = { remove_idea = INS_Tentara_Gado_Gado add_idea = INS_Tentara_Gado_Gado_3 }
-			}
-			custom_effect_tooltip = INS_idf_upgrade_tt
+			swap_ideas = { remove_idea = INS_Tentara_Gado_Gado_2 add_idea = INS_Tentara_Gado_Gado_3 }
 			army_experience = 10
 		}
 	}
@@ -1271,7 +1148,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_planning_speed = 0.05 }
-			#custom_effect_tooltip = INS_idf_planning_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1300,7 +1176,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_army_org = 0.025 }
-			#custom_effect_tooltip = INS_idf_army_org_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1330,9 +1205,7 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_research_speed = 0.05 }
-			#custom_effect_tooltip = INS_idf_research_speed_tt
 			add_to_variable = { INS_idf_xp_gain = 0.05 }
-			#custom_effect_tooltip = INS_idf_xp_gain_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1362,7 +1235,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = INS_capital_cost_2_tt
 			add_to_variable = { INS_idf_planning_speed = 0.05 }
-			#custom_effect_tooltip = INS_idf_planning_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1392,7 +1264,6 @@ focus_tree = {
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			country_event = { id = INS_event.9 days = 1 }
 			add_to_variable = { INS_idf_max_planning = 0.05 }
-			#custom_effect_tooltip = INS_idf_max_planning_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1421,7 +1292,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = INS_capital_cost_2_tt
 			add_to_variable = { INS_idf_army_attack = 0.02 }
-			#custom_effect_tooltip = INS_idf_army_attack_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1451,9 +1321,7 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_army_attack = 0.02 }
-			#custom_effect_tooltip = INS_idf_army_attack_tt
 			add_to_variable = { INS_idf_army_defence = 0.02 }
-			#custom_effect_tooltip = INS_idf_army_defence_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1483,9 +1351,7 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = INS_capital_cost_2_tt
 			add_to_variable = { INS_idf_army_org = 0.025 }
-			#custom_effect_tooltip = INS_idf_army_org_tt
 			add_to_variable = { INS_idf_planning_speed = 0.05 }
-			#custom_effect_tooltip = INS_idf_planning_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1514,7 +1380,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -10 }
 			custom_effect_tooltip = INS_capital_cost_10_tt
 			add_to_variable = { INS_idf_research_speed = 0.10 }
-			#custom_effect_tooltip = INS_idf_research_speed_10_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1522,18 +1387,7 @@ focus_tree = {
 				}
 			}
 			add_army_experience = 25
-			if = {
-				limit = { has_idea = INS_Tentara_Gado_Gado_3 }
-				remove_ideas = INS_Tentara_Gado_Gado_3
-			}
-			else_if = {
-				limit = { has_idea = INS_Tentara_Gado_Gado_2 }
-				remove_ideas = INS_Tentara_Gado_Gado_2
-			}
-			else_if = {
-				limit = { has_idea = INS_Tentara_Gado_Gado }
-				remove_ideas = INS_Tentara_Gado_Gado
-			}
+			remove_ideas = INS_Tentara_Gado_Gado_3
 			add_research_slot = 1
 			army_experience = 25
 		}

@@ -1,0 +1,2155 @@
+# FRA 法兰西公社联邦国策全图（由 AL法国.drawio 1:1 转写）
+# R100 生成，R102 统一文件命名/语义 focus id/树 id/持续国策位置；R105 装 drawio 增量去旧 AL 标记；R112 按最终版 drawio 补齐至177 focus/235 前置
+# 纯框架：仅 id / icon / prerequisite / available / x / y，无 cost、无 completion_reward
+# 横向 120=1、纵向 100=1；共 177 focus、235 前置链接
+# R113：树2根 FRA_all_peoples_committee、树3根 FRA_brazil_tour 均须先完成 FRA_reactivate_phalanstery_bureau
+# 树1：协调西欧重建（47 focus，x -11..6，y 0..14，根 FRA_rebuild_western_europe）
+# 树2：全法人民委员会（105 focus，x 12..46，y 0..13，根 FRA_all_peoples_committee）
+# 树3：加香主席的巴西之旅与双头开端（25 focus，x -22..-18，y 0..12，根 FRA_brazil_tour）
+focus_tree = {
+	continuous_focus_position = { x = 100 y = 2000 }
+	id = FRA_initial
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = FRA
+		}
+	}
+	default = yes
+	### ===== 第1棵树：协调西欧重建（47 focus）=====
+	### 协调西欧重建
+	focus = {
+		id = FRA_rebuild_western_europe
+		cost = 3
+		icon = GFX_goal_unknown
+		x = 0
+		y = 0
+	}
+	### 解散德国工业资产清点委员会
+	focus = {
+		id = FRA_dissolve_german_assets_board
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_rebuild_western_europe }
+		x = 0
+		y = 1
+	}
+	### 恢复莱茵河航运
+	focus = {
+		id = FRA_restore_rhine_shipping
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_dissolve_german_assets_board }
+		x = 0
+		y = 2
+	}
+	### 重组法兰克福合作社委员会
+	focus = {
+		id = FRA_reorganize_frankfurt_coops
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_dissolve_german_assets_board }
+		x = -2
+		y = 2
+	}
+	### 移交鲁尔煤钢托管局
+	focus = {
+		id = FRA_transfer_ruhr_trust
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_restore_rhine_shipping }
+		x = -1
+		y = 3
+	}
+	### 民选莱茵行政委员会
+	focus = {
+		id = FRA_elect_rhineland_council
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_restore_rhine_shipping }
+		x = 1
+		y = 3
+	}
+	### 解散莱茵托管领
+	focus = {
+		id = FRA_dissolve_rhineland_trust
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_transfer_ruhr_trust }
+		prerequisite = { focus = FRA_elect_rhineland_council }
+		x = 0
+		y = 4
+	}
+	### 稳定法郎币值
+	focus = {
+		id = FRA_stabilize_franc
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_rebuild_western_europe }
+		x = -3
+		y = 1
+	}
+	### 资助复员军人安置总署
+	focus = {
+		id = FRA_fund_demob_agency
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_stabilize_franc }
+		x = -4
+		y = 2
+	}
+	### 鼓励合作社的消费品生产
+	focus = {
+		id = FRA_promote_coops_consumer_goods
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_stabilize_franc }
+		x = -3
+		y = 3
+	}
+	### 启动工人住房三年计划
+	focus = {
+		id = FRA_workers_housing_three_year
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_reorganize_frankfurt_coops }
+		prerequisite = { focus = FRA_promote_coops_consumer_goods }
+		x = -2
+		y = 4
+	}
+	### 解除大宗物资的配给制
+	focus = {
+		id = FRA_end_bulk_rationing
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_fund_demob_agency }
+		x = -4
+		y = 4
+	}
+	### 推广残障军人合作社
+	focus = {
+		id = FRA_disabled_veteran_coops
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_fund_demob_agency }
+		x = -5
+		y = 3
+	}
+	### 实现欧陆电网互联
+	focus = {
+		id = FRA_european_grid_interconnect
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_dissolve_german_assets_board }
+		x = 2
+		y = 2
+	}
+	### 欧洲铁路网协定
+	focus = {
+		id = FRA_european_rail_pact
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_european_grid_interconnect }
+		prerequisite = { focus = FRA_food_mutual_aid_pact }
+		x = 2
+		y = 4
+	}
+	### 社会主义国际重建基金
+	focus = {
+		id = FRA_socialist_int_reconstruction
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_rebuild_western_europe }
+		x = 3
+		y = 1
+	}
+	### 粮食互助公约
+	focus = {
+		id = FRA_food_mutual_aid_pact
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_socialist_int_reconstruction }
+		x = 3
+		y = 3
+	}
+	### 工会国际的劳动调配
+	focus = {
+		id = FRA_union_int_labor_allocation
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_socialist_int_reconstruction }
+		x = 4
+		y = 2
+	}
+	### 重建成果国际博览会
+	focus = {
+		id = FRA_reconstruction_exposition
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_union_int_labor_allocation }
+		x = 4
+		y = 4
+	}
+	### 请求追加美利坚投资
+	focus = {
+		id = FRA_request_american_investment
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_union_int_labor_allocation }
+		x = 5
+		y = 3
+	}
+	### 重新激活法伦斯泰尔国际欧洲局
+	focus = {
+		id = FRA_reactivate_phalanstery_bureau
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_dissolve_rhineland_trust }
+		prerequisite = { focus = FRA_end_bulk_rationing }
+		prerequisite = { focus = FRA_reconstruction_exposition }
+		x = 0
+		y = 5
+	}
+	### 重启达摩克利斯计划
+	focus = {
+		id = FRA_restart_damocles
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_reactivate_phalanstery_bureau }
+		x = -6
+		y = 6
+	}
+	### 扩张约里奥·居里国家实验室
+	focus = {
+		id = FRA_expand_joliot_curie_lab
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_restart_damocles }
+		x = -8
+		y = 7
+	}
+	### 吸收海森堡的研究成果
+	focus = {
+		id = FRA_absorb_heisenberg_research
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_expand_joliot_curie_lab }
+		x = -9
+		y = 8
+	}
+	### 招揽威廉皇帝学会的前成员
+	focus = {
+		id = FRA_recruit_kaiser_wilhelm_fellows
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_expand_joliot_curie_lab }
+		x = -7
+		y = 8
+	}
+	### 解决裂变材料困境
+	focus = {
+		id = FRA_solve_fissile_material
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_restart_damocles }
+		x = -4
+		y = 7
+	}
+	### 成立重工委本土核材料勘探总局
+	focus = {
+		id = FRA_nuclear_material_survey
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_solve_fissile_material }
+		x = -5
+		y = 8
+	}
+	### 抢购国际市场材料库存
+	focus = {
+		id = FRA_buy_material_stockpiles
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_solve_fissile_material }
+		x = -3
+		y = 8
+	}
+	### 原子武器理论物理组
+	focus = {
+		id = FRA_atomic_theory_group
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_absorb_heisenberg_research }
+		prerequisite = { focus = FRA_recruit_kaiser_wilhelm_fellows }
+		x = -8
+		y = 9
+	}
+	### 兴建同位素分离中试厂
+	focus = {
+		id = FRA_isotope_separation_pilot
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_nuclear_material_survey }
+		prerequisite = { focus = FRA_buy_material_stockpiles }
+		x = -4
+		y = 9
+	}
+	### 重点投资离心分离
+	focus = {
+		id = FRA_invest_centrifuge
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_atomic_theory_group }
+		prerequisite = { focus = FRA_isotope_separation_pilot }
+		mutually_exclusive = { focus = FRA_invest_gas_diffusion focus = FRA_invest_heavy_water }
+		x = -6
+		y = 10
+	}
+	### 重点投资气体扩散
+	focus = {
+		id = FRA_invest_gas_diffusion
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_atomic_theory_group }
+		prerequisite = { focus = FRA_isotope_separation_pilot }
+		mutually_exclusive = { focus = FRA_invest_heavy_water focus = FRA_invest_centrifuge }
+		x = -8
+		y = 10
+	}
+	### 重点投资重水慢化
+	focus = {
+		id = FRA_invest_heavy_water
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_atomic_theory_group }
+		prerequisite = { focus = FRA_isotope_separation_pilot }
+		mutually_exclusive = { focus = FRA_invest_gas_diffusion focus = FRA_invest_centrifuge }
+		x = -4
+		y = 10
+	}
+	### 建成首个钚生产反应堆
+	focus = {
+		id = FRA_first_plutonium_reactor
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_invest_gas_diffusion focus = FRA_invest_heavy_water focus = FRA_invest_centrifuge }
+		x = -6
+		y = 11
+	}
+	### 成立原子能利用监督委员会
+	focus = {
+		id = FRA_atomic_oversight_committee
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_first_plutonium_reactor }
+		x = -10
+		y = 12
+	}
+	### 开展常规爆轰实验
+	focus = {
+		id = FRA_conventional_detonation_tests
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_first_plutonium_reactor }
+		x = -6
+		y = 12
+	}
+	### 核能民用的理论可能
+	focus = {
+		id = FRA_civil_nuclear_theory
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_first_plutonium_reactor }
+		x = -2
+		y = 12
+	}
+	### 动员流体力学研究员
+	focus = {
+		id = FRA_mobilize_fluid_dynamics
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_conventional_detonation_tests }
+		x = -7
+		y = 13
+	}
+	### 临界实验
+	focus = {
+		id = FRA_criticality_experiments
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_conventional_detonation_tests }
+		x = -5
+		y = 13
+	}
+	### 引爆一号试验装置
+	focus = {
+		id = FRA_device_one_test
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_mobilize_fluid_dynamics }
+		prerequisite = { focus = FRA_criticality_experiments }
+		x = -6
+		y = 14
+	}
+	### 对东方阵营的严格保密条例
+	focus = {
+		id = FRA_secrecy_east_bloc
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_atomic_oversight_committee }
+		x = -11
+		y = 13
+	}
+	### 核材料国际管制倡议
+	focus = {
+		id = FRA_int_nuclear_control
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_atomic_oversight_committee }
+		x = -9
+		y = 13
+	}
+	### 投资核防护与民防体系
+	focus = {
+		id = FRA_nuclear_protection_civil_defense
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_secrecy_east_bloc }
+		prerequisite = { focus = FRA_int_nuclear_control }
+		x = -10
+		y = 14
+	}
+	### 试制核能发电设施
+	focus = {
+		id = FRA_nuclear_power_plant
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_civil_nuclear_theory }
+		x = -3
+		y = 13
+	}
+	### 核动力舰船与飞行器
+	focus = {
+		id = FRA_nuclear_ships_aircraft
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_civil_nuclear_theory }
+		x = -1
+		y = 13
+	}
+	### 热核聚变实验
+	focus = {
+		id = FRA_thermonuclear_experiments
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_nuclear_power_plant }
+		prerequisite = { focus = FRA_nuclear_ships_aircraft }
+		x = -2
+		y = 14
+	}
+	### ===== 第2棵树：全法人民委员会（64 focus）=====
+	### 全法人民委员会
+	focus = {
+		id = FRA_all_peoples_committee
+		cost = 3
+		icon = GFX_goal_unknown
+		available = {
+			has_completed_focus = FRA_reactivate_phalanstery_bureau
+		}
+		x = 31
+		y = 0
+	}
+	### 完成战后经济恢复三年计划
+	focus = {
+		id = FRA_complete_three_year_recovery
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_complete_three_year_recovery"
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			add_research_slot = 1
+		}
+		prerequisite = { focus = FRA_economic_planning_commissariat }
+		x = 23
+		y = 2
+	}
+	### 第二个五年计划
+	focus = {
+		id = FRA_second_five_year_plan
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_second_five_year_plan"
+			add_to_variable = { var = FRA_planned_prod_speed_var value = 0.02 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_3 } }
+			set_country_flag = FRA_second_five_year_plan_active_flag
+			unlock_decision_tooltip = FRA_second_five_year_plan_decisions
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_complete_three_year_recovery }
+		prerequisite = { focus = FRA_complete_industrial_census }
+		x = 24
+		y = 3
+	}
+	### 经济计划人民委员部
+	focus = {
+		id = FRA_economic_planning_commissariat
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_economic_planning_commissariat"
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			add_research_slot = 1
+		}
+		prerequisite = { focus = FRA_all_peoples_committee }
+		x = 24
+		y = 1
+	}
+	### 完成工业门类普查
+	focus = {
+		id = FRA_complete_industrial_census
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_complete_industrial_census"
+			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.01 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_6 } }
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_economic_planning_commissariat }
+		x = 25
+		y = 2
+	}
+	### 移民与海外省工人委员会
+	focus = {
+		id = FRA_migrant_overseas_workers_committee
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_all_peoples_committee }
+		x = 31
+		y = 1
+	}
+	### 外交人民委员部
+	focus = {
+		id = FRA_foreign_affairs_commissariat
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_all_peoples_committee }
+		x = 38
+		y = 1
+	}
+	### 重组对阿尔及利亚共产党指导小组
+	focus = {
+		id = FRA_reorganize_algiers_pcf_group
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_migrant_overseas_workers_committee }
+		mutually_exclusive = { focus = FRA_formalize_overseas_territory_office }
+		x = 30
+		y = 2
+	}
+	### 正式化海外属地指导署
+	focus = {
+		id = FRA_formalize_overseas_territory_office
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_migrant_overseas_workers_committee }
+		mutually_exclusive = { focus = FRA_reorganize_algiers_pcf_group }
+		x = 32
+		y = 2
+	}
+	### 指导委员部分选举制
+	focus = {
+		id = FRA_partial_election_of_guides
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_reorganize_algiers_pcf_group }
+		x = 29
+		y = 3
+	}
+	### 扩张内陆各市政委员会
+	focus = {
+		id = FRA_expand_inland_municipal_councils
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_reorganize_algiers_pcf_group focus = FRA_formalize_overseas_territory_office }
+		x = 31
+		y = 3
+	}
+	### 打通阿尔及利亚移民工人登记机制
+	focus = {
+		id = FRA_algerian_migrant_registration
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_formalize_overseas_territory_office }
+		x = 33
+		y = 3
+	}
+	### 扩充阿拉伯裔国民自卫军
+	focus = {
+		id = FRA_expand_arab_national_guard
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_partial_election_of_guides }
+		prerequisite = { focus = FRA_expand_inland_municipal_councils }
+		x = 30
+		y = 4
+	}
+	### 改编人民军的阿尔及尔军团
+	focus = {
+		id = FRA_reorganize_algiers_legion
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_expand_inland_municipal_councils }
+		prerequisite = { focus = FRA_algerian_migrant_registration }
+		x = 32
+		y = 4
+	}
+	### 对齐海外领地兵役标准
+	focus = {
+		id = FRA_align_overseas_conscription
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_expand_arab_national_guard }
+		prerequisite = { focus = FRA_reorganize_algiers_legion }
+		x = 31
+		y = 5
+	}
+	### 重订阿尔及尔的财政关系
+	focus = {
+		id = FRA_renegotiate_algiers_finances
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_align_overseas_conscription }
+		x = 30
+		y = 6
+	}
+	### 赋权阿尔及利亚人民委员部
+	focus = {
+		id = FRA_empower_algerian_commissariat
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_align_overseas_conscription }
+		x = 32
+		y = 6
+	}
+	### 限制移民工委会权限
+	focus = {
+		id = FRA_curb_migrant_committee
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_empower_algerian_commissariat }
+		x = 31
+		y = 7
+	}
+	### 成立阿尔及利亚全体人民委员会
+	focus = {
+		id = FRA_algerian_all_peoples_committee
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_empower_algerian_commissariat }
+		x = 33
+		y = 7
+	}
+	### 北部海岸粮食自给计划
+	focus = {
+		id = FRA_north_coast_food_self_sufficiency
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_renegotiate_algiers_finances }
+		x = 30
+		y = 8
+	}
+	### 成立宗教事物人民委员会阿尔及尔办公室
+	focus = {
+		id = FRA_religious_affairs_algiers_office
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_curb_migrant_committee }
+		prerequisite = { focus = FRA_algerian_all_peoples_committee }
+		x = 32
+		y = 8
+	}
+	### 君士坦丁计划
+	focus = {
+		id = FRA_plan_de_constantine
+		cost = 3
+		icon = GFX_goal_unknown
+		available = {
+			custom_trigger_tooltip = { tooltip = FRA_capital_check_5_tt check_variable = { var = capital_reserves value = 5 compare = greater_than_or_equals } }
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_plan_de_constantine"
+			custom_effect_tooltip = FRA_capital_cost_5_tt
+			add_to_variable = { var = capital_reserves value = -5 }
+			ALG = {
+				if = { limit = { has_idea = ALG_industrialization_beginnings } swap_ideas = { remove_idea = ALG_industrialization_beginnings add_idea = ALG_industrialization_beginnings_2 } }
+				else = { swap_ideas = { remove_idea = ALG_industrialization_beginnings_2 add_idea = ALG_industrialization_beginnings_3 } }
+				custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+				add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+				clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			}
+		}
+		prerequisite = { focus = FRA_renegotiate_algiers_finances }
+		prerequisite = { focus = FRA_material_supply_balance }
+		x = 27
+		y = 7
+	}
+	### 推进南方土地国有化
+	focus = {
+		id = FRA_southern_land_nationalization
+		cost = 3
+		icon = GFX_goal_unknown
+		available = {
+			custom_trigger_tooltip = { tooltip = FRA_capital_check_3_tt check_variable = { var = capital_reserves value = 3 compare = greater_than_or_equals } }
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_southern_land_nationalization"
+			custom_effect_tooltip = FRA_capital_cost_3_tt
+			add_to_variable = { var = capital_reserves value = -3 }
+			ALG = {
+				if = { limit = { has_idea = ALG_rural_poverty } swap_ideas = { remove_idea = ALG_rural_poverty add_idea = ALG_rural_poverty_2 } }
+				else = { swap_ideas = { remove_idea = ALG_rural_poverty_2 add_idea = ALG_rural_poverty_3 } }
+				custom_effect_tooltip = TNW_dev_agr_prog_rise_tt
+				add_to_variable = { var = TNW_Agriculture_value value = 8 }
+				clamp_variable = { var = TNW_Agriculture_value max = 100 min = 0 }
+			}
+		}
+		prerequisite = { focus = FRA_plan_de_constantine }
+		x = 26
+		y = 8
+	}
+	### 阿特拉斯山脉北麓水利工程
+	focus = {
+		id = FRA_atlas_north_waterworks
+		cost = 3
+		icon = GFX_goal_unknown
+		available = {
+			custom_trigger_tooltip = { tooltip = FRA_capital_check_4_tt check_variable = { var = capital_reserves value = 4 compare = greater_than_or_equals } }
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_atlas_north_waterworks"
+			custom_effect_tooltip = FRA_capital_cost_4_tt
+			add_to_variable = { var = capital_reserves value = -4 }
+			ALG = {
+				custom_effect_tooltip = TNW_dev_agr_prog_rise_tt
+				add_to_variable = { var = TNW_Agriculture_value value = 6 }
+				clamp_variable = { var = TNW_Agriculture_value max = 100 min = 0 }
+			}
+		}
+		prerequisite = { focus = FRA_plan_de_constantine }
+		x = 28
+		y = 8
+	}
+	### 港口建设与城市化方案
+	focus = {
+		id = FRA_port_construction_urbanization
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_port_construction_urbanization"
+			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			add_to_variable = { var = capital_reserves value = 6 }
+			ALG = {
+				custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+				add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+				clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			}
+		}
+		prerequisite = { focus = FRA_southern_land_nationalization }
+		prerequisite = { focus = FRA_atlas_north_waterworks }
+		x = 27
+		y = 9
+	}
+	### 勘探撒哈拉沙漠资源
+	focus = {
+		id = FRA_survey_sahara_resources
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_survey_sahara_resources"
+			add_research_slot = 1
+			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			add_to_variable = { var = capital_reserves value = 3 }
+			ALG = {
+				add_research_slot = 1
+				custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+				add_to_variable = { var = TNW_Industrial_scale_value value = 6 }
+				clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			}
+		}
+		prerequisite = { focus = FRA_port_construction_urbanization }
+		x = 25
+		y = 10
+	}
+	### 处理本地教育的双轨制问题
+	focus = {
+		id = FRA_local_education_dual_track
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_local_education_dual_track"
+			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
+			add_to_variable = { var = TNW_Literacy_value value = 6 }
+			clamp_variable = { var = TNW_Literacy_value max = 100 min = 0 }
+			ALG = {
+				remove_ideas = { ALG_traces_of_forgotten_years ALG_islamist_separatist_specter }
+				custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
+				add_to_variable = { var = TNW_Literacy_value value = 8 }
+				clamp_variable = { var = TNW_Literacy_value max = 100 min = 0 }
+			}
+		}
+		prerequisite = { focus = FRA_port_construction_urbanization }
+		x = 29
+		y = 10
+	}
+	### 对主要公社的拆分重组
+	focus = {
+		id = FRA_split_major_communes
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_split_major_communes"
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			ALG = {
+				remove_ideas = { ALG_low_commune_coverage ALG_multiple_administration }
+				custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+				add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
+				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			}
+		}
+		prerequisite = { focus = FRA_port_construction_urbanization }
+		x = 27
+		y = 10
+	}
+	### 启动跨撒哈拉建设计划
+	focus = {
+		id = FRA_trans_sahara_project
+		cost = 3
+		icon = GFX_goal_unknown
+		available = {
+			custom_trigger_tooltip = { tooltip = FRA_capital_check_5_tt check_variable = { var = capital_reserves value = 5 compare = greater_than_or_equals } }
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_trans_sahara_project"
+			custom_effect_tooltip = FRA_capital_cost_5_tt
+			add_to_variable = { var = capital_reserves value = -5 }
+			ALG = {
+				if = { limit = { has_idea = ALG_industrialization_beginnings_2 } swap_ideas = { remove_idea = ALG_industrialization_beginnings_2 add_idea = ALG_industrialization_beginnings_3 } }
+				custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+				add_to_variable = { var = TNW_Industrial_scale_value value = 6 }
+				clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			}
+		}
+		prerequisite = { focus = FRA_survey_sahara_resources }
+		prerequisite = { focus = FRA_split_major_communes }
+		x = 26
+		y = 11
+	}
+	### 对南方农民的工业化改进
+	focus = {
+		id = FRA_industrialize_southern_farmers
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_industrialize_southern_farmers"
+			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			add_to_variable = { var = capital_reserves value = 5 }
+			ALG = {
+				if = { limit = { has_idea = ALG_rural_poverty_2 } swap_ideas = { remove_idea = ALG_rural_poverty_2 add_idea = ALG_rural_poverty_3 } }
+				custom_effect_tooltip = TNW_dev_agr_prog_rise_tt
+				add_to_variable = { var = TNW_Agriculture_value value = 8 }
+				clamp_variable = { var = TNW_Agriculture_value max = 100 min = 0 }
+			}
+		}
+		prerequisite = { focus = FRA_local_education_dual_track }
+		prerequisite = { focus = FRA_split_major_communes }
+		x = 28
+		y = 11
+	}
+	### 开发撒哈拉油气资源
+	focus = {
+		id = FRA_develop_sahara_oil_gas
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_develop_sahara_oil_gas"
+			add_research_slot = 1
+			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			add_to_variable = { var = capital_reserves value = 10 }
+			ALG = {
+				remove_ideas = { ALG_industrialization_beginnings_3 ALG_rural_poverty_3 }
+				add_research_slot = 1
+				custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+				add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+				clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			}
+		}
+		prerequisite = { focus = FRA_trans_sahara_project }
+		prerequisite = { focus = FRA_industrialize_southern_farmers }
+		x = 27
+		y = 12
+	}
+	### 统一公社与合作社报表
+	focus = {
+		id = FRA_unify_commune_coops_reports
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_unify_commune_coops_reports"
+			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.01 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_6 } }
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_second_five_year_plan }
+		mutually_exclusive = { focus = FRA_parallel_accounting_body }
+		x = 21
+		y = 4
+	}
+	### 设立平行核算机构
+	focus = {
+		id = FRA_parallel_accounting_body
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_parallel_accounting_body"
+			add_to_variable = { var = FRA_planned_research_var value = 0.01 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_4 } }
+			add_research_slot = 1
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_second_five_year_plan }
+		mutually_exclusive = { focus = FRA_unify_commune_coops_reports }
+		x = 23
+		y = 4
+	}
+	### 统一实物与工时尺度
+	focus = {
+		id = FRA_unify_physical_labor_metrics
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_unify_physical_labor_metrics"
+			add_to_variable = { var = FRA_planned_ind_cap_var value = 0.01 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_1 } }
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_second_five_year_plan }
+		x = 26
+		y = 4
+	}
+	### 归并合作社采购网
+	focus = {
+		id = FRA_merge_coops_procurement
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_merge_coops_procurement"
+			custom_effect_tooltip = TNW_econ_invest_up_tt
+			add_to_variable = { var = investment_willingness value = 0.02 }
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 8 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_unify_commune_coops_reports focus = FRA_parallel_accounting_body }
+		x = 22
+		y = 5
+	}
+	### 核准基本生活保障定额
+	focus = {
+		id = FRA_subsistence_quota
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_subsistence_quota"
+			add_to_variable = { var = FRA_planned_consumer_goods_var value = 0.01 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_5 } }
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 8 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_unify_physical_labor_metrics }
+		x = 26
+		y = 5
+	}
+	### 开放指标申诉通道
+	focus = {
+		id = FRA_target_appeal_channel
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_target_appeal_channel"
+			custom_effect_tooltip = TNW_econ_bank_up_tt
+			add_to_variable = { var = bank_investment_willingness value = 0.02 }
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_second_five_year_plan }
+		x = 24
+		y = 5
+	}
+	### 重建物资供应综合平衡
+	focus = {
+		id = FRA_material_supply_balance
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_material_supply_balance"
+			add_to_variable = { var = FRA_planned_prod_speed_var value = 0.01 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_2 } }
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_merge_coops_procurement }
+		prerequisite = { focus = FRA_subsistence_quota }
+		prerequisite = { focus = FRA_target_appeal_channel }
+		x = 24
+		y = 6
+	}
+	### 完成被打断的经济转型
+	focus = {
+		id = FRA_finish_interrupted_transition
+		cost = 3
+		available = { has_completed_focus = FRA_pcf_central_committee_special_session }
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_finish_interrupted_transition"
+			add_to_variable = { var = FRA_planned_prod_speed_var value = 0.02 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_3 } }
+			add_research_slot = 1
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 6 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_material_supply_balance }
+		mutually_exclusive = { focus = FRA_worker_reps_in_accounting }
+		x = 21
+		y = 7
+	}
+	### 提高核算机构的工人代表权
+	focus = {
+		id = FRA_worker_reps_in_accounting
+		cost = 3
+		available = { has_completed_focus = FRA_commune_council_emergency_agenda }
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_worker_reps_in_accounting"
+			add_to_variable = { var = FRA_planned_prod_speed_var value = 0.02 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_3 } }
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 8 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_material_supply_balance }
+		mutually_exclusive = { focus = FRA_finish_interrupted_transition }
+		x = 15
+		y = 7
+	}
+	### 实现欧洲统一
+	focus = {
+		id = FRA_european_unification
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_reactivate_phalanstery_bureau }
+		x = 6
+		y = 6
+	}
+	### 试点下放指标修订权
+	focus = {
+		id = FRA_devolve_target_revision
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_devolve_target_revision"
+			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.01 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_6 } }
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_worker_reps_in_accounting }
+		x = 15
+		y = 8
+	}
+	### 复核复杂劳动评定标准
+	focus = {
+		id = FRA_review_complex_labor_grade
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_review_complex_labor_grade"
+			add_to_variable = { var = FRA_planned_research_var value = 0.01 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_4 } }
+			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
+			add_to_variable = { var = TNW_Literacy_value value = 8 }
+			clamp_variable = { var = TNW_Literacy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_worker_reps_in_accounting }
+		x = 17
+		y = 8
+	}
+	### 施行核算与管理岗轮换制
+	focus = {
+		id = FRA_rotate_accounting_management
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_rotate_accounting_management"
+			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.01 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_6 } }
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_worker_reps_in_accounting }
+		x = 13
+		y = 8
+	}
+	### 工人参与管理
+	focus = {
+		id = FRA_workers_manage
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_workers_manage"
+			add_ideas = FRA_workers_control_spirit
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 8 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_devolve_target_revision }
+		x = 14
+		y = 9
+	}
+	### 干部参与劳动
+	focus = {
+		id = FRA_cadres_work
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_cadres_work"
+			add_to_variable = { var = FRA_planned_ind_cap_var value = 0.01 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_1 } }
+			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
+			add_to_variable = { var = TNW_Literacy_value value = 8 }
+			clamp_variable = { var = TNW_Literacy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_devolve_target_revision }
+		x = 16
+		y = 9
+	}
+	### 公开经济指标与核算尺度
+	focus = {
+		id = FRA_publish_accounting_metrics
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_publish_accounting_metrics"
+			add_to_variable = { var = FRA_planned_eff_gain_var value = 0.01 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_6 } }
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_rotate_accounting_management }
+		x = 13
+		y = 10
+	}
+	### 技术管理生产三岗结合
+	focus = {
+		id = FRA_three_post_combine
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_three_post_combine"
+			add_to_variable = { var = FRA_planned_ind_cap_var value = 0.01 }
+			effect_tooltip = { swap_ideas = { remove_idea = FRA_planned_economy_dummy_0 add_idea = FRA_planned_economy_dummy_1 } }
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_workers_manage }
+		prerequisite = { focus = FRA_cadres_work }
+		x = 15
+		y = 10
+	}
+	### 提高地方公社的经济反馈权限
+	focus = {
+		id = FRA_local_commune_economic_feedback
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_local_commune_economic_feedback"
+			add_ideas = FRA_commune_feedback_spirit
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_review_complex_labor_grade }
+		x = 17
+		y = 10
+	}
+	### 减少管理岗位的额外配给
+	focus = {
+		id = FRA_cut_managerial_perks
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_cut_managerial_perks"
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 8 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			add_to_variable = { var = capital_reserves value = 3 }
+		}
+		prerequisite = { focus = FRA_review_complex_labor_grade }
+		x = 18
+		y = 9
+	}
+	### 掐灭核算凭证的资本化萌芽
+	focus = {
+		id = FRA_block_voucher_capitalization
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_block_voucher_capitalization"
+			custom_effect_tooltip = TNW_econ_save_up_tt
+			add_to_variable = { var = willingness_to_save value = 0.02 }
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_cadres_work }
+		prerequisite = { focus = FRA_local_commune_economic_feedback }
+		x = 16
+		y = 11
+	}
+	### 生产计划的车间例会
+	focus = {
+		id = FRA_workshop_plan_meeting
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_workshop_plan_meeting"
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 200 }
+		}
+		prerequisite = { focus = FRA_workers_manage }
+		prerequisite = { focus = FRA_publish_accounting_metrics }
+		x = 14
+		y = 11
+	}
+	### 建立错误指标问责机制
+	focus = {
+		id = FRA_wrong_target_accountability
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_wrong_target_accountability"
+			add_research_slot = 1
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_publish_accounting_metrics }
+		x = 12
+		y = 11
+	}
+	### 推广合作社的独立核算制
+	focus = {
+		id = FRA_coops_independent_accounting
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_coops_independent_accounting"
+			custom_effect_tooltip = TNW_econ_bank_up_tt
+			add_to_variable = { var = bank_investment_willingness value = 0.02 }
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 8 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_finish_interrupted_transition }
+		x = 19
+		y = 8
+	}
+	### 推动成本会计标准化
+	focus = {
+		id = FRA_cost_accounting_standard
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_cost_accounting_standard"
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 200 }
+		}
+		prerequisite = { focus = FRA_finish_interrupted_transition }
+		x = 21
+		y = 8
+	}
+	### 以订货合同取代摊派任务
+	focus = {
+		id = FRA_contracts_replace_levies
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_contracts_replace_levies"
+			custom_effect_tooltip = TNW_econ_invest_up_tt
+			add_to_variable = { var = investment_willingness value = 0.02 }
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 6 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_finish_interrupted_transition }
+		x = 23
+		y = 8
+	}
+	### 确立社员基金分配制度
+	focus = {
+		id = FRA_member_fund_distribution
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_member_fund_distribution"
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 8 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			add_to_variable = { var = capital_reserves value = 3 }
+		}
+		prerequisite = { focus = FRA_coops_independent_accounting }
+		x = 19
+		y = 10
+	}
+	### 增加厂内专家的话语权
+	focus = {
+		id = FRA_expert_voice_in_factory
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_expert_voice_in_factory"
+			add_research_slot = 1
+			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
+			add_to_variable = { var = TNW_Literacy_value value = 8 }
+			clamp_variable = { var = TNW_Literacy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_contracts_replace_levies }
+		x = 22
+		y = 9
+	}
+	### 核定工序与岗位劳动定额
+	focus = {
+		id = FRA_labor_quota_by_post
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_labor_quota_by_post"
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 200 }
+		}
+		prerequisite = { focus = FRA_contracts_replace_levies }
+		x = 24
+		y = 9
+	}
+	### 施行经济要素效率的额外考核
+	focus = {
+		id = FRA_factor_efficiency_assessment
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_factor_efficiency_assessment"
+			add_research_slot = 1
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_cost_accounting_standard }
+		x = 21
+		y = 10
+	}
+	### 开展全行业成本对标
+	focus = {
+		id = FRA_industry_cost_benchmark
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_industry_cost_benchmark"
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+			custom_effect_tooltip = TNW_econ_bank_up_tt
+			add_to_variable = { var = bank_investment_willingness value = 0.02 }
+		}
+		prerequisite = { focus = FRA_cost_accounting_standard }
+		x = 20
+		y = 9
+	}
+	### 确立核算指标淘汰制
+	focus = {
+		id = FRA_accounting_metric_pruning
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_accounting_metric_pruning"
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			custom_effect_tooltip = TNW_econ_save_up_tt
+			add_to_variable = { var = willingness_to_save value = 0.02 }
+		}
+		prerequisite = { focus = FRA_contracts_replace_levies }
+		x = 23
+		y = 10
+	}
+	### 构建行业联合社
+	focus = {
+		id = FRA_industry_federation
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_industry_federation"
+			custom_effect_tooltip = TNW_econ_invest_up_tt
+			add_to_variable = { var = investment_willingness value = 0.02 }
+			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
+			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
+			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_member_fund_distribution }
+		x = 20
+		y = 11
+	}
+	### 劳动监督转向审计机构
+	focus = {
+		id = FRA_labor_supervision_to_audit
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_labor_supervision_to_audit"
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
+			add_to_variable = { var = TNW_Affluence_value value = 6 }
+			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_accounting_metric_pruning }
+		x = 22
+		y = 11
+	}
+	### 设立经济仲裁法庭
+	focus = {
+		id = FRA_economic_arbitration_court
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed FRA_economic_arbitration_court"
+			add_ideas = FRA_arbitration_spirit
+			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
+			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
+			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
+		}
+		prerequisite = { focus = FRA_factor_efficiency_assessment }
+		prerequisite = { focus = FRA_industry_federation }
+		prerequisite = { focus = FRA_labor_supervision_to_audit }
+		x = 21
+		y = 12
+	}
+
+### ===== 第2棵树新增：外交人民委员部国际线（41 focus）=====
+	### 亚洲交火线
+	focus = {
+		id = FRA_asian_frontline
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_foreign_affairs_commissariat }
+		x = 36
+		y = 2
+	}
+	### 反帝国主义的前盟友
+	focus = {
+		id = FRA_anti_imperialist_former_allies
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_foreign_affairs_commissariat }
+		x = 40
+		y = 2
+	}
+	### 处理中欧危机火药桶
+	focus = {
+		id = FRA_manage_central_european_powder_keg
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_anti_imperialist_former_allies }
+		mutually_exclusive = { focus = FRA_consolidate_revolutionary_european_front }
+		x = 39
+		y = 3
+	}
+	### 巩固革命的欧洲前线
+	focus = {
+		id = FRA_consolidate_revolutionary_european_front
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_anti_imperialist_former_allies }
+		mutually_exclusive = { focus = FRA_manage_central_european_powder_keg }
+		x = 41
+		y = 3
+	}
+	### 维持德意志非军事化基本共识
+	focus = {
+		id = FRA_maintain_german_demilitarization_consensus
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_manage_central_european_powder_keg }
+		x = 39
+		y = 4
+	}
+	### 加速红色德国的再武装
+	focus = {
+		id = FRA_accelerate_red_germany_rearmament
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_consolidate_revolutionary_european_front }
+		x = 41
+		y = 4
+	}
+	### 支援巴尔干盟国
+	focus = {
+		id = FRA_support_balkan_allies
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_maintain_german_demilitarization_consensus }
+		prerequisite = { focus = FRA_accelerate_red_germany_rearmament }
+		x = 40
+		y = 5
+	}
+	### 巩固与国民党的间接联盟
+	focus = {
+		id = FRA_consolidate_indirect_kuomintang_alliance
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_asian_frontline }
+		x = 36
+		y = 3
+	}
+	### 开展法伦斯泰尔国际亚洲项目
+	focus = {
+		id = FRA_launch_phalanstere_international_asia_project
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_consolidate_indirect_kuomintang_alliance }
+		x = 37
+		y = 4
+	}
+	### 讨论维持日本驻军的必要性
+	focus = {
+		id = FRA_debate_japanese_garrison_necessity
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_consolidate_indirect_kuomintang_alliance }
+		x = 35
+		y = 4
+	}
+	### 争取加尔各答的最后尝试
+	focus = {
+		id = FRA_final_calcutta_attempt
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_launch_phalanstere_international_asia_project }
+		x = 37
+		y = 5
+	}
+	### 铁幕时代
+	focus = {
+		id = FRA_iron_curtain_era
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_support_balkan_allies }
+		prerequisite = { focus = FRA_final_calcutta_attempt }
+		x = 38
+		y = 6
+	}
+	### 社会主义的国际前哨
+	focus = {
+		id = FRA_socialist_international_outpost
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_iron_curtain_era }
+		x = 35
+		y = 7
+	}
+	### 围剿亚非拉的斯沃博达分子
+	focus = {
+		id = FRA_suppress_svoboda_in_asia_africa_latin_america
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_iron_curtain_era }
+		x = 41
+		y = 7
+	}
+	### 追杀前政权余部
+	focus = {
+		id = FRA_pursue_former_regime_remnants
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_suppress_svoboda_in_asia_africa_latin_america }
+		x = 39
+		y = 8
+	}
+	### 针对帝国殖民地残余
+	focus = {
+		id = FRA_target_imperial_colonial_remnants
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_pursue_former_regime_remnants }
+		mutually_exclusive = { focus = FRA_target_independent_anti_socialist_regimes }
+		x = 38
+		y = 9
+	}
+	### 针对独立反社会主义政权
+	focus = {
+		id = FRA_target_independent_anti_socialist_regimes
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_party_relations_support_foreign_strategy }
+		mutually_exclusive = { focus = FRA_target_imperial_colonial_remnants }
+		x = 40
+		y = 9
+	}
+	### 党际关系配合外交战略
+	focus = {
+		id = FRA_party_relations_support_foreign_strategy
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_suppress_svoboda_in_asia_africa_latin_america }
+		x = 41
+		y = 8
+	}
+	### 构建西非包围网
+	focus = {
+		id = FRA_build_west_african_encirclement
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_target_imperial_colonial_remnants focus = FRA_target_independent_anti_socialist_regimes }
+		x = 39
+		y = 10
+	}
+	### 支持社会主义工人国际的主观能动性
+	focus = {
+		id = FRA_support_socialist_workers_international_initiative
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_party_relations_support_foreign_strategy }
+		x = 41
+		y = 10
+	}
+	### 从世界边缘到革命中心
+	focus = {
+		id = FRA_from_world_periphery_to_revolutionary_center
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_suppress_svoboda_in_asia_africa_latin_america }
+		x = 43
+		y = 8
+	}
+	### 制裁普拉塔河同盟
+	focus = {
+		id = FRA_sanction_plata_alliance
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_from_world_periphery_to_revolutionary_center }
+		x = 42
+		y = 9
+	}
+	### 反对东南亚的新兴反动民族主义
+	focus = {
+		id = FRA_oppose_new_reactionary_nationalism_in_sea
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_from_world_periphery_to_revolutionary_center }
+		x = 44
+		y = 9
+	}
+	### 以弱胜强的博弈
+	focus = {
+		id = FRA_weak_overpowering_strong_gamble
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_sanction_plata_alliance }
+		prerequisite = { focus = FRA_oppose_new_reactionary_nationalism_in_sea }
+		x = 43
+		y = 10
+	}
+	### 支持马菲澳的群岛包围网
+	focus = {
+		id = FRA_support_mafiao_archipelago_encirclement
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_weak_overpowering_strong_gamble }
+		x = 41
+		y = 11
+	}
+	### 插手缅甸与柬埔寨事物
+	focus = {
+		id = FRA_intervene_in_burma_cambodia
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_weak_overpowering_strong_gamble }
+		x = 43
+		y = 11
+	}
+	### 处理乌拉圭分裂
+	focus = {
+		id = FRA_handle_uruguayan_split
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_weak_overpowering_strong_gamble }
+		x = 45
+		y = 11
+	}
+	### 多米诺效应
+	focus = {
+		id = FRA_domino_effect
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_support_mafiao_archipelago_encirclement }
+		prerequisite = { focus = FRA_intervene_in_burma_cambodia }
+		x = 42
+		y = 12
+	}
+	### 接纳美洲流亡者
+	focus = {
+		id = FRA_accept_americas_exiles
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_handle_uruguayan_split }
+		x = 44
+		y = 12
+	}
+	### 加深与美利坚和巴西的情报合作
+	focus = {
+		id = FRA_deepen_us_brazil_intelligence_cooperation
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_handle_uruguayan_split }
+		x = 46
+		y = 12
+	}
+	### 截断安第斯山战略
+	focus = {
+		id = FRA_cut_andean_strategy
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_handle_uruguayan_split }
+		x = 45
+		y = 13
+	}
+	### 动摇中非各政权
+	focus = {
+		id = FRA_destabilize_central_african_regimes
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_build_west_african_encirclement }
+		x = 39
+		y = 11
+	}
+	### 东南亚仲裁行动
+	focus = {
+		id = FRA_southeast_asia_arbitration_action
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_socialist_international_outpost }
+		x = 34
+		y = 8
+	}
+	### 扩张全欧驻军
+	focus = {
+		id = FRA_expand_pan_european_garrisons
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_socialist_international_outpost }
+		x = 36
+		y = 8
+	}
+	### 打造地区革命辐射中心
+	focus = {
+		id = FRA_build_regional_revolutionary_radiation_center
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_southeast_asia_arbitration_action }
+		prerequisite = { focus = FRA_expand_pan_european_garrisons }
+		x = 35
+		y = 9
+	}
+	### 科尼亚战略
+	focus = {
+		id = FRA_konya_strategy
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_build_regional_revolutionary_radiation_center }
+		x = 37
+		y = 10
+	}
+	### 堪培拉战略
+	focus = {
+		id = FRA_canberra_strategy
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_build_regional_revolutionary_radiation_center }
+		x = 35
+		y = 10
+	}
+	### 达喀尔战略
+	focus = {
+		id = FRA_dakar_strategy
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_build_regional_revolutionary_radiation_center }
+		x = 33
+		y = 10
+	}
+	### 里约战略
+	focus = {
+		id = FRA_rio_strategy
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_build_regional_revolutionary_radiation_center }
+		x = 34
+		y = 11
+	}
+	### 关注叙利亚与伊拉克的新变化
+	focus = {
+		id = FRA_monitor_syria_iraq_changes
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_konya_strategy }
+		x = 36
+		y = 11
+	}
+	### 巩固的黎波里革命副中心
+	focus = {
+		id = FRA_consolidate_tripoli_revolutionary_subcenter
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_konya_strategy }
+		x = 37
+		y = 12
+	}
+
+### ===== 第3棵树：加香主席的巴西之旅与双头开端（25 focus）=====
+	### 加香主席的巴西之旅
+	focus = {
+		id = FRA_brazil_tour
+		cost = 3
+		icon = GFX_goal_unknown
+		available = {
+			has_completed_focus = FRA_reactivate_phalanstery_bureau
+		}
+		x = -20
+		y = 0
+	}
+	### 为政权临时交接背书
+	focus = {
+		id = FRA_back_temporary_transfer_of_power
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_brazil_tour }
+		x = -19
+		y = 1
+	}
+	### 筹备政治与农业团队
+	focus = {
+		id = FRA_prepare_political_agricultural_team
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			country_event = { id = FRA_event.5 days = 20 }
+		}
+		prerequisite = { focus = FRA_brazil_tour }
+		x = -22
+		y = 1
+	}
+	### 考察巴西布尔什维克体制
+	focus = {
+		id = FRA_study_brazilian_bolshevism
+		cost = 0
+		available = { always = no }
+		icon = GFX_goal_unknown
+		completion_reward = {
+			custom_effect_tooltip = FRA_brazil_study_effect_tt
+		}
+		prerequisite = { focus = FRA_prepare_political_agricultural_team }
+		x = -22
+		y = 2
+	}
+	### 观摩热带农业
+	focus = {
+		id = FRA_observe_tropical_agriculture
+		cost = 0
+		available = { always = no }
+		icon = GFX_goal_unknown
+		completion_reward = {
+			custom_effect_tooltip = FRA_brazil_agriculture_effect_tt
+		}
+		prerequisite = { focus = FRA_study_brazilian_bolshevism }
+		x = -22
+		y = 3
+	}
+	### 访问亚马逊雨林集体化试点中心
+	focus = {
+		id = FRA_visit_amazon_collectivization_pilot
+		cost = 0
+		available = { always = no }
+		icon = GFX_goal_unknown
+		completion_reward = {
+			custom_effect_tooltip = FRA_brazil_amazon_effect_tt
+		}
+		prerequisite = { focus = FRA_observe_tropical_agriculture }
+		x = -22
+		y = 4
+	}
+	### 主席的归国演讲
+	focus = {
+		id = FRA_presidents_return_speech
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_visit_amazon_collectivization_pilot }
+		prerequisite = { focus = FRA_fill_domestic_vacuum_during_tour }
+		x = -20
+		y = 5
+	}
+	### 转型时代的终结
+	focus = {
+		id = FRA_end_of_transition_era
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			country_event = { id = FRA_event.2 days = 3 }
+		}
+		prerequisite = { focus = FRA_presidents_return_speech }
+		x = -20
+		y = 6
+	}
+	### 中理会主席特雷特
+	focus = {
+		id = FRA_council_president_treint
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_end_of_transition_era }
+		x = -22
+		y = 7
+	}
+	### 第一书记苏瓦林
+	focus = {
+		id = FRA_first_secretary_souvarine
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_end_of_transition_era }
+		x = -18
+		y = 7
+	}
+
+	### 举办工人国际临时会议
+	focus = {
+		id = FRA_convene_workers_international_provisional_conference
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_back_temporary_transfer_of_power }
+		x = -20
+		y = 2
+	}
+	### 磨合官僚集团和新领导层
+	focus = {
+		id = FRA_integrate_bureaucracy_new_leadership
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_back_temporary_transfer_of_power }
+		x = -18
+		y = 2
+	}
+	### 稳住英美同盟
+	focus = {
+		id = FRA_stabilize_anglo_american_alliance
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_convene_workers_international_provisional_conference }
+		x = -20
+		y = 3
+	}
+	### 逐步替换内阁部长
+	focus = {
+		id = FRA_gradually_replace_cabinet_ministers
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_integrate_bureaucracy_new_leadership }
+		x = -18
+		y = 3
+	}
+	### 填补主席出访时的国内真空
+	focus = {
+		id = FRA_fill_domestic_vacuum_during_tour
+		cost = 3
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_stabilize_anglo_american_alliance }
+		prerequisite = { focus = FRA_gradually_replace_cabinet_ministers }
+		x = -19
+		y = 4
+	}
+	### 社工国际：收紧成员资格评审
+	focus = {
+		id = FRA_socialist_international_tighten_membership_review
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			set_temp_variable = { FRA_leaning_shift_var = -16 }
+			FRA_shift_third_international_effect = yes
+		}
+		prerequisite = { focus = FRA_council_president_treint }
+		mutually_exclusive = { focus = FRA_socialist_international_emphasize_institutional_reform }
+		x = -21
+		y = 8
+	}
+	### 社工国际：重视制度革新
+	focus = {
+		id = FRA_socialist_international_emphasize_institutional_reform
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			set_temp_variable = { FRA_leaning_shift_var = 16 }
+			FRA_shift_third_international_effect = yes
+		}
+		prerequisite = { focus = FRA_first_secretary_souvarine }
+		mutually_exclusive = { focus = FRA_socialist_international_tighten_membership_review }
+		x = -19
+		y = 8
+	}
+	### 双重军队：强化人民军驻德集群
+	focus = {
+		id = FRA_dual_army_strengthen_peoples_army_germany
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			set_temp_variable = { FRA_leaning_shift_var = -16 }
+			FRA_shift_red_army_high_command_effect = yes
+		}
+		prerequisite = { focus = FRA_socialist_international_tighten_membership_review focus = FRA_socialist_international_emphasize_institutional_reform }
+		mutually_exclusive = { focus = FRA_dual_army_upgrade_national_guard_equipment }
+		x = -21
+		y = 9
+	}
+	### 双重军队：更新国民自卫军装备
+	focus = {
+		id = FRA_dual_army_upgrade_national_guard_equipment
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			set_temp_variable = { FRA_leaning_shift_var = 16 }
+			FRA_shift_red_army_high_command_effect = yes
+		}
+		prerequisite = { focus = FRA_socialist_international_tighten_membership_review focus = FRA_socialist_international_emphasize_institutional_reform }
+		mutually_exclusive = { focus = FRA_dual_army_strengthen_peoples_army_germany }
+		x = -19
+		y = 9
+	}
+	### 公社体制：合并冗余微型公社
+	focus = {
+		id = FRA_commune_system_merge_redundant_micro_communes
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			set_temp_variable = { FRA_leaning_shift_var = -16 }
+			FRA_shift_commune_council_effect = yes
+		}
+		prerequisite = { focus = FRA_dual_army_strengthen_peoples_army_germany focus = FRA_dual_army_upgrade_national_guard_equipment }
+		mutually_exclusive = { focus = FRA_commune_system_split_oversized_communes }
+		x = -21
+		y = 10
+	}
+	### 公社体制：拆分独立性强的巨型公社
+	focus = {
+		id = FRA_commune_system_split_oversized_communes
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			set_temp_variable = { FRA_leaning_shift_var = 16 }
+			FRA_shift_commune_council_effect = yes
+		}
+		prerequisite = { focus = FRA_dual_army_strengthen_peoples_army_germany focus = FRA_dual_army_upgrade_national_guard_equipment }
+		mutually_exclusive = { focus = FRA_commune_system_merge_redundant_micro_communes }
+		x = -19
+		y = 10
+	}
+	### 市政委员会：削弱自主权
+	focus = {
+		id = FRA_municipal_committee_curtail_autonomy
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			set_temp_variable = { FRA_leaning_shift_var = -16 }
+			FRA_shift_party_central_effect = yes
+		}
+		prerequisite = { focus = FRA_commune_system_merge_redundant_micro_communes focus = FRA_commune_system_split_oversized_communes }
+		mutually_exclusive = { focus = FRA_municipal_committee_strengthen_executive }
+		x = -21
+		y = 11
+	}
+	### 市政委员会：强化行政权
+	focus = {
+		id = FRA_municipal_committee_strengthen_executive
+		cost = 3
+		icon = GFX_goal_unknown
+		completion_reward = {
+			set_temp_variable = { FRA_leaning_shift_var = 16 }
+			FRA_shift_party_central_effect = yes
+		}
+		prerequisite = { focus = FRA_commune_system_merge_redundant_micro_communes focus = FRA_commune_system_split_oversized_communes }
+		mutually_exclusive = { focus = FRA_municipal_committee_curtail_autonomy }
+		x = -19
+		y = 11
+	}
+	### 法共中央委员会特别会议
+	focus = {
+		id = FRA_pcf_central_committee_special_session
+		cost = 0
+		available = { always = no }
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_council_president_treint }
+		mutually_exclusive = { focus = FRA_commune_council_emergency_agenda }
+		x = -22
+		y = 12
+	}
+	### 公社理事会紧急议程
+	focus = {
+		id = FRA_commune_council_emergency_agenda
+		cost = 0
+		available = { always = no }
+		icon = GFX_goal_unknown
+		prerequisite = { focus = FRA_first_secretary_souvarine }
+		mutually_exclusive = { focus = FRA_pcf_central_committee_special_session }
+		x = -18
+		y = 12
+	}
+### 后续留白：双头政权的命运在本轮只开两个头，余下节点待后续裁定
+}
