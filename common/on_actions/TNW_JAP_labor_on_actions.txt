@@ -1,0 +1,19 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			JAP = {
+				JAP_ui_init = yes
+			}
+		}
+	}
+	on_daily_JAP = {
+		effect = {
+			JAP_ui_day = yes
+		}
+	}
+	on_monthly_JAP = {
+		effect = {
+			JAP_ui_month = yes
+		}
+	}
+}

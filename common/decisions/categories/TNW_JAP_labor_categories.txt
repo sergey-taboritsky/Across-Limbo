@@ -1,0 +1,8 @@
+JAP_ui_sanbetsu_category = {
+	icon = GFX_JAP_ui_conference_icon
+	allowed = { original_tag = JAP }
+	visible = { check_variable = { JAP_GTU > 0 } }
+	visible_when_empty = yes
+	scripted_gui = TNW_JAP_sanbetsu_panel
+	priority = 890
+}

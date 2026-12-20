@@ -1,0 +1,808 @@
+defined_text = {
+	name = GetJAPUIResult
+	text = {
+		trigger = { check_variable = { JAP_ui_result = 1 } }
+		localization_key = JAP_ui_Result_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_result = 2 } }
+		localization_key = JAP_ui_Result_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_result = 3 } }
+		localization_key = JAP_ui_Result_2
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_result = 4 } }
+		localization_key = JAP_ui_Result_3
+	}
+	text = {
+		localization_key = JAP_ui_Result_4
+	}
+}
+
+defined_text = {
+	name = GetJAPUIResultText
+	text = {
+		trigger = { check_variable = { JAP_ui_result = 1 } }
+		localization_key = JAP_ui_ResultText_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_result = 2 } }
+		localization_key = JAP_ui_ResultText_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_result = 3 } }
+		localization_key = JAP_ui_ResultText_2
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_result = 4 } }
+		localization_key = JAP_ui_ResultText_3
+	}
+	text = {
+		localization_key = JAP_ui_ResultText_4
+	}
+}
+
+defined_text = {
+	name = GetJAPUILastSeason
+	text = {
+		trigger = { check_variable = { JAP_ui_season = 2 } }
+		localization_key = JAP_ui_LastSeason_0
+	}
+	text = {
+		localization_key = JAP_ui_LastSeason_1
+	}
+}
+
+defined_text = {
+	name = GetJAPUIRegion
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 1 } }
+		localization_key = JAP_ui_Region_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 2 } }
+		localization_key = JAP_ui_Region_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 3 } }
+		localization_key = JAP_ui_Region_2
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 4 } }
+		localization_key = JAP_ui_Region_3
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 5 } }
+		localization_key = JAP_ui_Region_4
+	}
+	text = {
+		localization_key = JAP_ui_Region_5
+	}
+}
+
+defined_text = {
+	name = GetJAPUIIndustry
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 1 } }
+		localization_key = JAP_ui_Industry_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 2 } }
+		localization_key = JAP_ui_Industry_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 3 } }
+		localization_key = JAP_ui_Industry_2
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 4 } }
+		localization_key = JAP_ui_Industry_3
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 5 } }
+		localization_key = JAP_ui_Industry_4
+	}
+	text = {
+		localization_key = JAP_ui_Industry_5
+	}
+}
+
+defined_text = {
+	name = GetJAPUIHistory
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 1 } }
+		localization_key = JAP_ui_History_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 2 } }
+		localization_key = JAP_ui_History_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 3 } }
+		localization_key = JAP_ui_History_2
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 4 } }
+		localization_key = JAP_ui_History_3
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 5 } }
+		localization_key = JAP_ui_History_4
+	}
+	text = {
+		localization_key = JAP_ui_History_5
+	}
+}
+
+defined_text = {
+	name = GetJAPUIUnion
+	text = {
+		trigger = { check_variable = { JAP_ui_view_union = 1 } }
+		localization_key = JAP_ui_Union_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_view_union = 2 } }
+		localization_key = JAP_ui_Union_1
+	}
+	text = {
+		localization_key = JAP_ui_Union_2
+	}
+}
+
+defined_text = {
+	name = GetJAPUINational
+	text = {
+		trigger = { check_variable = { JAP_ui_leading = 1 } }
+		localization_key = JAP_ui_National_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_leading = 2 } }
+		localization_key = JAP_ui_National_1
+	}
+	text = {
+		localization_key = JAP_ui_National_2
+	}
+}
+
+defined_text = {
+	name = GetJAPUIParty
+	text = {
+		trigger = { check_variable = { JAP_ui_view_chair = 1 } }
+		localization_key = JAP_ui_Party_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_view_chair = 2 } }
+		localization_key = JAP_ui_Party_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_view_chair = 3 } }
+		localization_key = JAP_ui_Party_2
+	}
+	text = {
+		localization_key = JAP_ui_Party_3
+	}
+}
+
+defined_text = {
+	name = GetJAPUIChair0
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 1 } }
+		localization_key = JAP_ui_Chair0_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 2 } }
+		localization_key = JAP_ui_Chair0_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 3 } }
+		localization_key = JAP_ui_Chair0_2
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 4 } }
+		localization_key = JAP_ui_Chair0_3
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 5 } }
+		localization_key = JAP_ui_Chair0_4
+	}
+	text = {
+		localization_key = JAP_ui_Chair0_5
+	}
+}
+
+defined_text = {
+	name = GetJAPUIChair1
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 1 } }
+		localization_key = JAP_ui_Chair1_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 2 } }
+		localization_key = JAP_ui_Chair1_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 3 } }
+		localization_key = JAP_ui_Chair1_2
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 4 } }
+		localization_key = JAP_ui_Chair1_3
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 5 } }
+		localization_key = JAP_ui_Chair1_4
+	}
+	text = {
+		localization_key = JAP_ui_Chair1_5
+	}
+}
+
+defined_text = {
+	name = GetJAPUIChair2
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 1 } }
+		localization_key = JAP_ui_Chair2_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 2 } }
+		localization_key = JAP_ui_Chair2_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 3 } }
+		localization_key = JAP_ui_Chair2_2
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 4 } }
+		localization_key = JAP_ui_Chair2_3
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 5 } }
+		localization_key = JAP_ui_Chair2_4
+	}
+	text = {
+		localization_key = JAP_ui_Chair2_5
+	}
+}
+
+defined_text = {
+	name = GetJAPUIChair3
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 1 } }
+		localization_key = JAP_ui_Chair3_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 2 } }
+		localization_key = JAP_ui_Chair3_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 3 } }
+		localization_key = JAP_ui_Chair3_2
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 4 } }
+		localization_key = JAP_ui_Chair3_3
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 5 } }
+		localization_key = JAP_ui_Chair3_4
+	}
+	text = {
+		localization_key = JAP_ui_Chair3_5
+	}
+}
+
+defined_text = {
+	name = GetJAPUIHead0
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 1 } }
+		localization_key = JAP_ui_Head0_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 2 } }
+		localization_key = JAP_ui_Head0_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 3 } }
+		localization_key = JAP_ui_Head0_2
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 4 } }
+		localization_key = JAP_ui_Head0_3
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 5 } }
+		localization_key = JAP_ui_Head0_4
+	}
+	text = {
+		localization_key = JAP_ui_Head0_5
+	}
+}
+
+defined_text = {
+	name = GetJAPUIHead1
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 1 } }
+		localization_key = JAP_ui_Head1_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 2 } }
+		localization_key = JAP_ui_Head1_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 3 } }
+		localization_key = JAP_ui_Head1_2
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 4 } }
+		localization_key = JAP_ui_Head1_3
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 5 } }
+		localization_key = JAP_ui_Head1_4
+	}
+	text = {
+		localization_key = JAP_ui_Head1_5
+	}
+}
+
+defined_text = {
+	name = GetJAPUIHead2
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 1 } }
+		localization_key = JAP_ui_Head2_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 2 } }
+		localization_key = JAP_ui_Head2_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 3 } }
+		localization_key = JAP_ui_Head2_2
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 4 } }
+		localization_key = JAP_ui_Head2_3
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_region = 5 } }
+		localization_key = JAP_ui_Head2_4
+	}
+	text = {
+		localization_key = JAP_ui_Head2_5
+	}
+}
+
+defined_text = {
+	name = GetJAPUIChair
+	text = {
+		trigger = { check_variable = { JAP_ui_view_chair = 1 } }
+		localization_key = JAP_ui_Chair_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_view_chair = 2 } }
+		localization_key = JAP_ui_Chair_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_view_chair = 3 } }
+		localization_key = JAP_ui_Chair_2
+	}
+	text = {
+		localization_key = JAP_ui_Chair_3
+	}
+}
+
+defined_text = {
+	name = GetJAPUIDelegate
+	text = {
+		trigger = { check_variable = { JAP_ui_view_union = 1 } }
+		localization_key = JAP_ui_Delegate_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_view_union = 2 } }
+		localization_key = JAP_ui_Delegate_1
+	}
+	text = {
+		localization_key = JAP_ui_Delegate_2
+	}
+}
+
+defined_text = {
+	name = GetJAPUIChairLine
+	text = {
+		trigger = { check_variable = { JAP_ui_view_chair = 1 } }
+		localization_key = JAP_ui_ChairLine_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_view_chair = 2 } }
+		localization_key = JAP_ui_ChairLine_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_view_chair = 3 } }
+		localization_key = JAP_ui_ChairLine_2
+	}
+	text = {
+		localization_key = JAP_ui_ChairLine_3
+	}
+}
+
+defined_text = {
+	name = GetJAPUIeducation
+	text = {
+		trigger = { has_idea = TNW_dev_education_1 }
+		localization_key = JAP_ui_education_0
+	}
+	text = {
+		trigger = { has_idea = TNW_dev_education_2 }
+		localization_key = JAP_ui_education_1
+	}
+	text = {
+		trigger = { has_idea = TNW_dev_education_3 }
+		localization_key = JAP_ui_education_2
+	}
+	text = {
+		trigger = { has_idea = TNW_dev_education_4 }
+		localization_key = JAP_ui_education_3
+	}
+	text = {
+		trigger = { has_idea = TNW_dev_education_5 }
+		localization_key = JAP_ui_education_4
+	}
+	text = {
+		localization_key = JAP_ui_education_5
+	}
+}
+
+defined_text = {
+	name = GetJAPUIwelfare
+	text = {
+		trigger = { has_idea = TNW_dev_welfare_1 }
+		localization_key = JAP_ui_welfare_0
+	}
+	text = {
+		trigger = { has_idea = TNW_dev_welfare_2 }
+		localization_key = JAP_ui_welfare_1
+	}
+	text = {
+		trigger = { has_idea = TNW_dev_welfare_3 }
+		localization_key = JAP_ui_welfare_2
+	}
+	text = {
+		trigger = { has_idea = TNW_dev_welfare_4 }
+		localization_key = JAP_ui_welfare_3
+	}
+	text = {
+		trigger = { has_idea = TNW_dev_welfare_5 }
+		localization_key = JAP_ui_welfare_4
+	}
+	text = {
+		localization_key = JAP_ui_welfare_5
+	}
+}
+
+defined_text = {
+	name = GetJAPUIChairman
+	text = {
+		trigger = { has_country_leader = { character = JAP_Eda_Saburo ruling_only = yes } }
+		localization_key = JAP_ui_Chairman_0
+	}
+	text = {
+		trigger = { has_country_leader = { character = JAP_Nishio_Suehiro ruling_only = yes } }
+		localization_key = JAP_ui_Chairman_1
+	}
+	text = {
+		trigger = { has_country_flag = JAP_experiment_failure_flag }
+		localization_key = JAP_ui_Chairman_2
+	}
+	text = {
+		trigger = { has_country_flag = JAP_karl_dependence_flag }
+		localization_key = JAP_ui_Chairman_3
+	}
+	text = {
+		trigger = { has_completed_focus = JAP_Elect_First_President }
+		localization_key = JAP_ui_Chairman_4
+	}
+	text = {
+		localization_key = JAP_ui_Chairman_5
+	}
+}
+
+defined_text = {
+	name = GetJAPUIStatus
+	text = {
+		trigger = { has_country_flag = JAP_ui_eda check_variable = { JAP_ui_pending = 0 } }
+		localization_key = JAP_ui_Status_0
+	}
+	text = {
+		trigger = { has_country_flag = JAP_ui_eda }
+		localization_key = JAP_ui_Status_1
+	}
+	text = {
+		trigger = { has_country_flag = JAP_ui_motion }
+		localization_key = JAP_ui_Status_2
+	}
+	text = {
+		trigger = { has_country_flag = JAP_ui_kato_won }
+		localization_key = JAP_ui_Status_3
+	}
+	text = {
+		localization_key = JAP_ui_Status_4
+	}
+}
+
+defined_text = {
+	name = GetJAPUIDistrictStatus
+	text = {
+		trigger = { check_variable = { JAP_ui_view_lock > 0 } }
+		localization_key = JAP_ui_DistrictStatus_0
+	}
+	text = {
+		trigger = { NOT = { has_political_power > 14 } }
+		localization_key = JAP_ui_need_election_pp
+	}
+	text = {
+		trigger = { has_country_flag = JAP_ui_eda check_variable = { JAP_ui_view_pressure > 0 } }
+		localization_key = JAP_ui_DistrictStatus_1
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_view_pressure > 0 } }
+		localization_key = JAP_ui_DistrictStatus_2
+	}
+	text = {
+		localization_key = JAP_ui_DistrictStatus_3
+	}
+}
+
+defined_text = {
+	name = GetJAPUILine
+	text = {
+		trigger = { check_variable = { JAP_ui_line < 34 } }
+		localization_key = JAP_ui_Line_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_line > 66 } }
+		localization_key = JAP_ui_Line_1
+	}
+	text = {
+		localization_key = JAP_ui_Line_2
+	}
+}
+
+defined_text = {
+	name = GetJAPUIBalance
+	text = {
+		trigger = { check_variable = { JAP_ui_tokyo > 69 } }
+		localization_key = JAP_ui_Balance_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_tokyo < 31 } }
+		localization_key = JAP_ui_Balance_1
+	}
+	text = {
+		localization_key = JAP_ui_Balance_2
+	}
+}
+
+defined_text = {
+	name = GetJAPUIKansai
+	text = {
+		trigger = { check_variable = { JAP_ui_tokyo > 69 } }
+		localization_key = JAP_ui_Kansai_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_tokyo < 46 } }
+		localization_key = JAP_ui_Kansai_1
+	}
+	text = {
+		localization_key = JAP_ui_Kansai_2
+	}
+}
+
+defined_text = {
+	name = GetJAPUISeason
+	text = {
+		trigger = { check_variable = { JAP_ui_season = 1 } }
+		localization_key = JAP_ui_Season_0
+	}
+	text = {
+		localization_key = JAP_ui_Season_1
+	}
+}
+
+defined_text = {
+	name = GetJAPUIConference
+	text = {
+		trigger = { check_variable = { JAP_ui_cooldown > 0 } }
+		localization_key = JAP_ui_Conference_0
+	}
+	text = {
+		localization_key = JAP_ui_Conference_1
+	}
+}
+
+defined_text = {
+	name = GetJAPUIAgenda
+	text = {
+		trigger = { check_variable = { JAP_ui_line < 34 } }
+		localization_key = JAP_ui_Agenda_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_line > 66 } }
+		localization_key = JAP_ui_Agenda_1
+	}
+	text = {
+		localization_key = JAP_ui_Agenda_2
+	}
+}
+
+defined_text = {
+	name = GetJAPUIDues
+	text = {
+		trigger = { has_country_flag = JAP_ui_eda check_variable = { JAP_ui_view_pressure > 0 } }
+		localization_key = JAP_ui_Dues_0
+	}
+	text = {
+		localization_key = JAP_ui_Dues_1
+	}
+}
+
+defined_text = {
+	name = GetJAPUIMapHead1
+	text = {
+		trigger = { check_variable = { JAP_ui_r1_union = 1 } }
+		localization_key = JAP_ui_MapHead1_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_r1_union = 2 } }
+		localization_key = JAP_ui_MapHead1_1
+	}
+	text = {
+		localization_key = JAP_ui_MapHead1_2
+	}
+}
+
+defined_text = {
+	name = GetJAPUIMapHead2
+	text = {
+		trigger = { check_variable = { JAP_ui_r2_union = 1 } }
+		localization_key = JAP_ui_MapHead2_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_r2_union = 2 } }
+		localization_key = JAP_ui_MapHead2_1
+	}
+	text = {
+		localization_key = JAP_ui_MapHead2_2
+	}
+}
+
+defined_text = {
+	name = GetJAPUIMapHead3
+	text = {
+		trigger = { check_variable = { JAP_ui_r3_union = 1 } }
+		localization_key = JAP_ui_MapHead3_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_r3_union = 2 } }
+		localization_key = JAP_ui_MapHead3_1
+	}
+	text = {
+		localization_key = JAP_ui_MapHead3_2
+	}
+}
+
+defined_text = {
+	name = GetJAPUIMapHead4
+	text = {
+		trigger = { check_variable = { JAP_ui_r4_union = 1 } }
+		localization_key = JAP_ui_MapHead4_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_r4_union = 2 } }
+		localization_key = JAP_ui_MapHead4_1
+	}
+	text = {
+		localization_key = JAP_ui_MapHead4_2
+	}
+}
+
+defined_text = {
+	name = GetJAPUIMapHead5
+	text = {
+		trigger = { check_variable = { JAP_ui_r5_union = 1 } }
+		localization_key = JAP_ui_MapHead5_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_r5_union = 2 } }
+		localization_key = JAP_ui_MapHead5_1
+	}
+	text = {
+		localization_key = JAP_ui_MapHead5_2
+	}
+}
+
+defined_text = {
+	name = GetJAPUIMapHead6
+	text = {
+		trigger = { check_variable = { JAP_ui_r6_union = 1 } }
+		localization_key = JAP_ui_MapHead6_0
+	}
+	text = {
+		trigger = { check_variable = { JAP_ui_r6_union = 2 } }
+		localization_key = JAP_ui_MapHead6_1
+	}
+	text = {
+		localization_key = JAP_ui_MapHead6_2
+	}
+}
+
+defined_text = {
+	name = GetJAPUIRecord
+	text = {
+		trigger = { check_variable = { JAP_ui_round = 0 } }
+		localization_key = JAP_ui_Record_0
+	}
+	text = {
+		localization_key = JAP_ui_Record_1
+	}
+}
+
+defined_text = {
+	name = GetJAPUIMeetingPrice
+	text = {
+		trigger = { check_variable = { JAP_ui_cooldown > 0 } }
+		localization_key = JAP_ui_meeting_price
+	}
+	text = {
+		trigger = { NOT = { has_political_power > 24 } }
+		localization_key = JAP_ui_need_meeting_pp
+	}
+	text = {
+		localization_key = JAP_ui_meeting_price
+	}
+}
+
+defined_text = {
+	name = GetJAPUICandidate1
+	text = {
+		trigger = { check_variable = { JAP_ui_view_chair = 1 } }
+		localization_key = JAP_ui_seated1
+	}
+	text = {
+		localization_key = JAP_ui_nominee1
+	}
+}
+
+defined_text = {
+	name = GetJAPUICandidate2
+	text = {
+		trigger = { check_variable = { JAP_ui_view_chair = 2 } }
+		localization_key = JAP_ui_seated2
+	}
+	text = {
+		localization_key = JAP_ui_nominee2
+	}
+}
+
+defined_text = {
+	name = GetJAPUICandidate3
+	text = {
+		trigger = { check_variable = { JAP_ui_view_chair = 3 } }
+		localization_key = JAP_ui_seated3
+	}
+	text = {
+		localization_key = JAP_ui_nominee3
+	}
+}
+
+defined_text = {
+	name = GetJAPUICandidate4
+	text = {
+		trigger = { check_variable = { JAP_ui_view_chair = 4 } }
+		localization_key = JAP_ui_seated4
+	}
+	text = {
+		localization_key = JAP_ui_nominee4
+	}
+}

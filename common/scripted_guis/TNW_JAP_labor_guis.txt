@@ -1,0 +1,348 @@
+scripted_gui = {
+	TNW_JAP_reform_panel = {
+		context_type = decision_category
+		window_name = "TNW_JAP_reform_window"
+		effects = {
+			jui_region1_click = {
+				JAP_ui_init = yes
+				if = {
+					limit = { check_variable = { JAP_ui_region = 1 } }
+					set_variable = { JAP_ui_region = 0 }
+				}
+				else = {
+					set_variable = { JAP_ui_region = 1 }
+				}
+				JAP_ui_refresh = yes
+			}
+			jui_region2_click = {
+				JAP_ui_init = yes
+				if = {
+					limit = { check_variable = { JAP_ui_region = 2 } }
+					set_variable = { JAP_ui_region = 0 }
+				}
+				else = {
+					set_variable = { JAP_ui_region = 2 }
+				}
+				JAP_ui_refresh = yes
+			}
+			jui_region3_click = {
+				JAP_ui_init = yes
+				if = {
+					limit = { check_variable = { JAP_ui_region = 3 } }
+					set_variable = { JAP_ui_region = 0 }
+				}
+				else = {
+					set_variable = { JAP_ui_region = 3 }
+				}
+				JAP_ui_refresh = yes
+			}
+			jui_region4_click = {
+				JAP_ui_init = yes
+				if = {
+					limit = { check_variable = { JAP_ui_region = 4 } }
+					set_variable = { JAP_ui_region = 0 }
+				}
+				else = {
+					set_variable = { JAP_ui_region = 4 }
+				}
+				JAP_ui_refresh = yes
+			}
+			jui_region5_click = {
+				JAP_ui_init = yes
+				if = {
+					limit = { check_variable = { JAP_ui_region = 5 } }
+					set_variable = { JAP_ui_region = 0 }
+				}
+				else = {
+					set_variable = { JAP_ui_region = 5 }
+				}
+				JAP_ui_refresh = yes
+			}
+			jui_region6_click = {
+				JAP_ui_init = yes
+				if = {
+					limit = { check_variable = { JAP_ui_region = 6 } }
+					set_variable = { JAP_ui_region = 0 }
+				}
+				else = {
+					set_variable = { JAP_ui_region = 6 }
+				}
+				JAP_ui_refresh = yes
+			}
+			jui_return_click = {
+				set_variable = { JAP_ui_region = 0 }
+				JAP_ui_refresh = yes
+			}
+			jui_elect1_click = {
+				set_variable = { JAP_ui_nominee = 1 }
+				if = {
+					limit = { check_variable = { JAP_ui_region = 1 } }
+					JAP_ui_elect_1 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 2 } }
+					JAP_ui_elect_2 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 3 } }
+					JAP_ui_elect_3 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 4 } }
+					JAP_ui_elect_4 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 5 } }
+					JAP_ui_elect_5 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 6 } }
+					JAP_ui_elect_6 = yes
+				}
+			}
+			jui_elect2_click = {
+				set_variable = { JAP_ui_nominee = 2 }
+				if = {
+					limit = { check_variable = { JAP_ui_region = 1 } }
+					JAP_ui_elect_1 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 2 } }
+					JAP_ui_elect_2 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 3 } }
+					JAP_ui_elect_3 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 4 } }
+					JAP_ui_elect_4 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 5 } }
+					JAP_ui_elect_5 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 6 } }
+					JAP_ui_elect_6 = yes
+				}
+			}
+			jui_elect3_click = {
+				set_variable = { JAP_ui_nominee = 3 }
+				if = {
+					limit = { check_variable = { JAP_ui_region = 1 } }
+					JAP_ui_elect_1 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 2 } }
+					JAP_ui_elect_2 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 3 } }
+					JAP_ui_elect_3 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 4 } }
+					JAP_ui_elect_4 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 5 } }
+					JAP_ui_elect_5 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 6 } }
+					JAP_ui_elect_6 = yes
+				}
+			}
+			jui_elect4_click = {
+				set_variable = { JAP_ui_nominee = 4 }
+				if = {
+					limit = { check_variable = { JAP_ui_region = 1 } }
+					JAP_ui_elect_1 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 2 } }
+					JAP_ui_elect_2 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 3 } }
+					JAP_ui_elect_3 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 4 } }
+					JAP_ui_elect_4 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 5 } }
+					JAP_ui_elect_5 = yes
+				}
+				if = {
+					limit = { check_variable = { JAP_ui_region = 6 } }
+					JAP_ui_elect_6 = yes
+				}
+			}
+		}
+		triggers = {
+			jui_overview_page_visible = { NOT = { check_variable = { JAP_ui_region > 0 } } }
+			jui_district_page_visible = { check_variable = { JAP_ui_region > 0 } }
+			jui_country_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_local_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_nationtitle_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_tip_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_process_row_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_school_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_living_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_enthusiasm_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_managed_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_chairportrait_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_ii_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_dominant_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_politics_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_counts_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_gdp_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_situation_visible = {
+				check_variable = { JAP_ui_region = 0 }
+			}
+			jui_regionaltitle_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_return_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_industry_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_local_process_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_capacity_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_delegate_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_share1_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_gauge1_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_share2_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_gauge2_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_share3_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_gauge3_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_chair_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_lean_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_lock_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_elect1_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_elect1_click_enabled = {
+				check_variable = { JAP_ui_view_lock = 0 } NOT = { check_variable = { JAP_ui_view_chair = 1 } } has_political_power > 14 check_variable = { JAP_ui_region > 0 }
+			}
+			jui_elect1_txt_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_elect2_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_elect2_click_enabled = {
+				check_variable = { JAP_ui_view_lock = 0 } NOT = { check_variable = { JAP_ui_view_chair = 2 } } has_political_power > 14 check_variable = { JAP_ui_region > 0 }
+			}
+			jui_elect2_txt_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_elect3_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_elect3_click_enabled = {
+				check_variable = { JAP_ui_view_lock = 0 } NOT = { check_variable = { JAP_ui_view_chair = 3 } } has_political_power > 14 check_variable = { JAP_ui_region > 0 }
+			}
+			jui_elect3_txt_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_elect4_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+			jui_elect4_click_enabled = {
+				check_variable = { JAP_ui_view_lock = 0 } NOT = { check_variable = { JAP_ui_view_chair = 4 } } has_political_power > 14 check_variable = { JAP_ui_region > 0 }
+			}
+			jui_elect4_txt_visible = {
+				check_variable = { JAP_ui_region > 0 }
+			}
+		}
+		properties = {
+			jui_fill1 = {
+				frame = JAP_ui_r1_frame
+			}
+			jui_fill2 = {
+				frame = JAP_ui_r2_frame
+			}
+			jui_fill3 = {
+				frame = JAP_ui_r3_frame
+			}
+			jui_fill4 = {
+				frame = JAP_ui_r4_frame
+			}
+			jui_fill5 = {
+				frame = JAP_ui_r5_frame
+			}
+			jui_fill6 = {
+				frame = JAP_ui_r6_frame
+			}
+			jui_gauge1 = {
+				frame = JAP_ui_bar1
+			}
+			jui_gauge2 = {
+				frame = JAP_ui_bar2
+			}
+			jui_gauge3 = {
+				frame = JAP_ui_bar3
+			}
+		}
+	}
+}

@@ -1,0 +1,708 @@
+guiTypes = {
+	containerWindowType = {
+		name = "TNW_JAP_reform_window"
+		position = { x = 5 y = 0 }
+		size = { width = 486 height = 676 }
+		iconType = {
+			name = "jui_atlas"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_JAP_ui_atlas"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "jui_region1"
+			position = { x = 375 y = 111 }
+			spriteType = "GFX_JAP_ui_region1"
+			clicksound = click_default
+			pdx_tooltip = "JAP_ui_region1_tt"
+		}
+		iconType = {
+			name = "jui_fill1"
+			position = { x = 375 y = 111 }
+			spriteType = "GFX_JAP_ui_region1"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "jui_region2"
+			position = { x = 277 y = 54 }
+			spriteType = "GFX_JAP_ui_region2"
+			clicksound = click_default
+			pdx_tooltip = "JAP_ui_region2_tt"
+		}
+		iconType = {
+			name = "jui_fill2"
+			position = { x = 277 y = 54 }
+			spriteType = "GFX_JAP_ui_region2"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "jui_region3"
+			position = { x = 203 y = 141 }
+			spriteType = "GFX_JAP_ui_region3"
+			clicksound = click_default
+			pdx_tooltip = "JAP_ui_region3_tt"
+		}
+		iconType = {
+			name = "jui_fill3"
+			position = { x = 203 y = 141 }
+			spriteType = "GFX_JAP_ui_region3"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "jui_region4"
+			position = { x = 69 y = 137 }
+			spriteType = "GFX_JAP_ui_region4"
+			clicksound = click_default
+			pdx_tooltip = "JAP_ui_region4_tt"
+		}
+		iconType = {
+			name = "jui_fill4"
+			position = { x = 69 y = 137 }
+			spriteType = "GFX_JAP_ui_region4"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "jui_region5"
+			position = { x = 124 y = 187 }
+			spriteType = "GFX_JAP_ui_region5"
+			clicksound = click_default
+			pdx_tooltip = "JAP_ui_region5_tt"
+		}
+		iconType = {
+			name = "jui_fill5"
+			position = { x = 124 y = 187 }
+			spriteType = "GFX_JAP_ui_region5"
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "jui_region6"
+			position = { x = 15 y = 185 }
+			spriteType = "GFX_JAP_ui_region6"
+			clicksound = click_default
+			pdx_tooltip = "JAP_ui_region6_tt"
+		}
+		iconType = {
+			name = "jui_fill6"
+			position = { x = 15 y = 185 }
+			spriteType = "GFX_JAP_ui_region6"
+			alwaystransparent = yes
+		}
+		containerWindowType = {
+			name = "jui_overview_page"
+			position = { x = 0 y = 326 }
+			size = { width = 486 height = 350 }
+			iconType = {
+				name = "jui_country"
+				position = { x = 0 y = 0 }
+				spriteType = "GFX_JAP_ui_country"
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "jui_nationtitle"
+				position = { x = 24 y = 17 }
+				font = "hoi_20b"
+				text = "JAP_ui_nationtitle"
+				pdx_tooltip = "JAP_ui_reform_plan_tt"
+				maxWidth = 315
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+			}
+			instantTextBoxType = {
+				name = "jui_tip"
+				position = { x = 24 y = 49 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_tip"
+				maxWidth = 330
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "jui_process_row"
+				position = { x = 24 y = 82 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_process_row"
+				maxWidth = 336
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				pdx_tooltip = "JAP_ui_process_row_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_school"
+				position = { x = 24 y = 105 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_school"
+				maxWidth = 336
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				pdx_tooltip = "JAP_ui_school_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_living"
+				position = { x = 24 y = 128 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_living"
+				maxWidth = 336
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				pdx_tooltip = "JAP_ui_living_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_enthusiasm"
+				position = { x = 24 y = 151 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_enthusiasm"
+				maxWidth = 336
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				pdx_tooltip = "JAP_ui_enthusiasm_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_managed"
+				position = { x = 24 y = 174 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_managed"
+				maxWidth = 336
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				pdx_tooltip = "JAP_ui_managed_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_chairportrait"
+				position = { x = 352 y = 159 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_chairportrait"
+				maxWidth = 110
+				maxHeight = 22
+				format = center
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "jui_ii"
+				position = { x = 350 y = 180 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_ii"
+				maxWidth = 114
+				maxHeight = 22
+				format = center
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "jui_dominant"
+				position = { x = 24 y = 224 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_dominant"
+				maxWidth = 222
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				pdx_tooltip = "JAP_ui_dominant_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_politics"
+				position = { x = 250 y = 224 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_politics"
+				maxWidth = 220
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "jui_counts"
+				position = { x = 24 y = 251 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_counts"
+				maxWidth = 445
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "jui_gdp"
+				position = { x = 24 y = 277 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_gdp"
+				maxWidth = 446
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				pdx_tooltip = "JAP_ui_gdp_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_situation"
+				position = { x = 24 y = 308 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_situation"
+				maxWidth = 439
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name = "jui_district_page"
+			position = { x = 0 y = 326 }
+			size = { width = 486 height = 350 }
+			iconType = {
+				name = "jui_local"
+				position = { x = 0 y = 0 }
+				spriteType = "GFX_JAP_ui_local"
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "jui_regionaltitle"
+				position = { x = 22 y = 17 }
+				font = "hoi_20b"
+				text = "JAP_ui_regionaltitle"
+				maxWidth = 319
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				pdx_tooltip = "JAP_ui_regionaltitle_tt"
+			}
+			buttonType = {
+				name = "jui_return"
+				position = { x = 349 y = 11 }
+				spriteType = "GFX_JAP_ui_return"
+				clicksound = click_default
+				pdx_tooltip = "JAP_ui_return_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_industry"
+				position = { x = 23 y = 50 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_industry"
+				maxWidth = 285
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				pdx_tooltip = "JAP_ui_industry_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_local_process"
+				position = { x = 302 y = 50 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_local_process"
+				maxWidth = 165
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				pdx_tooltip = "JAP_ui_local_process_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_capacity"
+				position = { x = 23 y = 76 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_capacity"
+				maxWidth = 450
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				pdx_tooltip = "JAP_ui_capacity_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_delegate"
+				position = { x = 23 y = 112 }
+				font = "hoi_18mbs"
+				text = "JAP_ui_delegate"
+				maxWidth = 452
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				pdx_tooltip = "JAP_ui_delegate_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_share1"
+				position = { x = 24 y = 143 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_share1"
+				maxWidth = 142
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "jui_gauge1"
+				position = { x = 24 y = 166 }
+				spriteType = "GFX_JAP_ui_bar1"
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "jui_share2"
+				position = { x = 174 y = 143 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_share2"
+				maxWidth = 142
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "jui_gauge2"
+				position = { x = 174 y = 166 }
+				spriteType = "GFX_JAP_ui_bar2"
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "jui_share3"
+				position = { x = 324 y = 143 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_share3"
+				maxWidth = 142
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "jui_gauge3"
+				position = { x = 324 y = 166 }
+				spriteType = "GFX_JAP_ui_bar3"
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "jui_chair"
+				position = { x = 23 y = 189 }
+				font = "hoi_18mbs"
+				text = "JAP_ui_chair"
+				maxWidth = 455
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				pdx_tooltip = "JAP_ui_chair_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_lean"
+				position = { x = 23 y = 215 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_lean"
+				maxWidth = 176
+				maxHeight = 22
+				format = left
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "jui_lock"
+				position = { x = 199 y = 215 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_lock"
+				maxWidth = 269
+				maxHeight = 22
+				format = right
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+			buttonType = {
+				name = "jui_elect1"
+				position = { x = 22 y = 243 }
+				spriteType = "GFX_JAP_ui_elect"
+				clicksound = click_default
+				pdx_tooltip = "JAP_ui_elect1_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_elect1_txt"
+				position = { x = 25 y = 251 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_elect1_txt"
+				maxWidth = 207
+				maxHeight = 22
+				format = center
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+			buttonType = {
+				name = "jui_elect2"
+				position = { x = 246 y = 243 }
+				spriteType = "GFX_JAP_ui_elect"
+				clicksound = click_default
+				pdx_tooltip = "JAP_ui_elect2_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_elect2_txt"
+				position = { x = 249 y = 251 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_elect2_txt"
+				maxWidth = 207
+				maxHeight = 22
+				format = center
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+			buttonType = {
+				name = "jui_elect3"
+				position = { x = 22 y = 285 }
+				spriteType = "GFX_JAP_ui_elect"
+				clicksound = click_default
+				pdx_tooltip = "JAP_ui_elect3_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_elect3_txt"
+				position = { x = 25 y = 293 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_elect3_txt"
+				maxWidth = 207
+				maxHeight = 22
+				format = center
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+			buttonType = {
+				name = "jui_elect4"
+				position = { x = 246 y = 285 }
+				spriteType = "GFX_JAP_ui_elect"
+				clicksound = click_default
+				pdx_tooltip = "JAP_ui_elect4_tt"
+			}
+			instantTextBoxType = {
+				name = "jui_elect4_txt"
+				position = { x = 249 y = 293 }
+				font = "hoi_16mbs"
+				text = "JAP_ui_elect4_txt"
+				maxWidth = 207
+				maxHeight = 22
+				format = center
+				fixedsize = yes
+				alwaystransparent = yes
+			}
+		}
+	}
+	containerWindowType = {
+		name = "TNW_JAP_sanbetsu_window"
+		position = { x = 5 y = 0 }
+		size = { width = 486 height = 676 }
+		iconType = {
+			name = "jui_conference"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_JAP_ui_conference"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "jui_needle"
+			position = { x = 5 y = 54 }
+			spriteType = "GFX_JAP_ui_needle"
+			pdx_tooltip = "JAP_ui_needle_tt"
+		}
+		iconType = {
+			name = "jui_power"
+			position = { x = 26 y = 328 }
+			spriteType = "GFX_JAP_ui_power"
+			pdx_tooltip = "JAP_ui_power_tt"
+		}
+		instantTextBoxType = {
+			name = "jui_seats"
+			position = { x = 25 y = 375 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_seats"
+			maxWidth = 242
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "JAP_ui_seats_tt"
+		}
+		instantTextBoxType = {
+			name = "jui_line"
+			position = { x = 25 y = 399 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_line"
+			maxWidth = 254
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "JAP_ui_line_tt"
+		}
+		instantTextBoxType = {
+			name = "jui_inside"
+			position = { x = 25 y = 423 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_inside"
+			maxWidth = 255
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "JAP_ui_inside_tt"
+		}
+		instantTextBoxType = {
+			name = "jui_attitude"
+			position = { x = 25 y = 447 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_attitude"
+			maxWidth = 248
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "JAP_ui_attitude_tt"
+		}
+		buttonType = {
+			name = "jui_convene"
+			position = { x = 275 y = 386 }
+			spriteType = "GFX_JAP_ui_meeting"
+			clicksound = click_default
+			pdx_tooltip = "JAP_ui_convene_tt"
+		}
+		instantTextBoxType = {
+			name = "jui_convene_text"
+			position = { x = 276 y = 398 }
+			font = "hoi_18mbs"
+			text = "JAP_ui_convene_text"
+			maxWidth = 181
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "jui_price"
+			position = { x = 274 y = 441 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_price"
+			maxWidth = 184
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "jui_next"
+			position = { x = 24 y = 487 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_next"
+			maxWidth = 127
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "JAP_ui_next_tt"
+		}
+		iconType = {
+			name = "jui_progress"
+			position = { x = 147 y = 492 }
+			spriteType = "GFX_JAP_ui_progress"
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "jui_days"
+			position = { x = 335 y = 486 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_days"
+			maxWidth = 125
+			maxHeight = 22
+			format = right
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "jui_last"
+			position = { x = 25 y = 513 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_last"
+			maxWidth = 433
+			maxHeight = 22
+			format = left
+			fixedsize = yes
+			pdx_tooltip = "JAP_ui_last_tt"
+		}
+		instantTextBoxType = {
+			name = "jui_officer0"
+			position = { x = 22 y = 608 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_officer0"
+			maxWidth = 106
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "jui_officer_name0"
+			position = { x = 22 y = 631 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_officer_name0"
+			maxWidth = 106
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "jui_officer1"
+			position = { x = 134 y = 608 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_officer1"
+			maxWidth = 106
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "jui_officer_name1"
+			position = { x = 134 y = 631 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_officer_name1"
+			maxWidth = 106
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "jui_officer2"
+			position = { x = 246 y = 608 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_officer2"
+			maxWidth = 106
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "jui_officer_name2"
+			position = { x = 246 y = 631 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_officer_name2"
+			maxWidth = 106
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "jui_officer3"
+			position = { x = 358 y = 608 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_officer3"
+			maxWidth = 106
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "jui_officer_name3"
+			position = { x = 358 y = 631 }
+			font = "hoi_16mbs"
+			text = "JAP_ui_officer_name3"
+			maxWidth = 106
+			maxHeight = 22
+			format = center
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+	}
+}

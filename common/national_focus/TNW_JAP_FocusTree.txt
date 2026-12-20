@@ -74,11 +74,7 @@
 			clamp_variable = { var = JAP_socialist_reform_enthusiasm_var max = JAP_socialist_reform_enthusiasm_cap_var min = 0 }
 			# 产别大会：产别（GTU）扩张，从总同盟（GenUn）转 5 席
 			custom_effect_tooltip = JAP_congress_seat_shift_tt
-			add_to_variable = { var = JAP_GenUn value = -5 }
-			add_to_variable = { var = JAP_GTU value = 5 }
-			clamp_variable = { var = JAP_GenUn min = 0 }
-			clamp_variable = { var = JAP_GTU min = 0 }
-			JAP_reload_trade_union_congress_gui = yes
+			hidden_effect = { JAP_ui_seat_shift_GenUn_GTU_5 = yes }
 		}
 	}
 	focus = {
@@ -91,11 +87,7 @@
 			log = "[GetLogRoot]: Focus Completed JAP_Worker_Alliance_Congress"
 			# 总同盟大会：总同盟反击，从产别转 5 席
 			custom_effect_tooltip = JAP_congress_seat_shift_tt
-			add_to_variable = { var = JAP_GTU value = -5 }
-			add_to_variable = { var = JAP_GenUn value = 5 }
-			clamp_variable = { var = JAP_GTU min = 0 }
-			clamp_variable = { var = JAP_GenUn min = 0 }
-			JAP_reload_trade_union_congress_gui = yes
+			hidden_effect = { JAP_ui_seat_shift_GTU_GenUn_5 = yes }
 		}
 	}
 	focus = {
@@ -374,11 +366,7 @@
 			add_to_variable = { var = JAP_sr_factory_output value = 0.03 }
 			# 电产=产别王票
 			custom_effect_tooltip = JAP_congress_seat_shift_tt
-			add_to_variable = { var = JAP_GenUn value = -4 }
-			add_to_variable = { var = JAP_GTU value = 4 }
-			clamp_variable = { var = JAP_GenUn min = 0 }
-			clamp_variable = { var = JAP_GTU min = 0 }
-			JAP_reload_trade_union_congress_gui = yes
+			hidden_effect = { JAP_ui_seat_shift_GenUn_GTU_4 = yes }
 		}
 	}
 	focus = {
@@ -560,17 +548,9 @@
 			clamp_variable = { var = JAP_socialist_reform_enthusiasm_var max = JAP_socialist_reform_enthusiasm_cap_var min = 0 }
 			# 席位整合：总同盟与独立单产并入全国劳连会（GTU）
 			custom_effect_tooltip = JAP_congress_seat_shift_tt
-			add_to_variable = { var = JAP_GenUn value = -25 }
-			add_to_variable = { var = JAP_GTU value = 25 }
-			clamp_variable = { var = JAP_GenUn min = 0 }
-			clamp_variable = { var = JAP_GTU min = 0 }
-			JAP_reload_trade_union_congress_gui = yes
+			hidden_effect = { JAP_ui_seat_shift_GenUn_GTU_25 = yes }
 			custom_effect_tooltip = JAP_congress_seat_shift_tt
-			add_to_variable = { var = JAP_IndUn value = -3 }
-			add_to_variable = { var = JAP_GTU value = 3 }
-			clamp_variable = { var = JAP_IndUn min = 0 }
-			clamp_variable = { var = JAP_GTU min = 0 }
-			JAP_reload_trade_union_congress_gui = yes
+			hidden_effect = { JAP_ui_seat_shift_IndUn_GTU_3 = yes }
 		}
 	}
 	focus = {
@@ -591,11 +571,7 @@
 			set_country_flag = JAP_ruling_coalition_flag
 			# 民同入共斗
 			custom_effect_tooltip = JAP_congress_seat_shift_tt
-			add_to_variable = { var = JAP_GTU value = -2 }
-			add_to_variable = { var = JAP_DemLeg value = 2 }
-			clamp_variable = { var = JAP_GTU min = 0 }
-			clamp_variable = { var = JAP_DemLeg min = 0 }
-			JAP_reload_trade_union_congress_gui = yes
+			hidden_effect = { JAP_ui_seat_shift_GTU_DemLeg_2 = yes }
 		}
 	}
 	focus = {
@@ -827,11 +803,7 @@
 			custom_effect_tooltip = JAP_sr_progress_tt
 			add_to_variable = { var = JAP_sr_factory_output value = 0.05 }
 			custom_effect_tooltip = JAP_congress_seat_shift_tt
-			add_to_variable = { var = JAP_IndUn value = -3 }
-			add_to_variable = { var = JAP_GTU value = 3 }
-			clamp_variable = { var = JAP_IndUn min = 0 }
-			clamp_variable = { var = JAP_GTU min = 0 }
-			JAP_reload_trade_union_congress_gui = yes
+			hidden_effect = { JAP_ui_seat_shift_IndUn_GTU_3 = yes }
 		}
 	}
 	focus = {
@@ -1145,11 +1117,7 @@
 			add_to_variable = { var = JAP_production_management_ratio_var value = 10 }
 			clamp_variable = { var = JAP_production_management_ratio_var max = 100 min = 0 }
 			custom_effect_tooltip = JAP_congress_seat_shift_tt
-			add_to_variable = { var = JAP_GenUn value = -5 }
-			add_to_variable = { var = JAP_GTU value = 5 }
-			clamp_variable = { var = JAP_GenUn min = 0 }
-			clamp_variable = { var = JAP_GTU min = 0 }
-			JAP_reload_trade_union_congress_gui = yes
+			hidden_effect = { JAP_ui_seat_shift_GenUn_GTU_5 = yes }
 		}
 	}
 	focus = {
@@ -1190,6 +1158,7 @@
 		y = 11
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Tokyo_industry_belt"
+			hidden_effect = { add_to_variable = { JAP_ui_tokyo = 7 } JAP_ui_refresh = yes }
 			random_owned_state = {
 				limit = { state = 282 }
 				add_extra_state_shared_building_slots = 2
@@ -1225,6 +1194,7 @@
 		y = 11
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_southern_industry_belt"
+			hidden_effect = { add_to_variable = { JAP_ui_tokyo = -12 } JAP_ui_refresh = yes }
 			random_owned_state = {
 				limit = { state = 531 }
 				add_extra_state_shared_building_slots = 2
@@ -1833,11 +1803,7 @@
 			clamp_variable = { var = JAP_socialist_reform_enthusiasm_var max = JAP_socialist_reform_enthusiasm_cap_var min = 0 }
 			# 不满者流向独立单产
 			custom_effect_tooltip = JAP_congress_seat_shift_tt
-			add_to_variable = { var = JAP_GTU value = -2 }
-			add_to_variable = { var = JAP_IndUn value = 2 }
-			clamp_variable = { var = JAP_GTU min = 0 }
-			clamp_variable = { var = JAP_IndUn min = 0 }
-			JAP_reload_trade_union_congress_gui = yes
+			hidden_effect = { JAP_ui_seat_shift_GTU_IndUn_2 = yes }
 		}
 	}
 	focus = {
@@ -1852,11 +1818,7 @@
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_identify_union_members"
 			custom_effect_tooltip = JAP_congress_seat_shift_tt
-			add_to_variable = { var = JAP_IndUn value = -5 }
-			add_to_variable = { var = JAP_GTU value = 5 }
-			clamp_variable = { var = JAP_IndUn min = 0 }
-			clamp_variable = { var = JAP_GTU min = 0 }
-			JAP_reload_trade_union_congress_gui = yes
+			hidden_effect = { JAP_ui_seat_shift_IndUn_GTU_5 = yes }
 			custom_effect_tooltip = JAP_socialist_reform_enthusiasm_small_rise_tt
 			add_to_variable = { var = JAP_socialist_reform_enthusiasm_var value = 2 }
 			clamp_variable = { var = JAP_socialist_reform_enthusiasm_var max = JAP_socialist_reform_enthusiasm_cap_var min = 0 }
@@ -1877,11 +1839,7 @@
 			add_to_variable = { var = JAP_socialist_reform_enthusiasm_var value = 3 }
 			clamp_variable = { var = JAP_socialist_reform_enthusiasm_var max = JAP_socialist_reform_enthusiasm_cap_var min = 0 }
 			custom_effect_tooltip = JAP_congress_seat_shift_tt
-			add_to_variable = { var = JAP_GenUn value = -3 }
-			add_to_variable = { var = JAP_GTU value = 3 }
-			clamp_variable = { var = JAP_GenUn min = 0 }
-			clamp_variable = { var = JAP_GTU min = 0 }
-			JAP_reload_trade_union_congress_gui = yes
+			hidden_effect = { JAP_ui_seat_shift_GenUn_GTU_3 = yes }
 		}
 	}
 	focus = {
@@ -4220,6 +4178,7 @@
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Uno_kansai_economic_proposal"
+			hidden_effect = { add_to_variable = { JAP_ui_tokyo = -15 } JAP_ui_refresh = yes }
 			# ===== R52: 效果（线=fpe+ke）=====
 			effect_tooltip = {
 				swap_ideas = {
@@ -4254,6 +4213,7 @@
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Uno_kanto_industrial_proposal"
+			hidden_effect = { add_to_variable = { JAP_ui_tokyo = 10 } JAP_ui_refresh = yes }
 			# ===== R52: 效果（线=fpe+ke）=====
 			effect_tooltip = {
 				swap_ideas = {
