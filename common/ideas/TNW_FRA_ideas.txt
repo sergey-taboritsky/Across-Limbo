@@ -48,7 +48,7 @@ ideas = {
 				army_morale_factor = 0.05
 				production_factory_start_efficiency_factor = 0.10
 				consumer_goods_factor = -0.05
-				communist_drift = 0.01
+				communist_drift = 0.03
 			}
 		}
 		#公社廉洁原则
@@ -69,7 +69,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			modifier = {}
+			modifier = {
+				army_attack_factor = 0.10
+				army_morale_factor = 0.05
+				war_support_factor = 0.10
+				surrender_limit = 0.05
+				opinion_gain_monthly_factor = -0.05
+				stability_factor = -0.05
+			}
 		}
 		#国民自卫军
 		FRA_National_Guard = {
@@ -77,7 +84,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			modifier = {}
+			modifier = {
+				resistance_decay = 0.10
+				resistance_damage_to_garrison = 0.05
+				recruitable_population_factor = 0.05
+				conscription_factor = 0.05
+				army_attack_factor = -0.05
+				experience_gain_army_factor = -0.05
+			}
 		}
 		#西非自治难题
 		FRA_West_African_Autonomy_Question = {
@@ -85,7 +99,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			modifier = {}
+			modifier = {
+				political_power_factor = -0.10
+				stability_factor = -0.05
+				resistance_growth = 0.10
+				supply_factor = -0.05
+				industrial_capacity_factory = -0.05
+				improve_relations_maintain_cost_factor = 0.05
+			}
 		}
 		#委员会霸权
 		FRA_Committee_Hegemony = {
@@ -93,7 +114,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			modifier = {}
+			modifier = {
+				political_power_factor = 0.15
+				drift_defence_factor = 0.05
+				stability_factor = 0.05
+				political_advisor_cost_factor = 0.05
+				research_speed_factor = -0.05
+				production_factory_efficiency_gain_factor = -0.05
+			}
 		}
 		#集中讨论-一致行动
 		FRA_Collective_Discussion_Unified_Action = {
@@ -101,7 +129,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			modifier = {}
+			modifier = {
+				drift_defence_factor = 0.10
+				political_power_gain = 0.05
+				stability_factor = 0.05
+				party_popularity_stability_factor = 0.05
+				political_advisor_cost_factor = 0.05
+				production_factory_efficiency_gain_factor = -0.05
+			}
 		}
 		#工会分裂
 		FRA_Union_Schism = {
@@ -109,7 +144,14 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			modifier = {}
+			modifier = {
+				political_power_factor = -0.10
+				stability_factor = -0.05
+				consumer_goods_factor = 0.05
+				production_factory_efficiency_gain_factor = -0.05
+				war_support_factor = -0.05
+				resistance_growth = 0.05
+			}
 		}
 		#癣疖之疾
 		FRA_Festering_Sore = {
@@ -117,7 +159,137 @@ ideas = {
 				always = yes
 			}
 			removal_cost = -1
-			modifier = {}
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.10
+				production_speed_buildings_factor = -0.05
+				industrial_capacity_factory = -0.05
+				stability_factor = -0.10
+				resistance_growth = 0.10
+				political_power_factor = -0.05
+			}
 		}
+
+		# R124 法式计划经济动态修正 dummy（name与dm同名，仅显示变量变化幅度，绝不实际添加）
+		FRA_planned_economy_dummy_0 = {
+			name = FRA_planned_economy_dm
+			removal_cost = -1
+			modifier = {
+			}
+		}
+		FRA_planned_economy_dummy_1 = {
+			name = FRA_planned_economy_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.03
+			}
+		}
+		FRA_planned_economy_dummy_2 = {
+			name = FRA_planned_economy_dm
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.03
+			}
+		}
+		FRA_planned_economy_dummy_3 = {
+			name = FRA_planned_economy_dm
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		FRA_planned_economy_dummy_4 = {
+			name = FRA_planned_economy_dm
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.03
+			}
+		}
+		FRA_planned_economy_dummy_5 = {
+			name = FRA_planned_economy_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.02
+			}
+		}
+		FRA_planned_economy_dummy_6 = {
+			name = FRA_planned_economy_dm
+			removal_cost = -1
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.02
+			}
+		}
+		# R124 经济线正面精神（3个，含阶梯）
+		FRA_workers_control_spirit = {
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				production_speed_buildings_factor = 0.05
+				political_power_factor = -0.05
+				consumer_goods_factor = -0.05
+			}
+		}
+		FRA_commune_feedback_spirit = {
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.05
+				production_speed_buildings_factor = 0.05
+				stability_factor = 0.05
+				research_speed_factor = -0.05
+			}
+		}
+		FRA_arbitration_spirit = {
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				consumer_goods_factor = -0.05
+				political_advisor_cost_factor = 0.05
+			}
+		}
+
+		# R132 重建进程：接近结束（三层 debuff，逐层削弱，最终国策彻底移除）
+		FRA_reconstruction_nearing_completion = {
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.06
+				production_speed_buildings_factor = -0.06
+				industrial_capacity_factory = -0.05
+				repair_speed_factor = -0.05
+				supply_factor = -0.05
+				political_power_factor = -0.04
+				stability_factor = -0.03
+			}
+		}
+		FRA_reconstruction_nearing_completion_2 = {
+			name = FRA_reconstruction_nearing_completion
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.04
+				production_speed_buildings_factor = -0.04
+				industrial_capacity_factory = -0.03
+				repair_speed_factor = -0.03
+				supply_factor = -0.03
+				political_power_factor = -0.03
+				stability_factor = -0.02
+			}
+		}
+		FRA_reconstruction_nearing_completion_3 = {
+			name = FRA_reconstruction_nearing_completion
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.02
+				production_speed_buildings_factor = -0.02
+				industrial_capacity_factory = -0.02
+				repair_speed_factor = -0.02
+				supply_factor = -0.02
+				political_power_factor = -0.02
+				stability_factor = -0.01
+			}
+		}
+
 	}
 }

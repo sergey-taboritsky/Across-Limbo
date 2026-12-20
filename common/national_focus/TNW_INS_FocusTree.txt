@@ -43,7 +43,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Sumatra_Planting_Expansion
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_rice_field
 		cost = 2.00
 		x = 12
 		y = 2
@@ -59,11 +59,14 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed INS_Sumatra_Planting_Expansion"
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = INS_capital_cost_2_tt
+			add_to_variable = { var = TNW_Agriculture_monthly_value value = 3 }
+			custom_effect_tooltip = TNW_dev_agr_month_rise_tt
+			add_manpower = 3000
 		}
 	}
 	focus = {
 		id = INS_Raise_Procurement_Prices
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_food_processing
 		cost = 2.00
 		x = 14
 		y = 2
@@ -79,11 +82,13 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed INS_Raise_Procurement_Prices"
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = INS_capital_cost_2_tt
+			add_to_variable = { var = TNW_Affluence_monthly_value value = 3 }
+			custom_effect_tooltip = TNW_dev_wel_month_rise_tt
 		}
 	}
 	focus = {
 		id = INS_Pilot_End_Rationing
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_price_controls
 		cost = 4.00
 		x = 13
 		y = 3
@@ -114,7 +119,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Expand_Cropland
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_rice_field
 		cost = 4.00
 		x = 11
 		y = 4
@@ -143,7 +148,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Russia_Grain_Exchange
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_positive_trade_relations_gold
 		cost = 2.00
 		x = 13
 		y = 4
@@ -174,7 +179,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Fertilizer_Seeds
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_rice_field
 		cost = 4.00
 		x = 15
 		y = 4
@@ -195,7 +200,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Balance_Cash_Crops
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_rice_field
 		cost = 4.00
 		x = 12
 		y = 5
@@ -211,11 +216,14 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed INS_Balance_Cash_Crops"
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
+			add_to_variable = { var = TNW_Agriculture_monthly_value value = 4 }
+			custom_effect_tooltip = TNW_dev_agr_month_rise_tt
+			add_manpower = 2000
 		}
 	}
 	focus = {
 		id = INS_Academy_of_Agriculture
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_agriculture
 		cost = 10.00
 		x = 14
 		y = 5
@@ -306,7 +314,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_National_Economic_Experts
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_culture2
 		cost = 4.00
 		x = 19
 		y = 2
@@ -338,7 +346,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Far_East_Reconstruction_Boom
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_recovery
 		cost = 2.00
 		x = 21
 		y = 2
@@ -369,7 +377,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Incubate_Postwar_Plan
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_recovery
 		cost = 5.00
 		x = 18
 		y = 3
@@ -397,7 +405,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Resource_Export_Board
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_positive_trade_relations_gold
 		cost = 4.00
 		x = 21
 		y = 3
@@ -425,7 +433,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Announce_Benteng
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_castle
 		cost = 5.00
 		x = 19
 		y = 4
@@ -457,7 +465,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Import_Licenses
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_positive_trade_relations_gold
 		cost = 4.00
 		x = 18
 		y = 5
@@ -514,7 +522,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Local_Importers_First
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_positive_trade_relations_gold
 		cost = 4.00
 		x = 19
 		y = 6
@@ -543,7 +551,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Nationalize_Industry
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_takeover_industries
 		cost = 5.00
 		x = 19
 		y = 7
@@ -594,31 +602,12 @@ focus_tree = {
 			add_to_variable = { var = TNW_Literacy_level_monthly_value value = 5 }
 			custom_effect_tooltip = TNW_dev_edu_month_rise_tt
 			country_event = { id = INS_event.5 days = 1 }
-			if = {
-				limit = { has_idea = INS_five_year_plan_4 }
-				swap_ideas = { remove_idea = INS_five_year_plan_4 add_idea = INS_five_year_plan_5 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_3 }
-				swap_ideas = { remove_idea = INS_five_year_plan_3 add_idea = INS_five_year_plan_4 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_2 }
-				swap_ideas = { remove_idea = INS_five_year_plan_2 add_idea = INS_five_year_plan_3 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_1 }
-				swap_ideas = { remove_idea = INS_five_year_plan_1 add_idea = INS_five_year_plan_2 }
-			}
-			else = {
-				add_ideas = INS_five_year_plan_1
-			}
-			custom_effect_tooltip = INS_fyp_upgrade_tt
+			add_ideas = INS_five_year_plan
 		}
 	}
 	focus = {
 		id = INS_Economic_Sovereignty_Movement
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_autarky
 		cost = 5.00
 		x = 22
 		y = 8
@@ -635,27 +624,12 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed INS_Economic_Sovereignty_Movement"
 			add_to_variable = { var = capital_reserves value = -5 }
 			custom_effect_tooltip = INS_capital_cost_5_tt
-			if = {
-				limit = { has_idea = INS_econ_sovereignty_3 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_3 add_idea = INS_econ_sovereignty_4 }
-			}
-			else_if = {
-				limit = { has_idea = INS_econ_sovereignty_2 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_2 add_idea = INS_econ_sovereignty_3 }
-			}
-			else_if = {
-				limit = { has_idea = INS_econ_sovereignty_1 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_1 add_idea = INS_econ_sovereignty_2 }
-			}
-			else = {
-				add_ideas = INS_econ_sovereignty_1
-			}
-			custom_effect_tooltip = INS_econsov_upgrade_tt
+			add_ideas = INS_econ_sovereignty
 		}
 	}
 	focus = {
 		id = INS_Import_Substitution
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_positive_trade_relations_gold
 		cost = 4.00
 		x = 15
 		y = 9
@@ -672,31 +646,18 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			if = {
-				limit = { has_idea = INS_five_year_plan_4 }
-				swap_ideas = { remove_idea = INS_five_year_plan_4 add_idea = INS_five_year_plan_5 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_3 }
-				swap_ideas = { remove_idea = INS_five_year_plan_3 add_idea = INS_five_year_plan_4 }
-			}
-			else_if = {
 				limit = { has_idea = INS_five_year_plan_2 }
 				swap_ideas = { remove_idea = INS_five_year_plan_2 add_idea = INS_five_year_plan_3 }
 			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_1 }
-				swap_ideas = { remove_idea = INS_five_year_plan_1 add_idea = INS_five_year_plan_2 }
-			}
 			else = {
-				add_ideas = INS_five_year_plan_1
+				swap_ideas = { remove_idea = INS_five_year_plan add_idea = INS_five_year_plan_2 }
 			}
-			custom_effect_tooltip = INS_fyp_upgrade_tt
 			add_offsite_building = { type = industrial_complex level = 1 }
 		}
 	}
 	focus = {
 		id = INS_Accelerate_Industrialization
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_heavy_industry
 		cost = 4.00
 		x = 17
 		y = 9
@@ -715,31 +676,18 @@ focus_tree = {
 			add_to_variable = { var = TNW_Industrial_scale_monthly_value value = 5 }
 			custom_effect_tooltip = TNW_dev_ind_month_rise_tt
 			if = {
-				limit = { has_idea = INS_five_year_plan_4 }
-				swap_ideas = { remove_idea = INS_five_year_plan_4 add_idea = INS_five_year_plan_5 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_3 }
-				swap_ideas = { remove_idea = INS_five_year_plan_3 add_idea = INS_five_year_plan_4 }
-			}
-			else_if = {
 				limit = { has_idea = INS_five_year_plan_2 }
 				swap_ideas = { remove_idea = INS_five_year_plan_2 add_idea = INS_five_year_plan_3 }
 			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_1 }
-				swap_ideas = { remove_idea = INS_five_year_plan_1 add_idea = INS_five_year_plan_2 }
-			}
 			else = {
-				add_ideas = INS_five_year_plan_1
+				swap_ideas = { remove_idea = INS_five_year_plan add_idea = INS_five_year_plan_2 }
 			}
-			custom_effect_tooltip = INS_fyp_upgrade_tt
 			add_offsite_building = { type = industrial_complex level = 1 }
 		}
 	}
 	focus = {
 		id = INS_Organize_Five_Year_Plan
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_government_deals
 		cost = 10.00
 		x = 16
 		y = 10
@@ -750,37 +698,19 @@ focus_tree = {
 				check_variable = { var = capital_reserves value = 10 compare = greater_than_or_equals }
 			}
 		}
-		prerequisite = { focus = INS_Import_Substitution focus = INS_Accelerate_Industrialization }
+		prerequisite = { focus = INS_Import_Substitution }
+		prerequisite = { focus = INS_Accelerate_Industrialization }
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed INS_Organize_Five_Year_Plan"
 			add_to_variable = { var = capital_reserves value = -10 }
 			custom_effect_tooltip = INS_capital_cost_10_tt
-			if = {
-				limit = { has_idea = INS_five_year_plan_4 }
-				swap_ideas = { remove_idea = INS_five_year_plan_4 add_idea = INS_five_year_plan_5 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_3 }
-				swap_ideas = { remove_idea = INS_five_year_plan_3 add_idea = INS_five_year_plan_4 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_2 }
-				swap_ideas = { remove_idea = INS_five_year_plan_2 add_idea = INS_five_year_plan_3 }
-			}
-			else_if = {
-				limit = { has_idea = INS_five_year_plan_1 }
-				swap_ideas = { remove_idea = INS_five_year_plan_1 add_idea = INS_five_year_plan_2 }
-			}
-			else = {
-				add_ideas = INS_five_year_plan_1
-			}
-			custom_effect_tooltip = INS_fyp_upgrade_tt
+			swap_ideas = { remove_idea = INS_five_year_plan_3 add_idea = INS_five_year_plan_4 }
 			add_offsite_building = { type = industrial_complex level = 2 }
 		}
 	}
 	focus = {
 		id = INS_Package_Confiscation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_takeover_industries
 		cost = 4.00
 		x = 21
 		y = 9
@@ -797,27 +727,18 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			if = {
-				limit = { has_idea = INS_econ_sovereignty_3 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_3 add_idea = INS_econ_sovereignty_4 }
-			}
-			else_if = {
 				limit = { has_idea = INS_econ_sovereignty_2 }
 				swap_ideas = { remove_idea = INS_econ_sovereignty_2 add_idea = INS_econ_sovereignty_3 }
 			}
-			else_if = {
-				limit = { has_idea = INS_econ_sovereignty_1 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_1 add_idea = INS_econ_sovereignty_2 }
-			}
 			else = {
-				add_ideas = INS_econ_sovereignty_1
+				swap_ideas = { remove_idea = INS_econ_sovereignty add_idea = INS_econ_sovereignty_2 }
 			}
-			custom_effect_tooltip = INS_econsov_upgrade_tt
 			add_offsite_building = { type = industrial_complex level = 1 }
 		}
 	}
 	focus = {
 		id = INS_Strengthen_Takeover
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_takeover_industries
 		cost = 4.00
 		x = 23
 		y = 9
@@ -834,21 +755,12 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			if = {
-				limit = { has_idea = INS_econ_sovereignty_3 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_3 add_idea = INS_econ_sovereignty_4 }
-			}
-			else_if = {
 				limit = { has_idea = INS_econ_sovereignty_2 }
 				swap_ideas = { remove_idea = INS_econ_sovereignty_2 add_idea = INS_econ_sovereignty_3 }
 			}
-			else_if = {
-				limit = { has_idea = INS_econ_sovereignty_1 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_1 add_idea = INS_econ_sovereignty_2 }
-			}
 			else = {
-				add_ideas = INS_econ_sovereignty_1
+				swap_ideas = { remove_idea = INS_econ_sovereignty add_idea = INS_econ_sovereignty_2 }
 			}
-			custom_effect_tooltip = INS_econsov_upgrade_tt
 		}
 	}
 	focus = {
@@ -864,33 +776,19 @@ focus_tree = {
 				check_variable = { var = capital_reserves value = 4 compare = greater_than_or_equals }
 			}
 		}
-		prerequisite = { focus = INS_Package_Confiscation focus = INS_Strengthen_Takeover }
+		prerequisite = { focus = INS_Package_Confiscation }
+		prerequisite = { focus = INS_Strengthen_Takeover }
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed INS_Manage_New_Enterprises"
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
-			if = {
-				limit = { has_idea = INS_econ_sovereignty_3 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_3 add_idea = INS_econ_sovereignty_4 }
-			}
-			else_if = {
-				limit = { has_idea = INS_econ_sovereignty_2 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_2 add_idea = INS_econ_sovereignty_3 }
-			}
-			else_if = {
-				limit = { has_idea = INS_econ_sovereignty_1 }
-				swap_ideas = { remove_idea = INS_econ_sovereignty_1 add_idea = INS_econ_sovereignty_2 }
-			}
-			else = {
-				add_ideas = INS_econ_sovereignty_1
-			}
-			custom_effect_tooltip = INS_econsov_upgrade_tt
+			swap_ideas = { remove_idea = INS_econ_sovereignty_3 add_idea = INS_econ_sovereignty_4 }
 			add_offsite_building = { type = industrial_complex level = 1 }
 		}
 	}
 	focus = {
 		id = INS_Central_Banking_Law
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_banking_legislation
 		cost = 5.00
 		x = 19
 		y = 9
@@ -918,7 +816,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Recoup_Java_Bank
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_banking_legislation
 		cost = 4.00
 		x = 18
 		y = 10
@@ -946,7 +844,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Complete_Monetary_Sovereignty
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_banking_legislation
 		cost = 4.00
 		x = 20
 		y = 10
@@ -975,7 +873,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Army_Rationalization
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_improve_industry
 		cost = 2.00
 		x = 26
 		y = 1
@@ -992,7 +890,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = INS_capital_cost_2_tt
 			add_to_variable = { INS_idf_research_speed = 0.05 }
-			#custom_effect_tooltip = INS_idf_research_speed_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1000,17 +897,13 @@ focus_tree = {
 				}
 			}
 			add_army_experience = 10
-			if = {
-				limit = { has_idea = INS_Tentara_Gado_Gado }
-				swap_ideas = { remove_idea = INS_Tentara_Gado_Gado add_idea = INS_Tentara_Gado_Gado_2 }
-			}
-			custom_effect_tooltip = INS_idf_upgrade_tt
+			swap_ideas = { remove_idea = INS_Tentara_Gado_Gado add_idea = INS_Tentara_Gado_Gado_2 }
 			army_experience = 10
 		}
 	}
 	focus = {
 		id = INS_Demobilize_Militias
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_paramilitary
 		cost = 4.00
 		x = 23
 		y = 2
@@ -1028,7 +921,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_xp_gain = 0.05 }
-			#custom_effect_tooltip = INS_idf_xp_gain_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1049,7 +941,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Keep_Guerrillas
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_paramilitary
 		cost = 4.00
 		x = 25
 		y = 2
@@ -1068,7 +960,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_army_org = 0.025 }
-			#custom_effect_tooltip = INS_idf_army_org_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1107,9 +998,7 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -5 }
 			custom_effect_tooltip = INS_capital_cost_5_tt
 			add_to_variable = { INS_idf_army_attack = 0.02 }
-			#custom_effect_tooltip = INS_idf_army_attack_tt
 			add_to_variable = { INS_idf_army_defence = 0.02 }
-			#custom_effect_tooltip = INS_idf_army_defence_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1123,7 +1012,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Positional_Warfare
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_mobile_warfare
 		cost = 4.00
 		x = 27
 		y = 2
@@ -1140,7 +1029,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_army_defence = 0.03 }
-			#custom_effect_tooltip = INS_idf_army_defence_3_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1153,7 +1041,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Total_Peoples_Defense
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_culture2
 		cost = 4.00
 		x = 29
 		y = 2
@@ -1170,7 +1058,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_doctrine_cost = -0.05 }
-			#custom_effect_tooltip = INS_idf_doctrine_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1183,7 +1070,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Border_Guerrilla_Zones
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_police_state
 		cost = 4.00
 		x = 28
 		y = 3
@@ -1201,7 +1088,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_army_org = 0.025 }
-			#custom_effect_tooltip = INS_idf_army_org_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1232,7 +1118,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -5 }
 			custom_effect_tooltip = INS_capital_cost_5_tt
 			add_to_variable = { INS_idf_doctrine_cost = -0.05 }
-			#custom_effect_tooltip = INS_idf_doctrine_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1240,15 +1125,7 @@ focus_tree = {
 				}
 			}
 			add_army_experience = 10
-			if = {
-				limit = { has_idea = INS_Tentara_Gado_Gado_2 }
-				swap_ideas = { remove_idea = INS_Tentara_Gado_Gado_2 add_idea = INS_Tentara_Gado_Gado_3 }
-			}
-			else_if = {
-				limit = { has_idea = INS_Tentara_Gado_Gado }
-				swap_ideas = { remove_idea = INS_Tentara_Gado_Gado add_idea = INS_Tentara_Gado_Gado_3 }
-			}
-			custom_effect_tooltip = INS_idf_upgrade_tt
+			swap_ideas = { remove_idea = INS_Tentara_Gado_Gado_2 add_idea = INS_Tentara_Gado_Gado_3 }
 			army_experience = 10
 		}
 	}
@@ -1271,7 +1148,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_planning_speed = 0.05 }
-			#custom_effect_tooltip = INS_idf_planning_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1300,7 +1176,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_army_org = 0.025 }
-			#custom_effect_tooltip = INS_idf_army_org_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1312,7 +1187,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Improve_Magelang_Academy
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_training
 		cost = 4.00
 		x = 28
 		y = 5
@@ -1330,9 +1205,7 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_research_speed = 0.05 }
-			#custom_effect_tooltip = INS_idf_research_speed_tt
 			add_to_variable = { INS_idf_xp_gain = 0.05 }
-			#custom_effect_tooltip = INS_idf_xp_gain_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1345,7 +1218,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Civilian_Transport_Licenses
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_public_transport
 		cost = 2.00
 		x = 23
 		y = 6
@@ -1362,7 +1235,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = INS_capital_cost_2_tt
 			add_to_variable = { INS_idf_planning_speed = 0.05 }
-			#custom_effect_tooltip = INS_idf_planning_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1374,7 +1246,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Army_Plantations
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_agriculture
 		cost = 4.00
 		x = 25
 		y = 6
@@ -1392,7 +1264,6 @@ focus_tree = {
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			country_event = { id = INS_event.9 days = 1 }
 			add_to_variable = { INS_idf_max_planning = 0.05 }
-			#custom_effect_tooltip = INS_idf_max_planning_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1404,7 +1275,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Military_Import_Permits
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_positive_trade_relations_gold
 		cost = 2.00
 		x = 24
 		y = 7
@@ -1421,7 +1292,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = INS_capital_cost_2_tt
 			add_to_variable = { INS_idf_army_attack = 0.02 }
-			#custom_effect_tooltip = INS_idf_army_attack_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1434,7 +1304,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Unity_Training
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_training
 		cost = 4.00
 		x = 27
 		y = 6
@@ -1451,9 +1321,7 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = INS_capital_cost_4_tt
 			add_to_variable = { INS_idf_army_attack = 0.02 }
-			#custom_effect_tooltip = INS_idf_army_attack_tt
 			add_to_variable = { INS_idf_army_defence = 0.02 }
-			#custom_effect_tooltip = INS_idf_army_defence_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1466,7 +1334,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Officer_Nationalism
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_officer
 		cost = 2.00
 		x = 29
 		y = 6
@@ -1483,9 +1351,7 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = INS_capital_cost_2_tt
 			add_to_variable = { INS_idf_army_org = 0.025 }
-			#custom_effect_tooltip = INS_idf_army_org_tt
 			add_to_variable = { INS_idf_planning_speed = 0.05 }
-			#custom_effect_tooltip = INS_idf_planning_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1497,7 +1363,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_National_Defense_University
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_culture2
 		cost = 10.00
 		x = 28
 		y = 7
@@ -1514,7 +1380,6 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -10 }
 			custom_effect_tooltip = INS_capital_cost_10_tt
 			add_to_variable = { INS_idf_research_speed = 0.10 }
-			#custom_effect_tooltip = INS_idf_research_speed_10_tt
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = INS_idf_dummy_0
@@ -1522,18 +1387,7 @@ focus_tree = {
 				}
 			}
 			add_army_experience = 25
-			if = {
-				limit = { has_idea = INS_Tentara_Gado_Gado_3 }
-				remove_ideas = INS_Tentara_Gado_Gado_3
-			}
-			else_if = {
-				limit = { has_idea = INS_Tentara_Gado_Gado_2 }
-				remove_ideas = INS_Tentara_Gado_Gado_2
-			}
-			else_if = {
-				limit = { has_idea = INS_Tentara_Gado_Gado }
-				remove_ideas = INS_Tentara_Gado_Gado
-			}
+			remove_ideas = INS_Tentara_Gado_Gado_3
 			add_research_slot = 1
 			army_experience = 25
 		}
@@ -1554,7 +1408,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Mobilize_Council_Elders
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_propaganda_film
 		cost = 2.00
 		x = 5
 		y = 2
@@ -1600,7 +1454,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Prioritize_Socialists
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_democratic_socialism
 		cost = 2.00
 		x = 7
 		y = 2
@@ -1660,7 +1514,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Suppress_Hatta
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_oppression
 		cost = 4.00
 		x = 5
 		y = 4
@@ -1708,7 +1562,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Kartosuwirjo_Rebellion
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_anti_insurgency
 		cost = 2.00
 		x = 10
 		y = 5
@@ -1771,7 +1625,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Contain_West_Java
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_anti_insurgency
 		cost = 4.00
 		x = 10
 		y = 7
@@ -1786,7 +1640,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Suppress_Parliamentary_Islam
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_oppression
 		cost = 4.00
 		x = 9
 		y = 8
@@ -1872,7 +1726,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Denounce_Sjahrir
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_plotting
 		cost = 2.00
 		x = 5
 		y = 6
@@ -1920,7 +1774,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Unite_the_Party
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_solidarity
 		cost = 4.00
 		x = 6
 		y = 7
@@ -1935,7 +1789,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Stabilize_Frontier_Garrisons
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_police_state
 		cost = 2.00
 		x = 5
 		y = 8
@@ -1956,7 +1810,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Preventive_Deterrence
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_militarism
 		cost = 2.00
 		x = 7
 		y = 8
@@ -1977,7 +1831,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_May_Tragedy
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_stable_government
 		cost = 5.00
 		x = 6
 		y = 9
@@ -1992,7 +1846,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Panchasila_Copyright
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_secret_documents
 		cost = 2.00
 		x = 2
 		y = 10
@@ -2007,7 +1861,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Show_the_Vision
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_speech
 		cost = 2.00
 		x = 6
 		y = 10
@@ -2022,7 +1876,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Consolidate_Army_Ties
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_cooperation
 		cost = 2.00
 		x = 10
 		y = 10
@@ -2037,7 +1891,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Deny_Forgery
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_secret_documents
 		cost = 2.00
 		x = 1
 		y = 11
@@ -2083,7 +1937,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Second_Panchasila_Speech
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_speech
 		cost = 4.00
 		x = 2
 		y = 12
@@ -2159,7 +2013,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Nasution_Guards_Capital
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_red_guard
 		cost = 2.00
 		x = 9
 		y = 11
@@ -2180,7 +2034,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Mobilize_Guerrillas_into_City
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_paramilitary
 		cost = 2.00
 		x = 11
 		y = 11
@@ -2201,7 +2055,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Secure_Army_Cooperation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_cooperation
 		cost = 4.00
 		x = 10
 		y = 12
@@ -2265,7 +2119,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Army_Seals_Parliament
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_trade_interdiction
 		cost = 5.00
 		x = 6
 		y = 14

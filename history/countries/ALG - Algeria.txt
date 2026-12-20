@@ -45,6 +45,17 @@ add_ideas = {
 	ALG_multiple_administration
 }
 
+# R126: 宗主-附庸关系变量初始化（全0，后续国策调整）
+set_variable = { ALG_cic_to_overlord_var = 0 }
+set_variable = { ALG_mic_to_overlord_var = 0 }
+set_variable = { ALG_extra_trade_to_overlord_var = 0 }
+set_variable = { ALG_autonomy_gain_var = 0 }
+
+# R127: 宗主-附庸关系变量初始化（全0，后续国策调整）
+set_variable = { ALG_autonomy_gain_global_var = 0 }
+set_variable = { ALG_overlord_trade_cost_var = 0 }
+set_variable = { ALG_master_build_autonomy_var = 0 }
+
 # R96: 开局动态修正
 add_dynamic_modifier = { modifier = ALG_overseas_province_dm }
 

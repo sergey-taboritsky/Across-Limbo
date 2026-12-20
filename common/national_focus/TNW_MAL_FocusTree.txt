@@ -1271,17 +1271,9 @@ focus_tree = {
 		y = 12
 		prerequisite = {
 			focus = MAL_Deny_Peoples_Assembly
-		}
-		prerequisite = {
 			focus = MAL_Arrest_Mackay
-		}
-		prerequisite = {
 			focus = MAL_Martial_Law_Volunteers
-		}
-		prerequisite = {
 			focus = MAL_Free_Port_Legislation
-		}
-		prerequisite = {
 			focus = MAL_Pingzhang_KMT_Merger
 		}
 		completion_reward = {
@@ -2829,11 +2821,7 @@ focus = {
 		y = 12
 		prerequisite = {
 			focus = MAL_Suppress_Unity_Separatism
-		}
-		prerequisite = {
 			focus = MAL_Sever_MIC_PMFTU_Ties
-		}
-		prerequisite = {
 			focus = MAL_Mobilize_CPC_South_Bureau
 		}
 		completion_reward = {
@@ -3072,7 +3060,7 @@ focus = {
 
 	focus = {
 		id = MAL_Tactical_Doctrine_Training
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_training
 		cost = 7
 		x = 27
 		y = 10
@@ -3266,7 +3254,7 @@ focus = {
 
 	focus = {
 		id = MAL_Recruit_Former_Singapore_Generals
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_officer
 		cost = 7
 		x = 29
 		y = 12
@@ -3324,7 +3312,7 @@ focus = {
 
 	focus = {
 		id = MAL_Consolidate_Radar_And_AA
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_air_defense2
 		cost = 7
 		x = 33
 		y = 12
@@ -3425,7 +3413,7 @@ focus = {
 
 	focus = {
 		id = MAL_Secure_Troop_Supplies
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_support_equipment
 		cost = 7
 		x = 28
 		y = 13
@@ -3662,7 +3650,7 @@ focus = {
 
 	focus = {
 		id = MAL_Stabilize_Military_Deployment
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_support_equipment
 		cost = 7
 		x = 28
 		y = 14
@@ -3723,7 +3711,7 @@ focus = {
 
 	focus = {
 		id = MAL_Promote_Allied_Party_Officers
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_officer
 		cost = 7
 		x = 29
 		y = 15
@@ -3788,7 +3776,7 @@ focus = {
 
 	focus = {
 		id = MAL_Build_Peninsula_Defense_System
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_castle
 		cost = 10
 		x = 28
 		y = 16

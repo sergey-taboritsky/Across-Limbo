@@ -2,7 +2,7 @@
 
 starting_train_buffer = 2
 
-set_research_slots = 3
+set_research_slots = 5
 set_stability = 0.5
 add_command_power = 20
 
@@ -167,6 +167,14 @@ set_variable = { FRA_faction_union_council_power_var = 18 }
 set_variable = { FRA_faction_union_council_action_var = 18 }
 set_variable = { FRA_faction_union_council_recover_var = 3 }
 set_variable = { FRA_democratic_centralism_ideology_resist_var = 0.10 }
+
+# R124: 法式计划经济动态修正变量（初值=原静态值，新增两维度为0）
+set_variable = { FRA_planned_ind_cap_var = 0.10 }
+set_variable = { FRA_planned_prod_speed_var = 0.05 }
+set_variable = { FRA_planned_research_var = 0.05 }
+set_variable = { FRA_planned_consumer_goods_var = -0.05 }
+set_variable = { FRA_planned_eff_gain_var = 0 }
+set_variable = { FRA_planned_max_eff_var = 0 }
 
 # R76: 开局动态修正
 add_dynamic_modifier = { modifier = FRA_democratic_centralism_dm }

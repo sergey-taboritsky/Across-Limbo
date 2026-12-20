@@ -10,4 +10,13 @@ ALG_overseas_province_dm = {
 	industrial_capacity_factory = -0.05
 	army_org_factor = -0.05
 	monthly_population = -0.05
+	# R126: 宗主-附庸关系变量（初始0，后续中间路线国策调整）
+	cic_to_overlord_factor = var:ALG_cic_to_overlord_var
+	mic_to_overlord_factor = var:ALG_mic_to_overlord_var
+	extra_trade_to_overlord_factor = var:ALG_extra_trade_to_overlord_var
+	autonomy_gain = var:ALG_autonomy_gain_var
+	# R127: 宗主-附庸关系变量（全0，后续中间路线国策调整）
+	autonomy_gain_global_factor = var:ALG_autonomy_gain_global_var
+	overlord_trade_cost_factor = var:ALG_overlord_trade_cost_var
+	master_build_autonomy_factor = var:ALG_master_build_autonomy_var
 }

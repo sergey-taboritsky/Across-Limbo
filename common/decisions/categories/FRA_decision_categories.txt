@@ -22,3 +22,33 @@ FRA_party_faction_decision_category = {
 	}
 	priority = 100
 }
+
+# R124: 第二个五年计划建设决议组（由国策 FRA_second_five_year_plan 解锁）
+FRA_second_five_year_plan_decision_category = {
+	icon = GFX_decision_category_border_conflicts
+	allowed = {
+		original_tag = FRA
+	}
+	visible = {
+		has_country_flag = FRA_second_five_year_plan_active_flag
+	}
+	visible_when_empty = yes
+	priority = 100
+}
+
+# R130: 君士坦丁计划·阿尔及利亚建设决议组（由君士坦丁三阶段国策激活）
+FRA_constantine_alg_decision_category = {
+	icon = GFX_decision_category_border_conflicts
+	allowed = {
+		original_tag = FRA
+	}
+	visible = {
+		OR = {
+			has_country_flag = FRA_constantine_phase1_flag
+			has_country_flag = FRA_constantine_phase2_flag
+			has_country_flag = FRA_constantine_phase3_flag
+		}
+	}
+	visible_when_empty = yes
+	priority = 100
+}

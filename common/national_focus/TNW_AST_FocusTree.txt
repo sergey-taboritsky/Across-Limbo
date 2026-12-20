@@ -32,7 +32,7 @@ focus_tree = {
 	### 战时内阁紧急会议
 	focus = {
 		id = AST_war_emergency_cabinet
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_parliament
 		cost = 5.00
 		x = 6
 		y = 0
@@ -59,7 +59,7 @@ focus_tree = {
 	### 西澳司令部
 	focus = {
 		id = AST_war_western_command
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_high_command
 		cost = 3.00
 		prerequisite = { focus = AST_war_emergency_cabinet }
 		x = 0
@@ -117,7 +117,7 @@ focus_tree = {
 	### 珀斯要塞化
 	focus = {
 		id = AST_war_perth_garrison
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_castle
 		cost = 5.00
 		prerequisite = { focus = AST_war_western_command }
 		x = 0
@@ -139,7 +139,7 @@ focus_tree = {
 	### 堪培拉卫戍
 	focus = {
 		id = AST_war_canberra_defence
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_castle
 		cost = 7.00
 		prerequisite = { focus = AST_war_western_command }
 		x = 4
@@ -168,7 +168,7 @@ focus_tree = {
 	### 战时生产委员会
 	focus = {
 		id = AST_war_war_production_board
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_council
 		cost = 2.00
 		prerequisite = { focus = AST_war_cabinet_war_aims }
 		available = {
@@ -196,7 +196,7 @@ focus_tree = {
 	### 太平洋联络处
 	focus = {
 		id = AST_war_pacific_liaison
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_sea_of_japan
 		cost = 3.00
 		prerequisite = { focus = AST_war_cabinet_war_aims }
 		x = 10
@@ -271,7 +271,7 @@ focus_tree = {
 	### 工会动员令
 	focus = {
 		id = AST_war_union_mobilisation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_union_agreement
 		cost = 2.00
 		prerequisite = { focus = AST_war_canberra_defence }
 		x = 2
@@ -293,7 +293,7 @@ focus_tree = {
 	### 铁路征用
 	focus = {
 		id = AST_war_rail_requisition
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_railroad
 		cost = 3.00
 		prerequisite = { focus = AST_war_war_production_board }
 		x = 4
@@ -322,7 +322,7 @@ focus_tree = {
 	### 军械工场
 	focus = {
 		id = AST_war_munitions_works
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_military_equipment
 		cost = 5.00
 		prerequisite = { focus = AST_war_war_production_board }
 		available = {
@@ -360,7 +360,7 @@ focus_tree = {
 	### 对美供货谈判
 	focus = {
 		id = AST_war_us_supply_talks
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_debt_negotiations
 		cost = 7.00
 		prerequisite = { focus = AST_war_pacific_liaison }
 		x = 10
@@ -398,7 +398,7 @@ focus_tree = {
 	### 志愿营
 	focus = {
 		id = AST_war_volunteer_battalions
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_soldier
 		cost = 2.00
 		prerequisite = { focus = AST_war_indian_ocean_route }
 		x = 0
@@ -436,7 +436,7 @@ focus_tree = {
 	### 粮食配给
 	focus = {
 		id = AST_war_food_rationing
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_food_processing
 		cost = 3.00
 		prerequisite = { focus = AST_war_union_mobilisation }
 		available = {
@@ -474,7 +474,7 @@ focus_tree = {
 	### 煤炭调拨
 	focus = {
 		id = AST_war_coal_allocation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_coal_mining
 		cost = 5.00
 		prerequisite = { focus = AST_war_rail_requisition }
 		x = 4
@@ -505,7 +505,7 @@ focus_tree = {
 	### 船坞抢修
 	focus = {
 		id = AST_war_shipyard_repair
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_shipyard
 		cost = 7.00
 		prerequisite = { focus = AST_war_munitions_works }
 		x = 8
@@ -524,7 +524,7 @@ focus_tree = {
 	### 战时新闻管制
 	focus = {
 		id = AST_war_public_information
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_media_controls
 		cost = 2.00
 		prerequisite = { focus = AST_war_us_supply_talks }
 		available = {
@@ -562,7 +562,7 @@ focus_tree = {
 	### 内陆补给线
 	focus = {
 		id = AST_war_outback_supply
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_support_equipment
 		cost = 3.00
 		prerequisite = { focus = AST_war_volunteer_battalions }
 		x = 0
@@ -592,7 +592,7 @@ focus_tree = {
 	### 妇女劳工动员
 	focus = {
 		id = AST_war_women_labour
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_female_rights
 		cost = 5.00
 		prerequisite = { focus = AST_war_food_rationing }
 		x = 4
@@ -621,7 +621,7 @@ focus_tree = {
 	### 机场抢修
 	focus = {
 		id = AST_war_airfield_program
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_airports
 		cost = 7.00
 		prerequisite = { focus = AST_war_shipyard_repair }
 		available = {
@@ -659,7 +659,7 @@ focus_tree = {
 	### 港口民兵
 	focus = {
 		id = AST_war_port_militia
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_naval_base
 		cost = 2.00
 		prerequisite = { focus = AST_war_public_information }
 		x = 10
@@ -681,7 +681,7 @@ focus_tree = {
 	### 战线协同
 	focus = {
 		id = AST_war_front_coordination
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_cooperation
 		cost = 5.00
 		prerequisite = { focus = AST_war_outback_supply }
 		available = {
@@ -709,7 +709,7 @@ focus_tree = {
 	### 运输总队
 	focus = {
 		id = AST_war_transport_corps
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_support_equipment
 		cost = 7.00
 		prerequisite = { focus = AST_war_women_labour }
 		x = 4
@@ -739,7 +739,7 @@ focus_tree = {
 	### 野战医疗
 	focus = {
 		id = AST_war_medical_service
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_mobile_warfare
 		cost = 2.00
 		prerequisite = { focus = AST_war_airfield_program }
 		x = 6
@@ -768,7 +768,7 @@ focus_tree = {
 	### 战时金融管制
 	focus = {
 		id = AST_war_finance_control
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_banking_legislation
 		cost = 3.00
 		prerequisite = { focus = AST_war_port_militia }
 		available = {
@@ -864,7 +864,7 @@ focus_tree = {
 	### 盟国船期
 	focus = {
 		id = AST_war_allied_shipping
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_naval_fleet_in_being
 		cost = 3.00
 		prerequisite = { focus = AST_war_finance_control }
 		x = 10
@@ -894,7 +894,7 @@ focus_tree = {
 	### 全线反击
 	focus = {
 		id = AST_war_general_offensive
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_mass_assault
 		cost = 2.00
 		prerequisite = { focus = AST_war_eastern_front }
 		x = 0
@@ -924,7 +924,7 @@ focus_tree = {
 	### 停战接触
 	focus = {
 		id = AST_war_armistice_contact
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_deals
 		cost = 3.00
 		prerequisite = { focus = AST_war_allied_shipping }
 		x = 10
@@ -946,7 +946,7 @@ focus_tree = {
 	### 复员令
 	focus = {
 		id = AST_war_demobilisation_order
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_cooperation
 		cost = 3.00
 		prerequisite = { focus = AST_war_general_offensive }
 		available = {
@@ -983,7 +983,7 @@ focus_tree = {
 	### 胜利公报
 	focus = {
 		id = AST_war_victory_communique
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_investigation
 		cost = 5.00
 		prerequisite = { focus = AST_war_armistice_contact }
 		x = 10
@@ -1044,7 +1044,7 @@ focus_tree = {
 	### 内战结算
 	focus = {
 		id = AST_war_civil_war_conclusion
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_destruction_civil_war
 		cost = 10.00
 		prerequisite = { focus = AST_war_all_fronts_settled }
 		x = 6
@@ -1068,7 +1068,7 @@ focus_tree = {
 	### 宣布大选
 	focus = {
 		id = AST_pol_election_announced
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_elections
 		cost = 5.00
 		available = {
 			has_war = no
@@ -1108,7 +1108,7 @@ focus_tree = {
 	### 看守内阁
 	focus = {
 		id = AST_pol_caretaker_cabinet
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_parliament
 		cost = 3.00
 		prerequisite = { focus = AST_pol_election_announced }
 		x = 12
@@ -1129,7 +1129,7 @@ focus_tree = {
 	### 选民名册重编
 	focus = {
 		id = AST_pol_electoral_roll
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_elections
 		cost = 5.00
 		prerequisite = { focus = AST_pol_election_announced }
 		x = 16
@@ -1156,7 +1156,7 @@ focus_tree = {
 	### 工党全国代表大会
 	focus = {
 		id = AST_pol_party_congress
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 7.00
 		prerequisite = { focus = AST_pol_election_announced }
 		x = 18
@@ -1285,7 +1285,7 @@ focus_tree = {
 	### 工会理事会席位
 	focus = {
 		id = AST_pol_actu_council
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_council
 		cost = 2.00
 		prerequisite = { focus = AST_pol_electoral_roll }
 		available = {
@@ -1399,7 +1399,7 @@ focus_tree = {
 	### 联合执政谈判
 	focus = {
 		id = AST_pol_coalition_talks
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_parliament
 		cost = 7.00
 		prerequisite = { focus = AST_pol_alp_moderates }
 		x = 12
@@ -1427,7 +1427,7 @@ focus_tree = {
 	### 工会选举权
 	focus = {
 		id = AST_pol_union_franchise
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_union_agreement
 		cost = 2.00
 		prerequisite = { focus = AST_pol_alp_radicals }
 		x = 14
@@ -1446,7 +1446,7 @@ focus_tree = {
 	### 工场委员会条例
 	focus = {
 		id = AST_pol_factory_councils
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_council
 		cost = 3.00
 		prerequisite = { focus = AST_pol_actu_council }
 		x = 16
@@ -1477,7 +1477,7 @@ focus_tree = {
 	### 新闻法修订
 	focus = {
 		id = AST_pol_press_law
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_media_controls
 		cost = 5.00
 		prerequisite = { focus = AST_pol_cpa_status }
 		x = 18
@@ -1495,7 +1495,7 @@ focus_tree = {
 	### 制宪会议
 	focus = {
 		id = AST_pol_constitutional_convention
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_parliament
 		cost = 2.00
 		prerequisite = { focus = AST_pol_coalition_talks }
 		available = {
@@ -1519,7 +1519,7 @@ focus_tree = {
 	### 高等法院改革
 	focus = {
 		id = AST_pol_high_court_reform
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_takeover_industries
 		cost = 3.00
 		prerequisite = { focus = AST_pol_union_franchise }
 		x = 14
@@ -1547,7 +1547,7 @@ focus_tree = {
 	### 公务员体系
 	focus = {
 		id = AST_pol_public_service
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_stable_government
 		cost = 5.00
 		prerequisite = { focus = AST_pol_factory_councils }
 		available = {
@@ -1572,7 +1572,7 @@ focus_tree = {
 	### 州权划分
 	focus = {
 		id = AST_pol_state_autonomy
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_council
 		cost = 7.00
 		prerequisite = { focus = AST_pol_press_law }
 		x = 18
@@ -1622,7 +1622,7 @@ focus_tree = {
 	### 共和制辩论
 	focus = {
 		id = AST_pol_republic_debate
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 5.00
 		prerequisite = { focus = AST_pol_high_court_reform }
 		available = {
@@ -1647,7 +1647,7 @@ focus_tree = {
 	### 地方政府重建
 	focus = {
 		id = AST_pol_local_government
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_recovery
 		cost = 7.00
 		prerequisite = { focus = AST_pol_public_service }
 		x = 16
@@ -1666,7 +1666,7 @@ focus_tree = {
 	### 复员军人权利
 	focus = {
 		id = AST_pol_veteran_franchise
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_council
 		cost = 2.00
 		prerequisite = { focus = AST_pol_state_autonomy }
 		available = {
@@ -1691,7 +1691,7 @@ focus_tree = {
 	### 组阁
 	focus = {
 		id = AST_pol_cabinet_formation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_recovery
 		cost = 5.00
 		prerequisite = { focus = AST_pol_new_zealand_settlement }
 		available = {
@@ -1719,7 +1719,7 @@ focus_tree = {
 	### 议事规则
 	focus = {
 		id = AST_pol_parliament_rules
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_council
 		cost = 7.00
 		prerequisite = { focus = AST_pol_local_government }
 		x = 16
@@ -1761,7 +1761,7 @@ focus_tree = {
 	### 宪法草案
 	focus = {
 		id = AST_pol_constitution_draft
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 7.00
 		prerequisite = { focus = AST_pol_cabinet_formation }
 		x = 12
@@ -1780,7 +1780,7 @@ focus_tree = {
 	### 宪法公投
 	focus = {
 		id = AST_pol_referendum
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_elections
 		cost = 2.00
 		prerequisite = { focus = AST_pol_parliament_rules }
 		available = {
@@ -1808,7 +1808,7 @@ focus_tree = {
 	### 党内纪律
 	focus = {
 		id = AST_pol_party_discipline
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_political_purge
 		cost = 3.00
 		prerequisite = { focus = AST_pol_civil_rights }
 		x = 18
@@ -1827,7 +1827,7 @@ focus_tree = {
 	### 宪法批准
 	focus = {
 		id = AST_pol_constitution_ratified
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_parliament
 		cost = 2.00
 		prerequisite = { focus = AST_pol_constitution_draft }
 		available = {
@@ -1852,7 +1852,7 @@ focus_tree = {
 	### 新任期授权
 	focus = {
 		id = AST_pol_new_mandate
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_council
 		cost = 3.00
 		prerequisite = { focus = AST_pol_party_discipline }
 		x = 18
@@ -1904,7 +1904,7 @@ focus_tree = {
 	### 政治特赦
 	focus = {
 		id = AST_pol_political_amnesty
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_council
 		cost = 5.00
 		prerequisite = { focus = AST_pol_new_mandate }
 		x = 18
@@ -1928,7 +1928,7 @@ focus_tree = {
 	### 共和国机构
 	focus = {
 		id = AST_pol_socialisation_decree
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 3.00
 		prerequisite = { focus = AST_pol_republic_debate }
 		x = 14
@@ -1955,7 +1955,7 @@ focus_tree = {
 
 	focus = {
 		id = AST_pol_worker_control_charter
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_workers_democracy
 		cost = 3.00
 		prerequisite = { focus = AST_pol_socialisation_decree }
 		x = 14
@@ -1981,7 +1981,7 @@ focus_tree = {
 
 	focus = {
 		id = AST_pol_socialist_plan_sync
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 3.00
 		prerequisite = { focus = AST_pol_worker_control_charter }
 		x = 14
@@ -2007,7 +2007,7 @@ focus_tree = {
 
 	focus = {
 		id = AST_pol_socialist_republic_settled
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 3.00
 		prerequisite = { focus = AST_pol_socialist_plan_sync }
 		x = 14
@@ -2039,7 +2039,7 @@ focus_tree = {
 
 	focus = {
 		id = AST_pol_commune_federation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 3.00
 		prerequisite = { focus = AST_pol_referendum }
 		x = 16
@@ -2066,7 +2066,7 @@ focus_tree = {
 
 	focus = {
 		id = AST_pol_commune_union_settled
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 3.00
 		prerequisite = { focus = AST_pol_commune_federation }
 		x = 16
@@ -2120,7 +2120,7 @@ focus_tree = {
 	### 战后政治秩序
 	focus = {
 		id = AST_pol_postwar_political_order
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_recovery
 		cost = 10.00
 		prerequisite = { focus = AST_pol_republic_institutions }
 		x = 16
@@ -2179,7 +2179,7 @@ focus_tree = {
 	### 社会化派造势
 	focus = {
 		id = AST_econ_ballot_radical
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 5.00
 		mutually_exclusive = { focus = AST_econ_war_economy_audit focus = AST_econ_ballot_union focus = AST_econ_ballot_cpa }
 		available = {
@@ -2202,7 +2202,7 @@ focus_tree = {
 	}
 	focus = {
 		id = AST_econ_ballot_union
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 5.00
 		mutually_exclusive = { focus = AST_econ_war_economy_audit focus = AST_econ_ballot_radical focus = AST_econ_ballot_cpa }
 		available = {
@@ -2225,7 +2225,7 @@ focus_tree = {
 	}
 	focus = {
 		id = AST_econ_ballot_cpa
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 5.00
 		mutually_exclusive = { focus = AST_econ_war_economy_audit focus = AST_econ_ballot_radical focus = AST_econ_ballot_union }
 		available = {
@@ -2247,7 +2247,7 @@ focus_tree = {
 	}
 	focus = {
 		id = AST_econ_socialisation_mobilisation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 3.00
 		prerequisite = { focus = AST_econ_war_economy_audit focus = AST_econ_ballot_radical focus = AST_econ_ballot_union focus = AST_econ_ballot_cpa }
 		x = 20
@@ -2274,7 +2274,7 @@ focus_tree = {
 	### 公社化派造势
 	focus = {
 		id = AST_econ_communalisation_mobilisation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 5.00
 		prerequisite = { focus = AST_econ_war_economy_audit focus = AST_econ_ballot_radical focus = AST_econ_ballot_union focus = AST_econ_ballot_cpa }
 		x = 30
@@ -2293,7 +2293,7 @@ focus_tree = {
 	### 社会化路线
 	focus = {
 		id = AST_econ_socialisation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 5.00
 		prerequisite = { focus = AST_econ_socialisation_mobilisation }
 		mutually_exclusive = { focus = AST_econ_communalisation }
@@ -2331,7 +2331,7 @@ focus_tree = {
 	### 公社化路线
 	focus = {
 		id = AST_econ_communalisation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 5.00
 		prerequisite = { focus = AST_econ_communalisation_mobilisation }
 		mutually_exclusive = { focus = AST_econ_socialisation }
@@ -2369,7 +2369,7 @@ focus_tree = {
 	### 银行社会化
 	focus = {
 		id = AST_econ_state_banking
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_banking_legislation
 		cost = 7.00
 		prerequisite = { focus = AST_econ_socialisation }
 		available = {
@@ -2408,7 +2408,7 @@ focus_tree = {
 	### 公用事业收归公共
 	focus = {
 		id = AST_econ_utility_nationalisation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_takeover_industries
 		cost = 2.00
 		prerequisite = { focus = AST_econ_socialisation }
 		x = 22
@@ -2429,7 +2429,7 @@ focus_tree = {
 	### 合作信贷
 	focus = {
 		id = AST_econ_coop_credit
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_loans
 		cost = 3.00
 		prerequisite = { focus = AST_econ_socialisation }
 		x = 24
@@ -2467,7 +2467,7 @@ focus_tree = {
 	### 工人委员会
 	focus = {
 		id = AST_econ_workers_councils
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_council
 		cost = 5.00
 		prerequisite = { focus = AST_econ_communalisation }
 		available = {
@@ -2497,7 +2497,7 @@ focus_tree = {
 	### 工场接管
 	focus = {
 		id = AST_econ_factory_seizure
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_takeover_industries
 		cost = 7.00
 		prerequisite = { focus = AST_econ_communalisation }
 		x = 28
@@ -2528,7 +2528,7 @@ focus_tree = {
 	### 公社土地
 	focus = {
 		id = AST_econ_communal_land
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_land_reform
 		cost = 2.00
 		prerequisite = { focus = AST_econ_communalisation }
 		x = 30
@@ -2558,7 +2558,7 @@ focus_tree = {
 	### 计划委员会
 	focus = {
 		id = AST_econ_planning_commission
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_council
 		cost = 2.00
 		prerequisite = { focus = AST_econ_state_banking }
 		x = 20
@@ -2579,7 +2579,7 @@ focus_tree = {
 	### 工资裁定局
 	focus = {
 		id = AST_econ_wage_board
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_labour_legislation
 		cost = 3.00
 		prerequisite = { focus = AST_econ_utility_nationalisation }
 		available = {
@@ -2618,7 +2618,7 @@ focus_tree = {
 	### 公共住房
 	focus = {
 		id = AST_econ_housing_program
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_build_housing
 		cost = 5.00
 		prerequisite = { focus = AST_econ_coop_credit }
 		x = 24
@@ -2648,7 +2648,7 @@ focus_tree = {
 	### 工团特许
 	focus = {
 		id = AST_econ_syndical_charter
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_syndicalism
 		cost = 7.00
 		prerequisite = { focus = AST_econ_workers_councils }
 		x = 26
@@ -2686,7 +2686,7 @@ focus_tree = {
 	### 生产者联合会
 	focus = {
 		id = AST_econ_producer_federations
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_workers_democracy
 		cost = 2.00
 		prerequisite = { focus = AST_econ_factory_seizure }
 		available = {
@@ -2716,7 +2716,7 @@ focus_tree = {
 	### 公社配给
 	focus = {
 		id = AST_econ_rationing_communes
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 3.00
 		prerequisite = { focus = AST_econ_communal_land }
 		x = 30
@@ -2778,7 +2778,7 @@ focus_tree = {
 	### 出口管理局
 	focus = {
 		id = AST_econ_export_board
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_positive_trade_relations_gold
 		cost = 5.00
 		prerequisite = { focus = AST_econ_wage_board }
 		x = 22
@@ -2896,7 +2896,7 @@ focus_tree = {
 	### 互助基金
 	focus = {
 		id = AST_econ_mutual_aid
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_seize_money
 		cost = 5.00
 		prerequisite = { focus = AST_econ_rationing_communes }
 		available = {
@@ -2935,7 +2935,7 @@ focus_tree = {
 	### 社会化定型
 	focus = {
 		id = AST_econ_socialisation_settlement
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 5.00
 		prerequisite = { focus = AST_econ_industrial_levy }
 		prerequisite = { focus = AST_econ_export_board }
@@ -2956,7 +2956,7 @@ focus_tree = {
 	### 公社化定型
 	focus = {
 		id = AST_econ_communalisation_settlement
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 7.00
 		prerequisite = { focus = AST_econ_workshop_federations }
 		prerequisite = { focus = AST_econ_distribution_network }
@@ -2980,7 +2980,7 @@ focus_tree = {
 	### 中央银行法
 	focus = {
 		id = AST_econ_central_banking_law
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_banking_legislation
 		cost = 7.00
 		prerequisite = { focus = AST_econ_socialisation_settlement focus = AST_econ_communalisation_settlement }
 		x = 20
@@ -3004,7 +3004,7 @@ focus_tree = {
 	### 五年纲要
 	focus = {
 		id = AST_econ_five_year_outline
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_government_deals
 		cost = 2.00
 		prerequisite = { focus = AST_econ_socialisation_settlement focus = AST_econ_communalisation_settlement }
 		x = 24
@@ -3064,7 +3064,7 @@ focus_tree = {
 	### 重工业投资
 	focus = {
 		id = AST_econ_heavy_industry
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_heavy_industry
 		cost = 2.00
 		prerequisite = { focus = AST_econ_central_banking_law }
 		x = 20
@@ -3095,7 +3095,7 @@ focus_tree = {
 	### 铁路统筹
 	focus = {
 		id = AST_econ_rail_coordination
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_railroad
 		cost = 3.00
 		prerequisite = { focus = AST_econ_five_year_outline }
 		x = 24
@@ -3116,7 +3116,7 @@ focus_tree = {
 	### 农村电气化
 	focus = {
 		id = AST_econ_rural_electrification
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_electricity
 		cost = 5.00
 		prerequisite = { focus = AST_econ_five_year_outline }
 		available = {
@@ -3161,7 +3161,7 @@ focus_tree = {
 	### 工会统计署
 	focus = {
 		id = AST_econ_union_statistics
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_investigation
 		cost = 7.00
 		prerequisite = { focus = AST_econ_price_tribunal }
 		x = 30
@@ -3221,7 +3221,7 @@ focus_tree = {
 	### 财政结算
 	focus = {
 		id = AST_econ_fiscal_settlement
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_banking_legislation
 		cost = 5.00
 		prerequisite = { focus = AST_econ_rural_electrification }
 		x = 24
@@ -3252,7 +3252,7 @@ focus_tree = {
 	### 生产率委员会
 	focus = {
 		id = AST_econ_productivity_council
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_improve_industry
 		cost = 7.00
 		prerequisite = { focus = AST_econ_union_statistics }
 		x = 30
@@ -3282,7 +3282,7 @@ focus_tree = {
 	### 经济宪法
 	focus = {
 		id = AST_econ_economic_constitution
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_parliament
 		cost = 5.00
 		prerequisite = { focus = AST_econ_full_employment }
 		x = 20
@@ -3304,7 +3304,7 @@ focus_tree = {
 	### 复建完成
 	focus = {
 		id = AST_econ_reconstruction_done
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_recovery
 		cost = 7.00
 		prerequisite = { focus = AST_econ_productivity_council }
 		available = {
@@ -3343,7 +3343,7 @@ focus_tree = {
 	### 战后经济秩序
 	focus = {
 		id = AST_econ_postwar_economic_order
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_recovery
 		cost = 10.00
 		prerequisite = { focus = AST_econ_economic_constitution }
 		prerequisite = { focus = AST_econ_reconstruction_done }
@@ -3410,7 +3410,7 @@ focus_tree = {
 	### 总参谋部
 	focus = {
 		id = AST_mil_ballot_radical
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_grand_battleplan
 		cost = 5.00
 		mutually_exclusive = { focus = AST_mil_defence_review focus = AST_mil_ballot_union focus = AST_mil_ballot_cpa }
 		available = {
@@ -3433,7 +3433,7 @@ focus_tree = {
 	}
 	focus = {
 		id = AST_mil_ballot_union
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_grand_battleplan
 		cost = 5.00
 		mutually_exclusive = { focus = AST_mil_defence_review focus = AST_mil_ballot_radical focus = AST_mil_ballot_cpa }
 		available = {
@@ -3455,7 +3455,7 @@ focus_tree = {
 	}
 	focus = {
 		id = AST_mil_ballot_cpa
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_grand_battleplan
 		cost = 5.00
 		mutually_exclusive = { focus = AST_mil_defence_review focus = AST_mil_ballot_radical focus = AST_mil_ballot_union }
 		available = {
@@ -3477,7 +3477,7 @@ focus_tree = {
 	}
 	focus = {
 		id = AST_mil_general_staff
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_high_command
 		cost = 3.00
 		prerequisite = { focus = AST_mil_defence_review focus = AST_mil_ballot_radical focus = AST_mil_ballot_union focus = AST_mil_ballot_cpa }
 		x = 32
@@ -3516,7 +3516,7 @@ focus_tree = {
 	### 复员计划
 	focus = {
 		id = AST_mil_demobilisation_plan
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_cooperation
 		cost = 5.00
 		prerequisite = { focus = AST_mil_defence_review focus = AST_mil_ballot_radical focus = AST_mil_ballot_union focus = AST_mil_ballot_cpa }
 		available = {
@@ -3554,7 +3554,7 @@ focus_tree = {
 	### 步兵整编
 	focus = {
 		id = AST_mil_infantry_reform
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_soldier
 		cost = 5.00
 		prerequisite = { focus = AST_mil_general_staff }
 		x = 32
@@ -3584,7 +3584,7 @@ focus_tree = {
 	### 舰艇清点
 	focus = {
 		id = AST_mil_naval_inventory
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_naval_fleet_in_being
 		cost = 7.00
 		prerequisite = { focus = AST_mil_general_staff }
 		x = 36
@@ -3623,7 +3623,7 @@ focus_tree = {
 	### 航空清点
 	focus = {
 		id = AST_mil_air_inventory
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_air_command
 		cost = 2.00
 		prerequisite = { focus = AST_mil_demobilisation_plan }
 		available = {
@@ -3699,7 +3699,7 @@ focus_tree = {
 	### 船坞计划
 	focus = {
 		id = AST_mil_dockyard_program
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_shipyard
 		cost = 2.00
 		prerequisite = { focus = AST_mil_naval_inventory }
 		x = 34
@@ -3738,7 +3738,7 @@ focus_tree = {
 	### 飞行训练
 	focus = {
 		id = AST_mil_air_training
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_training
 		cost = 3.00
 		prerequisite = { focus = AST_mil_naval_inventory }
 		x = 36
@@ -3777,7 +3777,7 @@ focus_tree = {
 	### 军械局
 	focus = {
 		id = AST_mil_ordnance_board
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_military_equipment
 		cost = 5.00
 		prerequisite = { focus = AST_mil_air_inventory }
 		available = {
@@ -3814,7 +3814,7 @@ focus_tree = {
 	### 民兵整编
 	focus = {
 		id = AST_mil_militia_integration
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_paramilitary
 		cost = 2.00
 		prerequisite = { focus = AST_mil_model_division }
 		x = 32
@@ -3842,7 +3842,7 @@ focus_tree = {
 	### 舰队编成
 	focus = {
 		id = AST_mil_fleet_formation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_naval_fleet_in_being
 		cost = 3.00
 		prerequisite = { focus = AST_mil_dockyard_program }
 		available = {
@@ -3889,7 +3889,7 @@ focus_tree = {
 	### 海岸司令部
 	focus = {
 		id = AST_mil_coastal_command
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_coastal_navy
 		cost = 5.00
 		prerequisite = { focus = AST_mil_air_training }
 		x = 36
@@ -3928,7 +3928,7 @@ focus_tree = {
 	### 后勤总队
 	focus = {
 		id = AST_mil_logistics_corps
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_support_equipment
 		cost = 7.00
 		prerequisite = { focus = AST_mil_ordnance_board }
 		x = 38
@@ -3958,7 +3958,7 @@ focus_tree = {
 	### 丛林训练
 	focus = {
 		id = AST_mil_jungle_training
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_training
 		cost = 3.00
 		prerequisite = { focus = AST_mil_militia_integration }
 		x = 32
@@ -3988,7 +3988,7 @@ focus_tree = {
 	### 护航教范
 	focus = {
 		id = AST_mil_escort_doctrine
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_naval_fleet_in_being
 		cost = 5.00
 		prerequisite = { focus = AST_mil_fleet_formation }
 		x = 34
@@ -4017,7 +4017,7 @@ focus_tree = {
 	### 本土防空
 	focus = {
 		id = AST_mil_air_defence
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_air_defense2
 		cost = 7.00
 		prerequisite = { focus = AST_mil_coastal_command }
 		available = {
@@ -4055,7 +4055,7 @@ focus_tree = {
 	### 预备军官团
 	focus = {
 		id = AST_mil_reserve_officers
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_officer
 		cost = 2.00
 		prerequisite = { focus = AST_mil_logistics_corps }
 		x = 38
@@ -4094,7 +4094,7 @@ focus_tree = {
 	### 两栖学校
 	focus = {
 		id = AST_mil_amphibious_school
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_marines2
 		cost = 5.00
 		prerequisite = { focus = AST_mil_jungle_training }
 		available = {
@@ -4141,7 +4141,7 @@ focus_tree = {
 	### 潜艇部队
 	focus = {
 		id = AST_mil_submarine_service
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_naval_submarine2
 		cost = 7.00
 		prerequisite = { focus = AST_mil_escort_doctrine }
 		x = 34
@@ -4161,7 +4161,7 @@ focus_tree = {
 	### 航空联队
 	focus = {
 		id = AST_mil_air_wing
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_air_command
 		cost = 2.00
 		prerequisite = { focus = AST_mil_air_defence }
 		x = 36
@@ -4227,7 +4227,7 @@ focus_tree = {
 	### 太平洋威慑
 	focus = {
 		id = AST_mil_pacific_deterrence
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_sea_of_japan
 		cost = 7.00
 		prerequisite = { focus = AST_mil_amphibious_school }
 		x = 32
@@ -4304,7 +4304,7 @@ focus_tree = {
 	### 联合演习
 	focus = {
 		id = AST_mil_joint_exercises
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_training
 		cost = 3.00
 		prerequisite = { focus = AST_mil_signals_corps }
 		x = 38
@@ -4355,7 +4355,7 @@ focus_tree = {
 	### 防务白皮书
 	focus = {
 		id = AST_mil_defence_white_paper
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_grand_battleplan
 		cost = 3.00
 		prerequisite = { focus = AST_mil_indian_ocean_patrol }
 		x = 36
@@ -4432,7 +4432,7 @@ focus_tree = {
 	### 编制定型
 	focus = {
 		id = AST_mil_structure_settled
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_command_power
 		cost = 3.00
 		prerequisite = { focus = AST_mil_capability_review }
 		available = {
@@ -4460,7 +4460,7 @@ focus_tree = {
 	### 军工联动
 	focus = {
 		id = AST_mil_industry_link
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_cooperation
 		cost = 5.00
 		prerequisite = { focus = AST_mil_procurement_settlement }
 		x = 38
@@ -4498,7 +4498,7 @@ focus_tree = {
 	### 防务教范
 	focus = {
 		id = AST_mil_defence_doctrine
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_training
 		cost = 5.00
 		prerequisite = { focus = AST_mil_structure_settled }
 		prerequisite = { focus = AST_mil_industry_link }
@@ -4528,7 +4528,7 @@ focus_tree = {
 	### 战后军事秩序
 	focus = {
 		id = AST_mil_postwar_defence_order
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_recovery
 		cost = 10.00
 		prerequisite = { focus = AST_mil_defence_doctrine }
 		x = 36
@@ -4560,7 +4560,7 @@ focus_tree = {
 	### 战时外交清点
 	focus = {
 		id = AST_dip_wartime_review
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 5.00
 		available = {
 			has_war = no
@@ -4594,7 +4594,7 @@ focus_tree = {
 	### 对美同盟续约
 	focus = {
 		id = AST_dip_ballot_radical
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 5.00
 		mutually_exclusive = { focus = AST_dip_wartime_review focus = AST_dip_ballot_union focus = AST_dip_ballot_cpa }
 		available = {
@@ -4617,7 +4617,7 @@ focus_tree = {
 	}
 	focus = {
 		id = AST_dip_ballot_union
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 5.00
 		mutually_exclusive = { focus = AST_dip_wartime_review focus = AST_dip_ballot_radical focus = AST_dip_ballot_cpa }
 		available = {
@@ -4640,7 +4640,7 @@ focus_tree = {
 	}
 	focus = {
 		id = AST_dip_ballot_cpa
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 5.00
 		mutually_exclusive = { focus = AST_dip_wartime_review focus = AST_dip_ballot_radical focus = AST_dip_ballot_union }
 		available = {
@@ -4663,7 +4663,7 @@ focus_tree = {
 	}
 	focus = {
 		id = AST_dip_us_alliance_renewal
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_join_faction
 		cost = 3.00
 		prerequisite = { focus = AST_dip_wartime_review focus = AST_dip_ballot_radical focus = AST_dip_ballot_union focus = AST_dip_ballot_cpa }
 		x = 40
@@ -4693,7 +4693,7 @@ focus_tree = {
 	### 自治领联络
 	focus = {
 		id = AST_dip_dominion_contacts
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_cooperation
 		cost = 5.00
 		prerequisite = { focus = AST_dip_wartime_review focus = AST_dip_ballot_radical focus = AST_dip_ballot_union focus = AST_dip_ballot_cpa }
 		available = {
@@ -4751,7 +4751,7 @@ focus_tree = {
 	### 巴黎使团
 	focus = {
 		id = AST_dip_paris_mission
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 7.00
 		prerequisite = { focus = AST_dip_us_alliance_renewal }
 		x = 44
@@ -4780,7 +4780,7 @@ focus_tree = {
 	### 对外口径
 	focus = {
 		id = AST_dip_external_line
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_media_controls
 		cost = 2.00
 		prerequisite = { focus = AST_dip_dominion_contacts }
 		available = {
@@ -4808,7 +4808,7 @@ focus_tree = {
 	### 贸易议定书
 	focus = {
 		id = AST_dip_trade_protocol
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_positive_trade_relations_gold
 		cost = 7.00
 		prerequisite = { focus = AST_dip_phalanstere_inquiry }
 		available = {
@@ -4845,7 +4845,7 @@ focus_tree = {
 	### 工会—工团国际
 	focus = {
 		id = AST_dip_union_international
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_union_agreement
 		cost = 2.00
 		prerequisite = { focus = AST_dip_paris_mission }
 		x = 42
@@ -4875,7 +4875,7 @@ focus_tree = {
 	### 反殖民委员会
 	focus = {
 		id = AST_dip_anticolonial_committee
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_council
 		cost = 3.00
 		prerequisite = { focus = AST_dip_paris_mission }
 		x = 44
@@ -4896,7 +4896,7 @@ focus_tree = {
 	### 航运协定
 	focus = {
 		id = AST_dip_shipping_agreement
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_naval_fleet_in_being
 		cost = 5.00
 		prerequisite = { focus = AST_dip_external_line }
 		available = {
@@ -4933,7 +4933,7 @@ focus_tree = {
 	### 技术标准
 	focus = {
 		id = AST_dip_technical_standards
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_investigation
 		cost = 2.00
 		prerequisite = { focus = AST_dip_trade_protocol }
 		x = 40
@@ -4964,7 +4964,7 @@ focus_tree = {
 	### 留学生交换
 	focus = {
 		id = AST_dip_student_exchange
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_culture2
 		cost = 3.00
 		prerequisite = { focus = AST_dip_union_international }
 		available = {
@@ -4992,7 +4992,7 @@ focus_tree = {
 	### 粮食与机械
 	focus = {
 		id = AST_dip_grain_and_machinery
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_food_processing
 		cost = 5.00
 		prerequisite = { focus = AST_dip_anticolonial_committee }
 		x = 44
@@ -5022,7 +5022,7 @@ focus_tree = {
 	### 太平洋观察员
 	focus = {
 		id = AST_dip_pacific_observer
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_sea_of_japan
 		cost = 7.00
 		prerequisite = { focus = AST_dip_shipping_agreement }
 		x = 46
@@ -5043,7 +5043,7 @@ focus_tree = {
 	### 国际代表大会
 	focus = {
 		id = AST_dip_phalanstere_congress
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 3.00
 		prerequisite = { focus = AST_dip_technical_standards }
 		x = 40
@@ -5062,7 +5062,7 @@ focus_tree = {
 	### 文化代表团
 	focus = {
 		id = AST_dip_cultural_delegation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_culture2
 		cost = 5.00
 		prerequisite = { focus = AST_dip_student_exchange }
 		x = 42
@@ -5092,7 +5092,7 @@ focus_tree = {
 	### 结算银行
 	focus = {
 		id = AST_dip_settlement_bank
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_banking_legislation
 		cost = 7.00
 		prerequisite = { focus = AST_dip_grain_and_machinery }
 		available = {
@@ -5120,7 +5120,7 @@ focus_tree = {
 	### 移民规程
 	focus = {
 		id = AST_dip_migration_rules
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 2.00
 		prerequisite = { focus = AST_dip_pacific_observer }
 		x = 46
@@ -5208,7 +5208,7 @@ focus_tree = {
 	### 研究协作
 	focus = {
 		id = AST_dip_research_pool
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_culture2
 		cost = 2.00
 		prerequisite = { focus = AST_dip_settlement_bank }
 		x = 44
@@ -5239,7 +5239,7 @@ focus_tree = {
 	### 港口准入
 	focus = {
 		id = AST_dip_port_access
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_naval_base
 		cost = 3.00
 		prerequisite = { focus = AST_dip_migration_rules }
 		available = {
@@ -5276,7 +5276,7 @@ focus_tree = {
 	### 选边声明
 	focus = {
 		id = AST_dip_alignment_declaration
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_join_faction
 		cost = 7.00
 		prerequisite = { focus = AST_dip_economic_council_seat }
 		x = 40
@@ -5297,7 +5297,7 @@ focus_tree = {
 	### 与莫斯科划界
 	focus = {
 		id = AST_dip_moscow_distance
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 2.00
 		prerequisite = { focus = AST_dip_labour_charter }
 		available = {
@@ -5335,7 +5335,7 @@ focus_tree = {
 	### 区域伙伴
 	focus = {
 		id = AST_dip_regional_partners
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 3.00
 		prerequisite = { focus = AST_dip_research_pool }
 		x = 44
@@ -5363,7 +5363,7 @@ focus_tree = {
 	### 条约批准
 	focus = {
 		id = AST_dip_treaty_ratification
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 5.00
 		prerequisite = { focus = AST_dip_port_access }
 		x = 46
@@ -5393,7 +5393,7 @@ focus_tree = {
 	### 加入申请
 	focus = {
 		id = AST_dip_phalanstere_application
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_join_faction
 		cost = 2.00
 		prerequisite = { focus = AST_dip_alignment_declaration }
 		x = 40
@@ -5422,7 +5422,7 @@ focus_tree = {
 	### 阵营协调
 	focus = {
 		id = AST_dip_sphere_coordination
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_join_faction
 		cost = 3.00
 		prerequisite = { focus = AST_dip_moscow_distance }
 		x = 42
@@ -5452,7 +5452,7 @@ focus_tree = {
 	### 对外说明
 	focus = {
 		id = AST_dip_public_explanation
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_speech
 		cost = 5.00
 		prerequisite = { focus = AST_dip_regional_partners }
 		available = {
@@ -5490,7 +5490,7 @@ focus_tree = {
 	### 领事网络
 	focus = {
 		id = AST_dip_consular_network
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_globe
 		cost = 7.00
 		prerequisite = { focus = AST_dip_treaty_ratification }
 		x = 46
@@ -5510,7 +5510,7 @@ focus_tree = {
 	### 阵营条约
 	focus = {
 		id = AST_dip_alignment_treaty
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_join_faction
 		cost = 3.00
 		prerequisite = { focus = AST_dip_phalanstere_application }
 		available = {
@@ -5549,7 +5549,7 @@ focus_tree = {
 	### 成员资格表决
 	focus = {
 		id = AST_dip_membership_vote
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_join_faction
 		cost = 5.00
 		prerequisite = { focus = AST_dip_consular_network }
 		x = 46
@@ -5578,7 +5578,7 @@ focus_tree = {
 	### 加入法伦斯泰尔势力范围
 	focus = {
 		id = AST_dip_phalanstere_sphere
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_join_faction
 		cost = 5.00
 		prerequisite = { focus = AST_dip_alignment_treaty }
 		prerequisite = { focus = AST_dip_membership_vote }
@@ -5605,7 +5605,7 @@ focus_tree = {
 	### 战后外交定位
 	focus = {
 		id = AST_dip_postwar_diplomatic_order
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_recovery
 		cost = 10.00
 		prerequisite = { focus = AST_dip_phalanstere_sphere }
 		x = 44
