@@ -1,0 +1,2964 @@
+# 各地区采用独立效果。脚本调用统一使用 = yes。
+JAP_ui_scan_1 = {
+	# 关东
+	set_variable = { JAP_ui_r1_civ = 0 }
+	set_variable = { JAP_ui_r1_mil = 0 }
+	set_variable = { JAP_ui_r1_port = 0 }
+	if = {
+		limit = { controls_state = 282 owns_state = 282 }
+		282 = {
+			PREV = {
+				add_to_variable = { JAP_ui_r1_civ = PREV.industrial_complex_level }
+				add_to_variable = { JAP_ui_r1_mil = PREV.arms_factory_level }
+				add_to_variable = { JAP_ui_r1_port = PREV.building_level@dockyard }
+			}
+		}
+	}
+	if = {
+		limit = { controls_state = 1639 owns_state = 1639 }
+		1639 = {
+			PREV = {
+				add_to_variable = { JAP_ui_r1_civ = PREV.industrial_complex_level }
+				add_to_variable = { JAP_ui_r1_mil = PREV.arms_factory_level }
+				add_to_variable = { JAP_ui_r1_port = PREV.building_level@dockyard }
+			}
+		}
+	}
+}
+
+JAP_ui_district_1 = {
+	set_variable = { JAP_ui_r1_heat = JAP_socialist_reform_enthusiasm_var }
+	add_to_variable = { JAP_ui_r1_heat = JAP_ui_r1_local }
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 3 } }
+		if = {
+			limit = { check_variable = { JAP_ui_tokyo > 69 } }
+			add_to_variable = { JAP_ui_r1_heat = -8 }
+		}
+		else_if = {
+			limit = { check_variable = { JAP_ui_tokyo < 56 } }
+			add_to_variable = { JAP_ui_r1_heat = 6 }
+		}
+	}
+	clamp_variable = { var = JAP_ui_r1_heat min = 0 max = 100 }
+	if = {
+		limit = { OR = { AND = { check_variable = { JAP_ui_r1_union = 1 } NOT = { check_variable = { JAP_ui_r1_1 < JAP_ui_r1_2 } } NOT = { check_variable = { JAP_ui_r1_1 < JAP_ui_r1_3 } } } AND = { check_variable = { JAP_ui_r1_union = 2 } NOT = { check_variable = { JAP_ui_r1_2 < JAP_ui_r1_1 } } NOT = { check_variable = { JAP_ui_r1_2 < JAP_ui_r1_3 } } } AND = { check_variable = { JAP_ui_r1_union = 3 } NOT = { check_variable = { JAP_ui_r1_3 < JAP_ui_r1_1 } } NOT = { check_variable = { JAP_ui_r1_3 < JAP_ui_r1_2 } } } } }
+		set_variable = { JAP_ui_r1_union = JAP_ui_r1_union }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r1_1 < JAP_ui_r1_2 } } NOT = { check_variable = { JAP_ui_r1_1 < JAP_ui_r1_3 } } }
+		set_variable = { JAP_ui_r1_union = 1 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r1_2 < JAP_ui_r1_1 } } NOT = { check_variable = { JAP_ui_r1_2 < JAP_ui_r1_3 } } }
+		set_variable = { JAP_ui_r1_union = 2 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r1_3 < JAP_ui_r1_1 } } NOT = { check_variable = { JAP_ui_r1_3 < JAP_ui_r1_2 } } }
+		set_variable = { JAP_ui_r1_union = 3 }
+	}
+	set_variable = { JAP_ui_r1_frame = JAP_ui_r1_union }
+	if = {
+		limit = { check_variable = { JAP_ui_region = 1 } }
+		add_to_variable = { JAP_ui_r1_frame = 3 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r1_union = 1 } }
+		add_to_variable = { JAP_ui_count1 = 1 }
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r1_union = 2 } }
+		add_to_variable = { JAP_ui_count2 = 1 }
+	}
+	else = {
+		add_to_variable = { JAP_ui_count3 = 1 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r1_pressure > 0 } }
+		add_to_variable = { JAP_ui_pending = 1 }
+	}
+	set_variable = { JAP_ui_r1_heavy = JAP_ui_r1_mil }
+	add_to_variable = { JAP_ui_r1_heavy = JAP_ui_r1_port }
+	set_variable = { JAP_ui_r1_process = JAP_ui_r1_heavy }
+	multiply_variable = { JAP_ui_r1_process = 5 }
+	add_to_variable = { JAP_ui_r1_process = JAP_ui_r1_civ }
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 5 } }
+		multiply_variable = { JAP_ui_r1_process = 0.35 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 6 } }
+		multiply_variable = { JAP_ui_r1_process = 1.35 }
+	}
+	if = {
+		limit = { has_completed_focus = JAP_evaluate_coalsteel_industry }
+		multiply_variable = { JAP_ui_r1_process = 1.2 }
+	}
+	round_variable = JAP_ui_r1_process
+	add_to_variable = { JAP_ui_process = JAP_ui_r1_process }
+	if = {
+		limit = { check_variable = { JAP_ui_region = 1 } }
+		set_variable = { JAP_ui_view_chair = JAP_ui_r1_chair }
+		set_variable = { JAP_ui_view_union = JAP_ui_r1_union }
+		set_variable = { JAP_ui_view_civ = JAP_ui_r1_civ }
+		set_variable = { JAP_ui_view_mil = JAP_ui_r1_mil }
+		set_variable = { JAP_ui_view_port = JAP_ui_r1_port }
+		set_variable = { JAP_ui_view_process = JAP_ui_r1_process }
+		set_variable = { JAP_ui_view_heat = JAP_ui_r1_heat }
+		set_variable = { JAP_ui_view_lock = JAP_ui_r1_lock }
+		set_variable = { JAP_ui_view_pressure = JAP_ui_r1_pressure }
+		set_variable = { JAP_ui_view_1 = JAP_ui_r1_1 }
+		set_variable = { JAP_ui_view_2 = JAP_ui_r1_2 }
+		set_variable = { JAP_ui_view_3 = JAP_ui_r1_3 }
+		set_variable = { JAP_ui_bar1 = JAP_ui_r1_1 }
+		multiply_variable = { JAP_ui_bar1 = 0.25 }
+		round_variable = JAP_ui_bar1
+		add_to_variable = { JAP_ui_bar1 = 1 }
+		clamp_variable = { var = JAP_ui_bar1 min = 1 max = 26 }
+		set_variable = { JAP_ui_bar2 = JAP_ui_r1_2 }
+		multiply_variable = { JAP_ui_bar2 = 0.25 }
+		round_variable = JAP_ui_bar2
+		add_to_variable = { JAP_ui_bar2 = 1 }
+		clamp_variable = { var = JAP_ui_bar2 min = 1 max = 26 }
+		set_variable = { JAP_ui_bar3 = JAP_ui_r1_3 }
+		multiply_variable = { JAP_ui_bar3 = 0.25 }
+		round_variable = JAP_ui_bar3
+		add_to_variable = { JAP_ui_bar3 = 1 }
+		clamp_variable = { var = JAP_ui_bar3 min = 1 max = 26 }
+	}
+}
+
+JAP_ui_scan_2 = {
+	# 中部
+	set_variable = { JAP_ui_r2_civ = 0 }
+	set_variable = { JAP_ui_r2_mil = 0 }
+	set_variable = { JAP_ui_r2_port = 0 }
+	if = {
+		limit = { controls_state = 532 owns_state = 532 }
+		532 = {
+			PREV = {
+				add_to_variable = { JAP_ui_r2_civ = PREV.industrial_complex_level }
+				add_to_variable = { JAP_ui_r2_mil = PREV.arms_factory_level }
+				add_to_variable = { JAP_ui_r2_port = PREV.building_level@dockyard }
+			}
+		}
+	}
+	if = {
+		limit = { controls_state = 534 owns_state = 534 }
+		534 = {
+			PREV = {
+				add_to_variable = { JAP_ui_r2_civ = PREV.industrial_complex_level }
+				add_to_variable = { JAP_ui_r2_mil = PREV.arms_factory_level }
+				add_to_variable = { JAP_ui_r2_port = PREV.building_level@dockyard }
+			}
+		}
+	}
+	if = {
+		limit = { controls_state = 535 owns_state = 535 }
+		535 = {
+			PREV = {
+				add_to_variable = { JAP_ui_r2_civ = PREV.industrial_complex_level }
+				add_to_variable = { JAP_ui_r2_mil = PREV.arms_factory_level }
+				add_to_variable = { JAP_ui_r2_port = PREV.building_level@dockyard }
+			}
+		}
+	}
+}
+
+JAP_ui_district_2 = {
+	set_variable = { JAP_ui_r2_heat = JAP_socialist_reform_enthusiasm_var }
+	add_to_variable = { JAP_ui_r2_heat = JAP_ui_r2_local }
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 3 } }
+		if = {
+			limit = { check_variable = { JAP_ui_tokyo > 69 } }
+			add_to_variable = { JAP_ui_r2_heat = -8 }
+		}
+		else_if = {
+			limit = { check_variable = { JAP_ui_tokyo < 56 } }
+			add_to_variable = { JAP_ui_r2_heat = 6 }
+		}
+	}
+	clamp_variable = { var = JAP_ui_r2_heat min = 0 max = 100 }
+	if = {
+		limit = { OR = { AND = { check_variable = { JAP_ui_r2_union = 1 } NOT = { check_variable = { JAP_ui_r2_1 < JAP_ui_r2_2 } } NOT = { check_variable = { JAP_ui_r2_1 < JAP_ui_r2_3 } } } AND = { check_variable = { JAP_ui_r2_union = 2 } NOT = { check_variable = { JAP_ui_r2_2 < JAP_ui_r2_1 } } NOT = { check_variable = { JAP_ui_r2_2 < JAP_ui_r2_3 } } } AND = { check_variable = { JAP_ui_r2_union = 3 } NOT = { check_variable = { JAP_ui_r2_3 < JAP_ui_r2_1 } } NOT = { check_variable = { JAP_ui_r2_3 < JAP_ui_r2_2 } } } } }
+		set_variable = { JAP_ui_r2_union = JAP_ui_r2_union }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r2_1 < JAP_ui_r2_2 } } NOT = { check_variable = { JAP_ui_r2_1 < JAP_ui_r2_3 } } }
+		set_variable = { JAP_ui_r2_union = 1 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r2_2 < JAP_ui_r2_1 } } NOT = { check_variable = { JAP_ui_r2_2 < JAP_ui_r2_3 } } }
+		set_variable = { JAP_ui_r2_union = 2 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r2_3 < JAP_ui_r2_1 } } NOT = { check_variable = { JAP_ui_r2_3 < JAP_ui_r2_2 } } }
+		set_variable = { JAP_ui_r2_union = 3 }
+	}
+	set_variable = { JAP_ui_r2_frame = JAP_ui_r2_union }
+	if = {
+		limit = { check_variable = { JAP_ui_region = 2 } }
+		add_to_variable = { JAP_ui_r2_frame = 3 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r2_union = 1 } }
+		add_to_variable = { JAP_ui_count1 = 1 }
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r2_union = 2 } }
+		add_to_variable = { JAP_ui_count2 = 1 }
+	}
+	else = {
+		add_to_variable = { JAP_ui_count3 = 1 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r2_pressure > 0 } }
+		add_to_variable = { JAP_ui_pending = 1 }
+	}
+	set_variable = { JAP_ui_r2_heavy = JAP_ui_r2_mil }
+	add_to_variable = { JAP_ui_r2_heavy = JAP_ui_r2_port }
+	set_variable = { JAP_ui_r2_process = JAP_ui_r2_heavy }
+	multiply_variable = { JAP_ui_r2_process = 5 }
+	add_to_variable = { JAP_ui_r2_process = JAP_ui_r2_civ }
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 5 } }
+		multiply_variable = { JAP_ui_r2_process = 0.35 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 6 } }
+		multiply_variable = { JAP_ui_r2_process = 1.35 }
+	}
+	if = {
+		limit = { has_completed_focus = JAP_evaluate_coalsteel_industry }
+		multiply_variable = { JAP_ui_r2_process = 1.2 }
+	}
+	round_variable = JAP_ui_r2_process
+	add_to_variable = { JAP_ui_process = JAP_ui_r2_process }
+	if = {
+		limit = { check_variable = { JAP_ui_region = 2 } }
+		set_variable = { JAP_ui_view_chair = JAP_ui_r2_chair }
+		set_variable = { JAP_ui_view_union = JAP_ui_r2_union }
+		set_variable = { JAP_ui_view_civ = JAP_ui_r2_civ }
+		set_variable = { JAP_ui_view_mil = JAP_ui_r2_mil }
+		set_variable = { JAP_ui_view_port = JAP_ui_r2_port }
+		set_variable = { JAP_ui_view_process = JAP_ui_r2_process }
+		set_variable = { JAP_ui_view_heat = JAP_ui_r2_heat }
+		set_variable = { JAP_ui_view_lock = JAP_ui_r2_lock }
+		set_variable = { JAP_ui_view_pressure = JAP_ui_r2_pressure }
+		set_variable = { JAP_ui_view_1 = JAP_ui_r2_1 }
+		set_variable = { JAP_ui_view_2 = JAP_ui_r2_2 }
+		set_variable = { JAP_ui_view_3 = JAP_ui_r2_3 }
+		set_variable = { JAP_ui_bar1 = JAP_ui_r2_1 }
+		multiply_variable = { JAP_ui_bar1 = 0.25 }
+		round_variable = JAP_ui_bar1
+		add_to_variable = { JAP_ui_bar1 = 1 }
+		clamp_variable = { var = JAP_ui_bar1 min = 1 max = 26 }
+		set_variable = { JAP_ui_bar2 = JAP_ui_r2_2 }
+		multiply_variable = { JAP_ui_bar2 = 0.25 }
+		round_variable = JAP_ui_bar2
+		add_to_variable = { JAP_ui_bar2 = 1 }
+		clamp_variable = { var = JAP_ui_bar2 min = 1 max = 26 }
+		set_variable = { JAP_ui_bar3 = JAP_ui_r2_3 }
+		multiply_variable = { JAP_ui_bar3 = 0.25 }
+		round_variable = JAP_ui_bar3
+		add_to_variable = { JAP_ui_bar3 = 1 }
+		clamp_variable = { var = JAP_ui_bar3 min = 1 max = 26 }
+	}
+}
+
+JAP_ui_scan_3 = {
+	# 关西
+	set_variable = { JAP_ui_r3_civ = 0 }
+	set_variable = { JAP_ui_r3_mil = 0 }
+	set_variable = { JAP_ui_r3_port = 0 }
+	if = {
+		limit = { controls_state = 531 owns_state = 531 }
+		531 = {
+			PREV = {
+				add_to_variable = { JAP_ui_r3_civ = PREV.industrial_complex_level }
+				add_to_variable = { JAP_ui_r3_mil = PREV.arms_factory_level }
+				add_to_variable = { JAP_ui_r3_port = PREV.building_level@dockyard }
+			}
+		}
+	}
+}
+
+JAP_ui_district_3 = {
+	set_variable = { JAP_ui_r3_heat = JAP_socialist_reform_enthusiasm_var }
+	add_to_variable = { JAP_ui_r3_heat = JAP_ui_r3_local }
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 3 } }
+		if = {
+			limit = { check_variable = { JAP_ui_tokyo > 69 } }
+			add_to_variable = { JAP_ui_r3_heat = -8 }
+		}
+		else_if = {
+			limit = { check_variable = { JAP_ui_tokyo < 56 } }
+			add_to_variable = { JAP_ui_r3_heat = 6 }
+		}
+	}
+	clamp_variable = { var = JAP_ui_r3_heat min = 0 max = 100 }
+	if = {
+		limit = { OR = { AND = { check_variable = { JAP_ui_r3_union = 1 } NOT = { check_variable = { JAP_ui_r3_1 < JAP_ui_r3_2 } } NOT = { check_variable = { JAP_ui_r3_1 < JAP_ui_r3_3 } } } AND = { check_variable = { JAP_ui_r3_union = 2 } NOT = { check_variable = { JAP_ui_r3_2 < JAP_ui_r3_1 } } NOT = { check_variable = { JAP_ui_r3_2 < JAP_ui_r3_3 } } } AND = { check_variable = { JAP_ui_r3_union = 3 } NOT = { check_variable = { JAP_ui_r3_3 < JAP_ui_r3_1 } } NOT = { check_variable = { JAP_ui_r3_3 < JAP_ui_r3_2 } } } } }
+		set_variable = { JAP_ui_r3_union = JAP_ui_r3_union }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r3_1 < JAP_ui_r3_2 } } NOT = { check_variable = { JAP_ui_r3_1 < JAP_ui_r3_3 } } }
+		set_variable = { JAP_ui_r3_union = 1 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r3_2 < JAP_ui_r3_1 } } NOT = { check_variable = { JAP_ui_r3_2 < JAP_ui_r3_3 } } }
+		set_variable = { JAP_ui_r3_union = 2 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r3_3 < JAP_ui_r3_1 } } NOT = { check_variable = { JAP_ui_r3_3 < JAP_ui_r3_2 } } }
+		set_variable = { JAP_ui_r3_union = 3 }
+	}
+	set_variable = { JAP_ui_r3_frame = JAP_ui_r3_union }
+	if = {
+		limit = { check_variable = { JAP_ui_region = 3 } }
+		add_to_variable = { JAP_ui_r3_frame = 3 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r3_union = 1 } }
+		add_to_variable = { JAP_ui_count1 = 1 }
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r3_union = 2 } }
+		add_to_variable = { JAP_ui_count2 = 1 }
+	}
+	else = {
+		add_to_variable = { JAP_ui_count3 = 1 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r3_pressure > 0 } }
+		add_to_variable = { JAP_ui_pending = 1 }
+	}
+	set_variable = { JAP_ui_r3_heavy = JAP_ui_r3_mil }
+	add_to_variable = { JAP_ui_r3_heavy = JAP_ui_r3_port }
+	set_variable = { JAP_ui_r3_process = JAP_ui_r3_heavy }
+	multiply_variable = { JAP_ui_r3_process = 5 }
+	add_to_variable = { JAP_ui_r3_process = JAP_ui_r3_civ }
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 5 } }
+		multiply_variable = { JAP_ui_r3_process = 0.35 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 6 } }
+		multiply_variable = { JAP_ui_r3_process = 1.35 }
+	}
+	if = {
+		limit = { has_completed_focus = JAP_evaluate_coalsteel_industry }
+		multiply_variable = { JAP_ui_r3_process = 1.2 }
+	}
+	round_variable = JAP_ui_r3_process
+	add_to_variable = { JAP_ui_process = JAP_ui_r3_process }
+	if = {
+		limit = { check_variable = { JAP_ui_region = 3 } }
+		set_variable = { JAP_ui_view_chair = JAP_ui_r3_chair }
+		set_variable = { JAP_ui_view_union = JAP_ui_r3_union }
+		set_variable = { JAP_ui_view_civ = JAP_ui_r3_civ }
+		set_variable = { JAP_ui_view_mil = JAP_ui_r3_mil }
+		set_variable = { JAP_ui_view_port = JAP_ui_r3_port }
+		set_variable = { JAP_ui_view_process = JAP_ui_r3_process }
+		set_variable = { JAP_ui_view_heat = JAP_ui_r3_heat }
+		set_variable = { JAP_ui_view_lock = JAP_ui_r3_lock }
+		set_variable = { JAP_ui_view_pressure = JAP_ui_r3_pressure }
+		set_variable = { JAP_ui_view_1 = JAP_ui_r3_1 }
+		set_variable = { JAP_ui_view_2 = JAP_ui_r3_2 }
+		set_variable = { JAP_ui_view_3 = JAP_ui_r3_3 }
+		set_variable = { JAP_ui_bar1 = JAP_ui_r3_1 }
+		multiply_variable = { JAP_ui_bar1 = 0.25 }
+		round_variable = JAP_ui_bar1
+		add_to_variable = { JAP_ui_bar1 = 1 }
+		clamp_variable = { var = JAP_ui_bar1 min = 1 max = 26 }
+		set_variable = { JAP_ui_bar2 = JAP_ui_r3_2 }
+		multiply_variable = { JAP_ui_bar2 = 0.25 }
+		round_variable = JAP_ui_bar2
+		add_to_variable = { JAP_ui_bar2 = 1 }
+		clamp_variable = { var = JAP_ui_bar2 min = 1 max = 26 }
+		set_variable = { JAP_ui_bar3 = JAP_ui_r3_3 }
+		multiply_variable = { JAP_ui_bar3 = 0.25 }
+		round_variable = JAP_ui_bar3
+		add_to_variable = { JAP_ui_bar3 = 1 }
+		clamp_variable = { var = JAP_ui_bar3 min = 1 max = 26 }
+	}
+}
+
+JAP_ui_scan_4 = {
+	# 中国
+	set_variable = { JAP_ui_r4_civ = 0 }
+	set_variable = { JAP_ui_r4_mil = 0 }
+	set_variable = { JAP_ui_r4_port = 0 }
+	if = {
+		limit = { controls_state = 529 owns_state = 529 }
+		529 = {
+			PREV = {
+				add_to_variable = { JAP_ui_r4_civ = PREV.industrial_complex_level }
+				add_to_variable = { JAP_ui_r4_mil = PREV.arms_factory_level }
+				add_to_variable = { JAP_ui_r4_port = PREV.building_level@dockyard }
+			}
+		}
+	}
+}
+
+JAP_ui_district_4 = {
+	set_variable = { JAP_ui_r4_heat = JAP_socialist_reform_enthusiasm_var }
+	add_to_variable = { JAP_ui_r4_heat = JAP_ui_r4_local }
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 3 } }
+		if = {
+			limit = { check_variable = { JAP_ui_tokyo > 69 } }
+			add_to_variable = { JAP_ui_r4_heat = -8 }
+		}
+		else_if = {
+			limit = { check_variable = { JAP_ui_tokyo < 56 } }
+			add_to_variable = { JAP_ui_r4_heat = 6 }
+		}
+	}
+	clamp_variable = { var = JAP_ui_r4_heat min = 0 max = 100 }
+	if = {
+		limit = { OR = { AND = { check_variable = { JAP_ui_r4_union = 1 } NOT = { check_variable = { JAP_ui_r4_1 < JAP_ui_r4_2 } } NOT = { check_variable = { JAP_ui_r4_1 < JAP_ui_r4_3 } } } AND = { check_variable = { JAP_ui_r4_union = 2 } NOT = { check_variable = { JAP_ui_r4_2 < JAP_ui_r4_1 } } NOT = { check_variable = { JAP_ui_r4_2 < JAP_ui_r4_3 } } } AND = { check_variable = { JAP_ui_r4_union = 3 } NOT = { check_variable = { JAP_ui_r4_3 < JAP_ui_r4_1 } } NOT = { check_variable = { JAP_ui_r4_3 < JAP_ui_r4_2 } } } } }
+		set_variable = { JAP_ui_r4_union = JAP_ui_r4_union }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r4_1 < JAP_ui_r4_2 } } NOT = { check_variable = { JAP_ui_r4_1 < JAP_ui_r4_3 } } }
+		set_variable = { JAP_ui_r4_union = 1 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r4_2 < JAP_ui_r4_1 } } NOT = { check_variable = { JAP_ui_r4_2 < JAP_ui_r4_3 } } }
+		set_variable = { JAP_ui_r4_union = 2 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r4_3 < JAP_ui_r4_1 } } NOT = { check_variable = { JAP_ui_r4_3 < JAP_ui_r4_2 } } }
+		set_variable = { JAP_ui_r4_union = 3 }
+	}
+	set_variable = { JAP_ui_r4_frame = JAP_ui_r4_union }
+	if = {
+		limit = { check_variable = { JAP_ui_region = 4 } }
+		add_to_variable = { JAP_ui_r4_frame = 3 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r4_union = 1 } }
+		add_to_variable = { JAP_ui_count1 = 1 }
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r4_union = 2 } }
+		add_to_variable = { JAP_ui_count2 = 1 }
+	}
+	else = {
+		add_to_variable = { JAP_ui_count3 = 1 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r4_pressure > 0 } }
+		add_to_variable = { JAP_ui_pending = 1 }
+	}
+	set_variable = { JAP_ui_r4_heavy = JAP_ui_r4_mil }
+	add_to_variable = { JAP_ui_r4_heavy = JAP_ui_r4_port }
+	set_variable = { JAP_ui_r4_process = JAP_ui_r4_heavy }
+	multiply_variable = { JAP_ui_r4_process = 5 }
+	add_to_variable = { JAP_ui_r4_process = JAP_ui_r4_civ }
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 5 } }
+		multiply_variable = { JAP_ui_r4_process = 0.35 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 6 } }
+		multiply_variable = { JAP_ui_r4_process = 1.35 }
+	}
+	if = {
+		limit = { has_completed_focus = JAP_evaluate_coalsteel_industry }
+		multiply_variable = { JAP_ui_r4_process = 1.2 }
+	}
+	round_variable = JAP_ui_r4_process
+	add_to_variable = { JAP_ui_process = JAP_ui_r4_process }
+	if = {
+		limit = { check_variable = { JAP_ui_region = 4 } }
+		set_variable = { JAP_ui_view_chair = JAP_ui_r4_chair }
+		set_variable = { JAP_ui_view_union = JAP_ui_r4_union }
+		set_variable = { JAP_ui_view_civ = JAP_ui_r4_civ }
+		set_variable = { JAP_ui_view_mil = JAP_ui_r4_mil }
+		set_variable = { JAP_ui_view_port = JAP_ui_r4_port }
+		set_variable = { JAP_ui_view_process = JAP_ui_r4_process }
+		set_variable = { JAP_ui_view_heat = JAP_ui_r4_heat }
+		set_variable = { JAP_ui_view_lock = JAP_ui_r4_lock }
+		set_variable = { JAP_ui_view_pressure = JAP_ui_r4_pressure }
+		set_variable = { JAP_ui_view_1 = JAP_ui_r4_1 }
+		set_variable = { JAP_ui_view_2 = JAP_ui_r4_2 }
+		set_variable = { JAP_ui_view_3 = JAP_ui_r4_3 }
+		set_variable = { JAP_ui_bar1 = JAP_ui_r4_1 }
+		multiply_variable = { JAP_ui_bar1 = 0.25 }
+		round_variable = JAP_ui_bar1
+		add_to_variable = { JAP_ui_bar1 = 1 }
+		clamp_variable = { var = JAP_ui_bar1 min = 1 max = 26 }
+		set_variable = { JAP_ui_bar2 = JAP_ui_r4_2 }
+		multiply_variable = { JAP_ui_bar2 = 0.25 }
+		round_variable = JAP_ui_bar2
+		add_to_variable = { JAP_ui_bar2 = 1 }
+		clamp_variable = { var = JAP_ui_bar2 min = 1 max = 26 }
+		set_variable = { JAP_ui_bar3 = JAP_ui_r4_3 }
+		multiply_variable = { JAP_ui_bar3 = 0.25 }
+		round_variable = JAP_ui_bar3
+		add_to_variable = { JAP_ui_bar3 = 1 }
+		clamp_variable = { var = JAP_ui_bar3 min = 1 max = 26 }
+	}
+}
+
+JAP_ui_scan_5 = {
+	# 四国
+	set_variable = { JAP_ui_r5_civ = 0 }
+	set_variable = { JAP_ui_r5_mil = 0 }
+	set_variable = { JAP_ui_r5_port = 0 }
+	if = {
+		limit = { controls_state = 530 owns_state = 530 }
+		530 = {
+			PREV = {
+				add_to_variable = { JAP_ui_r5_civ = PREV.industrial_complex_level }
+				add_to_variable = { JAP_ui_r5_mil = PREV.arms_factory_level }
+				add_to_variable = { JAP_ui_r5_port = PREV.building_level@dockyard }
+			}
+		}
+	}
+}
+
+JAP_ui_district_5 = {
+	set_variable = { JAP_ui_r5_heat = JAP_socialist_reform_enthusiasm_var }
+	add_to_variable = { JAP_ui_r5_heat = JAP_ui_r5_local }
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 3 } }
+		if = {
+			limit = { check_variable = { JAP_ui_tokyo > 69 } }
+			add_to_variable = { JAP_ui_r5_heat = -8 }
+		}
+		else_if = {
+			limit = { check_variable = { JAP_ui_tokyo < 56 } }
+			add_to_variable = { JAP_ui_r5_heat = 6 }
+		}
+	}
+	clamp_variable = { var = JAP_ui_r5_heat min = 0 max = 100 }
+	if = {
+		limit = { OR = { AND = { check_variable = { JAP_ui_r5_union = 1 } NOT = { check_variable = { JAP_ui_r5_1 < JAP_ui_r5_2 } } NOT = { check_variable = { JAP_ui_r5_1 < JAP_ui_r5_3 } } } AND = { check_variable = { JAP_ui_r5_union = 2 } NOT = { check_variable = { JAP_ui_r5_2 < JAP_ui_r5_1 } } NOT = { check_variable = { JAP_ui_r5_2 < JAP_ui_r5_3 } } } AND = { check_variable = { JAP_ui_r5_union = 3 } NOT = { check_variable = { JAP_ui_r5_3 < JAP_ui_r5_1 } } NOT = { check_variable = { JAP_ui_r5_3 < JAP_ui_r5_2 } } } } }
+		set_variable = { JAP_ui_r5_union = JAP_ui_r5_union }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r5_1 < JAP_ui_r5_2 } } NOT = { check_variable = { JAP_ui_r5_1 < JAP_ui_r5_3 } } }
+		set_variable = { JAP_ui_r5_union = 1 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r5_2 < JAP_ui_r5_1 } } NOT = { check_variable = { JAP_ui_r5_2 < JAP_ui_r5_3 } } }
+		set_variable = { JAP_ui_r5_union = 2 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r5_3 < JAP_ui_r5_1 } } NOT = { check_variable = { JAP_ui_r5_3 < JAP_ui_r5_2 } } }
+		set_variable = { JAP_ui_r5_union = 3 }
+	}
+	set_variable = { JAP_ui_r5_frame = JAP_ui_r5_union }
+	if = {
+		limit = { check_variable = { JAP_ui_region = 5 } }
+		add_to_variable = { JAP_ui_r5_frame = 3 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r5_union = 1 } }
+		add_to_variable = { JAP_ui_count1 = 1 }
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r5_union = 2 } }
+		add_to_variable = { JAP_ui_count2 = 1 }
+	}
+	else = {
+		add_to_variable = { JAP_ui_count3 = 1 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r5_pressure > 0 } }
+		add_to_variable = { JAP_ui_pending = 1 }
+	}
+	set_variable = { JAP_ui_r5_heavy = JAP_ui_r5_mil }
+	add_to_variable = { JAP_ui_r5_heavy = JAP_ui_r5_port }
+	set_variable = { JAP_ui_r5_process = JAP_ui_r5_heavy }
+	multiply_variable = { JAP_ui_r5_process = 5 }
+	add_to_variable = { JAP_ui_r5_process = JAP_ui_r5_civ }
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 5 } }
+		multiply_variable = { JAP_ui_r5_process = 0.35 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 6 } }
+		multiply_variable = { JAP_ui_r5_process = 1.35 }
+	}
+	if = {
+		limit = { has_completed_focus = JAP_evaluate_coalsteel_industry }
+		multiply_variable = { JAP_ui_r5_process = 1.2 }
+	}
+	round_variable = JAP_ui_r5_process
+	add_to_variable = { JAP_ui_process = JAP_ui_r5_process }
+	if = {
+		limit = { check_variable = { JAP_ui_region = 5 } }
+		set_variable = { JAP_ui_view_chair = JAP_ui_r5_chair }
+		set_variable = { JAP_ui_view_union = JAP_ui_r5_union }
+		set_variable = { JAP_ui_view_civ = JAP_ui_r5_civ }
+		set_variable = { JAP_ui_view_mil = JAP_ui_r5_mil }
+		set_variable = { JAP_ui_view_port = JAP_ui_r5_port }
+		set_variable = { JAP_ui_view_process = JAP_ui_r5_process }
+		set_variable = { JAP_ui_view_heat = JAP_ui_r5_heat }
+		set_variable = { JAP_ui_view_lock = JAP_ui_r5_lock }
+		set_variable = { JAP_ui_view_pressure = JAP_ui_r5_pressure }
+		set_variable = { JAP_ui_view_1 = JAP_ui_r5_1 }
+		set_variable = { JAP_ui_view_2 = JAP_ui_r5_2 }
+		set_variable = { JAP_ui_view_3 = JAP_ui_r5_3 }
+		set_variable = { JAP_ui_bar1 = JAP_ui_r5_1 }
+		multiply_variable = { JAP_ui_bar1 = 0.25 }
+		round_variable = JAP_ui_bar1
+		add_to_variable = { JAP_ui_bar1 = 1 }
+		clamp_variable = { var = JAP_ui_bar1 min = 1 max = 26 }
+		set_variable = { JAP_ui_bar2 = JAP_ui_r5_2 }
+		multiply_variable = { JAP_ui_bar2 = 0.25 }
+		round_variable = JAP_ui_bar2
+		add_to_variable = { JAP_ui_bar2 = 1 }
+		clamp_variable = { var = JAP_ui_bar2 min = 1 max = 26 }
+		set_variable = { JAP_ui_bar3 = JAP_ui_r5_3 }
+		multiply_variable = { JAP_ui_bar3 = 0.25 }
+		round_variable = JAP_ui_bar3
+		add_to_variable = { JAP_ui_bar3 = 1 }
+		clamp_variable = { var = JAP_ui_bar3 min = 1 max = 26 }
+	}
+}
+
+JAP_ui_scan_6 = {
+	# 九州
+	set_variable = { JAP_ui_r6_civ = 0 }
+	set_variable = { JAP_ui_r6_mil = 0 }
+	set_variable = { JAP_ui_r6_port = 0 }
+	if = {
+		limit = { controls_state = 528 owns_state = 528 }
+		528 = {
+			PREV = {
+				add_to_variable = { JAP_ui_r6_civ = PREV.industrial_complex_level }
+				add_to_variable = { JAP_ui_r6_mil = PREV.arms_factory_level }
+				add_to_variable = { JAP_ui_r6_port = PREV.building_level@dockyard }
+			}
+		}
+	}
+}
+
+JAP_ui_district_6 = {
+	set_variable = { JAP_ui_r6_heat = JAP_socialist_reform_enthusiasm_var }
+	add_to_variable = { JAP_ui_r6_heat = JAP_ui_r6_local }
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 3 } }
+		if = {
+			limit = { check_variable = { JAP_ui_tokyo > 69 } }
+			add_to_variable = { JAP_ui_r6_heat = -8 }
+		}
+		else_if = {
+			limit = { check_variable = { JAP_ui_tokyo < 56 } }
+			add_to_variable = { JAP_ui_r6_heat = 6 }
+		}
+	}
+	clamp_variable = { var = JAP_ui_r6_heat min = 0 max = 100 }
+	if = {
+		limit = { OR = { AND = { check_variable = { JAP_ui_r6_union = 1 } NOT = { check_variable = { JAP_ui_r6_1 < JAP_ui_r6_2 } } NOT = { check_variable = { JAP_ui_r6_1 < JAP_ui_r6_3 } } } AND = { check_variable = { JAP_ui_r6_union = 2 } NOT = { check_variable = { JAP_ui_r6_2 < JAP_ui_r6_1 } } NOT = { check_variable = { JAP_ui_r6_2 < JAP_ui_r6_3 } } } AND = { check_variable = { JAP_ui_r6_union = 3 } NOT = { check_variable = { JAP_ui_r6_3 < JAP_ui_r6_1 } } NOT = { check_variable = { JAP_ui_r6_3 < JAP_ui_r6_2 } } } } }
+		set_variable = { JAP_ui_r6_union = JAP_ui_r6_union }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r6_1 < JAP_ui_r6_2 } } NOT = { check_variable = { JAP_ui_r6_1 < JAP_ui_r6_3 } } }
+		set_variable = { JAP_ui_r6_union = 1 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r6_2 < JAP_ui_r6_1 } } NOT = { check_variable = { JAP_ui_r6_2 < JAP_ui_r6_3 } } }
+		set_variable = { JAP_ui_r6_union = 2 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_r6_3 < JAP_ui_r6_1 } } NOT = { check_variable = { JAP_ui_r6_3 < JAP_ui_r6_2 } } }
+		set_variable = { JAP_ui_r6_union = 3 }
+	}
+	set_variable = { JAP_ui_r6_frame = JAP_ui_r6_union }
+	if = {
+		limit = { check_variable = { JAP_ui_region = 6 } }
+		add_to_variable = { JAP_ui_r6_frame = 3 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r6_union = 1 } }
+		add_to_variable = { JAP_ui_count1 = 1 }
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r6_union = 2 } }
+		add_to_variable = { JAP_ui_count2 = 1 }
+	}
+	else = {
+		add_to_variable = { JAP_ui_count3 = 1 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r6_pressure > 0 } }
+		add_to_variable = { JAP_ui_pending = 1 }
+	}
+	set_variable = { JAP_ui_r6_heavy = JAP_ui_r6_mil }
+	add_to_variable = { JAP_ui_r6_heavy = JAP_ui_r6_port }
+	set_variable = { JAP_ui_r6_process = JAP_ui_r6_heavy }
+	multiply_variable = { JAP_ui_r6_process = 5 }
+	add_to_variable = { JAP_ui_r6_process = JAP_ui_r6_civ }
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 5 } }
+		multiply_variable = { JAP_ui_r6_process = 0.35 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 6 } }
+		multiply_variable = { JAP_ui_r6_process = 1.35 }
+	}
+	if = {
+		limit = { has_completed_focus = JAP_evaluate_coalsteel_industry }
+		multiply_variable = { JAP_ui_r6_process = 1.2 }
+	}
+	round_variable = JAP_ui_r6_process
+	add_to_variable = { JAP_ui_process = JAP_ui_r6_process }
+	if = {
+		limit = { check_variable = { JAP_ui_region = 6 } }
+		set_variable = { JAP_ui_view_chair = JAP_ui_r6_chair }
+		set_variable = { JAP_ui_view_union = JAP_ui_r6_union }
+		set_variable = { JAP_ui_view_civ = JAP_ui_r6_civ }
+		set_variable = { JAP_ui_view_mil = JAP_ui_r6_mil }
+		set_variable = { JAP_ui_view_port = JAP_ui_r6_port }
+		set_variable = { JAP_ui_view_process = JAP_ui_r6_process }
+		set_variable = { JAP_ui_view_heat = JAP_ui_r6_heat }
+		set_variable = { JAP_ui_view_lock = JAP_ui_r6_lock }
+		set_variable = { JAP_ui_view_pressure = JAP_ui_r6_pressure }
+		set_variable = { JAP_ui_view_1 = JAP_ui_r6_1 }
+		set_variable = { JAP_ui_view_2 = JAP_ui_r6_2 }
+		set_variable = { JAP_ui_view_3 = JAP_ui_r6_3 }
+		set_variable = { JAP_ui_bar1 = JAP_ui_r6_1 }
+		multiply_variable = { JAP_ui_bar1 = 0.25 }
+		round_variable = JAP_ui_bar1
+		add_to_variable = { JAP_ui_bar1 = 1 }
+		clamp_variable = { var = JAP_ui_bar1 min = 1 max = 26 }
+		set_variable = { JAP_ui_bar2 = JAP_ui_r6_2 }
+		multiply_variable = { JAP_ui_bar2 = 0.25 }
+		round_variable = JAP_ui_bar2
+		add_to_variable = { JAP_ui_bar2 = 1 }
+		clamp_variable = { var = JAP_ui_bar2 min = 1 max = 26 }
+		set_variable = { JAP_ui_bar3 = JAP_ui_r6_3 }
+		multiply_variable = { JAP_ui_bar3 = 0.25 }
+		round_variable = JAP_ui_bar3
+		add_to_variable = { JAP_ui_bar3 = 1 }
+		clamp_variable = { var = JAP_ui_bar3 min = 1 max = 26 }
+	}
+}
+
+JAP_ui_refresh = {
+	set_variable = { JAP_ui_pending = 0 }
+	set_variable = { JAP_ui_process = 0 }
+	set_variable = { JAP_ui_count1 = 0 }
+	set_variable = { JAP_ui_count2 = 0 }
+	set_variable = { JAP_ui_count3 = 0 }
+	JAP_ui_scan_1 = yes
+	set_variable = { JAP_ui_region_id = 1 }
+	JAP_ui_district_1 = yes
+	JAP_ui_scan_2 = yes
+	set_variable = { JAP_ui_region_id = 2 }
+	JAP_ui_district_2 = yes
+	JAP_ui_scan_3 = yes
+	set_variable = { JAP_ui_region_id = 3 }
+	JAP_ui_district_3 = yes
+	JAP_ui_scan_4 = yes
+	set_variable = { JAP_ui_region_id = 4 }
+	JAP_ui_district_4 = yes
+	JAP_ui_scan_5 = yes
+	set_variable = { JAP_ui_region_id = 5 }
+	JAP_ui_district_5 = yes
+	JAP_ui_scan_6 = yes
+	set_variable = { JAP_ui_region_id = 6 }
+	JAP_ui_district_6 = yes
+	if = {
+		limit = { OR = { AND = { check_variable = { JAP_ui_leading = 1 } NOT = { check_variable = { JAP_ui_count1 < JAP_ui_count2 } } NOT = { check_variable = { JAP_ui_count1 < JAP_ui_count3 } } } AND = { check_variable = { JAP_ui_leading = 2 } NOT = { check_variable = { JAP_ui_count2 < JAP_ui_count1 } } NOT = { check_variable = { JAP_ui_count2 < JAP_ui_count3 } } } AND = { check_variable = { JAP_ui_leading = 3 } NOT = { check_variable = { JAP_ui_count3 < JAP_ui_count1 } } NOT = { check_variable = { JAP_ui_count3 < JAP_ui_count2 } } } } }
+		set_variable = { JAP_ui_leading = JAP_ui_leading }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_count1 < JAP_ui_count2 } } NOT = { check_variable = { JAP_ui_count1 < JAP_ui_count3 } } }
+		set_variable = { JAP_ui_leading = 1 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_count2 < JAP_ui_count1 } } NOT = { check_variable = { JAP_ui_count2 < JAP_ui_count3 } } }
+		set_variable = { JAP_ui_leading = 2 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { JAP_ui_count3 < JAP_ui_count1 } } NOT = { check_variable = { JAP_ui_count3 < JAP_ui_count2 } } }
+		set_variable = { JAP_ui_leading = 3 }
+	}
+	set_variable = { JAP_ui_trade = goods_import }
+	add_to_variable = { JAP_ui_trade = goods_export }
+	clamp_variable = { var = JAP_ui_line min = 0 max = 100 }
+	clamp_variable = { var = JAP_ui_tokyo min = 0 max = 100 }
+	set_variable = { JAP_ui_line_frame = JAP_ui_line }
+	multiply_variable = { JAP_ui_line_frame = 0.12 }
+	round_variable = JAP_ui_line_frame
+	add_to_variable = { JAP_ui_line_frame = 1 }
+	clamp_variable = { var = JAP_ui_line_frame min = 1 max = 13 }
+	if = {
+		limit = { check_variable = { JAP_ui_line_frame = 5 } check_variable = { JAP_ui_line < 34 } }
+		set_variable = { JAP_ui_line_frame = 4 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_line_frame = 9 } check_variable = { JAP_ui_line > 66 } }
+		set_variable = { JAP_ui_line_frame = 10 }
+	}
+	set_variable = { JAP_ui_balance_frame = JAP_ui_tokyo }
+	multiply_variable = { JAP_ui_balance_frame = 0.16 }
+	round_variable = JAP_ui_balance_frame
+	add_to_variable = { JAP_ui_balance_frame = 1 }
+	clamp_variable = { var = JAP_ui_balance_frame min = 1 max = 17 }
+	set_variable = { JAP_ui_elapsed = JAP_ui_cycle }
+	subtract_from_variable = { JAP_ui_elapsed = JAP_ui_days }
+	divide_variable = { JAP_ui_elapsed = JAP_ui_cycle }
+	set_variable = { JAP_ui_time_frame = JAP_ui_elapsed }
+	multiply_variable = { JAP_ui_time_frame = 24 }
+	round_variable = JAP_ui_time_frame
+	add_to_variable = { JAP_ui_time_frame = 1 }
+	clamp_variable = { var = JAP_ui_time_frame min = 1 max = 25 }
+}
+
+JAP_ui_init = {
+	if = {
+		limit = { NOT = { has_country_flag = JAP_ui_ready } }
+		set_country_flag = JAP_ui_ready
+		set_variable = { JAP_ui_region = 0 }
+		set_variable = { JAP_ui_leading = 1 }
+		set_variable = { JAP_ui_line = 74 }
+		set_variable = { JAP_ui_tokyo = 83 }
+		set_variable = { JAP_ui_days = 73 }
+		set_variable = { JAP_ui_cycle = 73 }
+		set_variable = { JAP_ui_season = 1 }
+		set_variable = { JAP_ui_cooldown = 0 }
+		set_variable = { JAP_ui_round = 0 }
+		set_variable = { JAP_ui_result = 0 }
+		# 关东
+		set_variable = { JAP_ui_r1_chair = 2 }
+		set_variable = { JAP_ui_r1_union = 1 }
+		set_variable = { JAP_ui_r1_local = 5 }
+		set_variable = { JAP_ui_r1_lock = 0 }
+		set_variable = { JAP_ui_r1_pressure = 0 }
+		set_variable = { JAP_ui_r1_autonomy = 0 }
+		set_variable = { JAP_ui_r1_1 = 57 }
+		set_variable = { JAP_ui_r1_2 = 25 }
+		set_variable = { JAP_ui_r1_3 = 18 }
+		# 中部
+		set_variable = { JAP_ui_r2_chair = 2 }
+		set_variable = { JAP_ui_r2_union = 1 }
+		set_variable = { JAP_ui_r2_local = 2 }
+		set_variable = { JAP_ui_r2_lock = 0 }
+		set_variable = { JAP_ui_r2_pressure = 0 }
+		set_variable = { JAP_ui_r2_autonomy = 0 }
+		set_variable = { JAP_ui_r2_1 = 50 }
+		set_variable = { JAP_ui_r2_2 = 32 }
+		set_variable = { JAP_ui_r2_3 = 18 }
+		# 关西
+		set_variable = { JAP_ui_r3_chair = 2 }
+		set_variable = { JAP_ui_r3_union = 1 }
+		set_variable = { JAP_ui_r3_local = 8 }
+		set_variable = { JAP_ui_r3_lock = 0 }
+		set_variable = { JAP_ui_r3_pressure = 0 }
+		set_variable = { JAP_ui_r3_autonomy = 0 }
+		set_variable = { JAP_ui_r3_1 = 53 }
+		set_variable = { JAP_ui_r3_2 = 29 }
+		set_variable = { JAP_ui_r3_3 = 18 }
+		# 中国
+		set_variable = { JAP_ui_r4_chair = 3 }
+		set_variable = { JAP_ui_r4_union = 2 }
+		set_variable = { JAP_ui_r4_local = 0 }
+		set_variable = { JAP_ui_r4_lock = 0 }
+		set_variable = { JAP_ui_r4_pressure = 0 }
+		set_variable = { JAP_ui_r4_autonomy = 0 }
+		set_variable = { JAP_ui_r4_1 = 29 }
+		set_variable = { JAP_ui_r4_2 = 55 }
+		set_variable = { JAP_ui_r4_3 = 16 }
+		# 四国
+		set_variable = { JAP_ui_r5_chair = 4 }
+		set_variable = { JAP_ui_r5_union = 3 }
+		set_variable = { JAP_ui_r5_local = -12 }
+		set_variable = { JAP_ui_r5_lock = 0 }
+		set_variable = { JAP_ui_r5_pressure = 0 }
+		set_variable = { JAP_ui_r5_autonomy = 0 }
+		set_variable = { JAP_ui_r5_1 = 20 }
+		set_variable = { JAP_ui_r5_2 = 21 }
+		set_variable = { JAP_ui_r5_3 = 59 }
+		# 九州
+		set_variable = { JAP_ui_r6_chair = 2 }
+		set_variable = { JAP_ui_r6_union = 1 }
+		set_variable = { JAP_ui_r6_local = 4 }
+		set_variable = { JAP_ui_r6_lock = 0 }
+		set_variable = { JAP_ui_r6_pressure = 0 }
+		set_variable = { JAP_ui_r6_autonomy = 0 }
+		set_variable = { JAP_ui_r6_1 = 56 }
+		set_variable = { JAP_ui_r6_2 = 24 }
+		set_variable = { JAP_ui_r6_3 = 20 }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = JAP_ui_panels_v2 } }
+		set_country_flag = JAP_ui_panels_v2
+		clr_country_flag = JAP_ui_session
+		set_variable = { JAP_ui_region = 0 }
+		clamp_variable = { var = JAP_ui_cycle min = 1 max = 184 }
+		JAP_ui_refresh = yes
+	}
+}
+
+JAP_ui_transfer_1_1_3_7 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 7 }
+	subtract_from_variable = { JAP_ui_r1_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_2_3_7 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 7 }
+	subtract_from_variable = { JAP_ui_r1_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_1_3_7 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 7 }
+	subtract_from_variable = { JAP_ui_r2_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_2_3_7 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 7 }
+	subtract_from_variable = { JAP_ui_r2_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_1_3_7 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 7 }
+	subtract_from_variable = { JAP_ui_r3_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_2_3_7 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 7 }
+	subtract_from_variable = { JAP_ui_r3_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_1_3_7 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 7 }
+	subtract_from_variable = { JAP_ui_r4_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_2_3_7 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 7 }
+	subtract_from_variable = { JAP_ui_r4_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_1_3_7 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 7 }
+	subtract_from_variable = { JAP_ui_r5_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_2_3_7 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 7 }
+	subtract_from_variable = { JAP_ui_r5_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_1_3_7 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 7 }
+	subtract_from_variable = { JAP_ui_r6_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_2_3_7 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 7 }
+	subtract_from_variable = { JAP_ui_r6_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_3 = JAP_ui_move }
+}
+
+JAP_ui_reorganize = {
+	if = {
+		limit = { has_country_flag = JAP_ui_kato_won NOT = { has_country_flag = JAP_ui_motion } }
+		set_country_flag = JAP_ui_motion
+		set_variable = { JAP_ui_r1_chair = 4 }
+		set_variable = { JAP_ui_r1_pressure = 1 }
+		set_variable = { JAP_ui_r1_lock = 0 }
+		JAP_ui_transfer_1_1_3_7 = yes
+		JAP_ui_transfer_1_2_3_7 = yes
+		set_variable = { JAP_ui_r2_chair = 4 }
+		set_variable = { JAP_ui_r2_pressure = 1 }
+		set_variable = { JAP_ui_r2_lock = 0 }
+		JAP_ui_transfer_2_1_3_7 = yes
+		JAP_ui_transfer_2_2_3_7 = yes
+		set_variable = { JAP_ui_r3_chair = 4 }
+		set_variable = { JAP_ui_r3_pressure = 1 }
+		set_variable = { JAP_ui_r3_lock = 0 }
+		JAP_ui_transfer_3_1_3_7 = yes
+		JAP_ui_transfer_3_2_3_7 = yes
+		set_variable = { JAP_ui_r4_chair = 4 }
+		set_variable = { JAP_ui_r4_pressure = 1 }
+		set_variable = { JAP_ui_r4_lock = 0 }
+		JAP_ui_transfer_4_1_3_7 = yes
+		JAP_ui_transfer_4_2_3_7 = yes
+		set_variable = { JAP_ui_r5_chair = 4 }
+		set_variable = { JAP_ui_r5_pressure = 1 }
+		set_variable = { JAP_ui_r5_lock = 0 }
+		JAP_ui_transfer_5_1_3_7 = yes
+		JAP_ui_transfer_5_2_3_7 = yes
+		set_variable = { JAP_ui_r6_chair = 4 }
+		set_variable = { JAP_ui_r6_pressure = 1 }
+		set_variable = { JAP_ui_r6_lock = 0 }
+		JAP_ui_transfer_6_1_3_7 = yes
+		JAP_ui_transfer_6_2_3_7 = yes
+		JAP_ui_refresh = yes
+	}
+}
+
+JAP_ui_resist = {
+	if = {
+		limit = { has_country_flag = JAP_ui_motion NOT = { has_country_flag = JAP_ui_eda } }
+		set_country_flag = JAP_ui_eda
+		set_variable = { JAP_ui_r1_lock = 0 }
+		set_variable = { JAP_ui_r2_lock = 0 }
+		set_variable = { JAP_ui_r3_lock = 0 }
+		set_variable = { JAP_ui_r4_lock = 0 }
+		set_variable = { JAP_ui_r5_lock = 0 }
+		set_variable = { JAP_ui_r6_lock = 0 }
+		JAP_ui_refresh = yes
+	}
+}
+
+JAP_ui_transfer_4_1_2_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r4_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_3_2_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r4_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_2 = JAP_ui_move }
+}
+
+JAP_ui_bargain = {
+	add_to_variable = { JAP_ui_round = 1 }
+	if = {
+		limit = { check_variable = { JAP_GTU > 0 } }
+		if = {
+			limit = { check_variable = { JAP_ui_tokyo > 69 } check_variable = { JAP_ui_line < 67 } }
+			set_variable = { JAP_ui_result = 3 }
+			add_to_variable = { JAP_socialist_reform_enthusiasm_var = -3 }
+			clamp_variable = { var = JAP_socialist_reform_enthusiasm_var min = 0 max = JAP_socialist_reform_enthusiasm_cap_var }
+			add_to_variable = { JAP_ui_tokyo = -6 }
+		}
+		else_if = {
+			limit = { check_variable = { JAP_ui_line < 34 } }
+			set_variable = { JAP_ui_result = 1 }
+			add_to_variable = { JAP_production_management_ratio_var = 2 }
+			clamp_variable = { var = JAP_production_management_ratio_var min = 0 max = 100 }
+			JAP_ui_transfer_4_1_2_2 = yes
+			JAP_ui_transfer_4_3_2_2 = yes
+		}
+		else_if = {
+			limit = { check_variable = { JAP_ui_line > 66 } }
+			set_variable = { JAP_ui_result = 2 }
+			add_to_variable = { JAP_socialist_reform_enthusiasm_var = 3 }
+			clamp_variable = { var = JAP_socialist_reform_enthusiasm_var min = 0 max = JAP_socialist_reform_enthusiasm_cap_var }
+			add_to_variable = { JAP_ui_tokyo = 2 }
+		}
+		else = {
+			set_variable = { JAP_ui_result = 4 }
+			add_to_variable = { JAP_ui_tokyo = -5 }
+			add_to_variable = { JAP_socialist_reform_enthusiasm_var = 1 }
+			clamp_variable = { var = JAP_socialist_reform_enthusiasm_var min = 0 max = JAP_socialist_reform_enthusiasm_cap_var }
+			add_to_variable = { JAP_ui_r3_local = 2 }
+			clamp_variable = { var = JAP_ui_r3_local min = -35 max = 35 }
+		}
+		country_event = { id = JAP_labor.2 }
+	}
+	else = {
+		set_variable = { JAP_ui_result = 0 }
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_season = 1 } }
+		set_variable = { JAP_ui_season = 2 }
+		set_variable = { JAP_ui_cycle = 184 }
+	}
+	else = {
+		set_variable = { JAP_ui_season = 1 }
+		set_variable = { JAP_ui_cycle = 181 }
+	}
+	set_variable = { JAP_ui_days = JAP_ui_cycle }
+}
+
+JAP_ui_day = {
+	JAP_ui_init = yes
+	if = {
+		limit = { check_variable = { JAP_ui_cooldown > 0 } }
+		add_to_variable = { JAP_ui_cooldown = -1 }
+	}
+	add_to_variable = { JAP_ui_days = -1 }
+	if = {
+		limit = { check_variable = { JAP_ui_days < 1 } }
+		JAP_ui_bargain = yes
+	}
+	if = {
+		limit = { has_country_flag = JAP_ui_motion NOT = { has_country_flag = JAP_ui_eda } has_country_leader = { character = JAP_Eda_Saburo ruling_only = yes } }
+		JAP_ui_resist = yes
+	}
+	set_variable = { JAP_ui_elapsed = JAP_ui_cycle }
+	subtract_from_variable = { JAP_ui_elapsed = JAP_ui_days }
+	divide_variable = { JAP_ui_elapsed = JAP_ui_cycle }
+	set_variable = { JAP_ui_time_frame = JAP_ui_elapsed }
+	multiply_variable = { JAP_ui_time_frame = 24 }
+	round_variable = JAP_ui_time_frame
+	add_to_variable = { JAP_ui_time_frame = 1 }
+	clamp_variable = { var = JAP_ui_time_frame min = 1 max = 25 }
+	if = {
+		limit = { check_variable = { JAP_ui_days = JAP_ui_cycle } }
+		JAP_ui_refresh = yes
+	}
+}
+
+JAP_ui_transfer_1_2_1_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r1_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_3_1_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r1_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_1_3_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r1_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_2_3_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r1_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_1_2_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r1_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_3_2_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r1_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_1_2_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r1_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_3_2_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r1_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_1_3_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r1_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_2_3_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r1_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_3_2_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r1_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_2_1_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r1_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_3_1_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r1_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_1_2_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r1_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_1_3_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r1_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_2_1_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r1_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_2_3_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r1_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_3_1_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r1_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_1 = JAP_ui_move }
+}
+
+JAP_ui_drift_1 = {
+	# 地区议长、当地产业、工团热情、总同盟改组压力按月结算。第一个政治派别和共劳党都偏民同。
+	if = {
+		limit = { check_variable = { JAP_ui_r1_chair = 2 } }
+		JAP_ui_transfer_1_2_1_2 = yes
+		JAP_ui_transfer_1_3_1_2 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r1_chair = 4 } }
+		JAP_ui_transfer_1_1_3_2 = yes
+		JAP_ui_transfer_1_2_3_2 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r1_chair = 1 } }
+		JAP_ui_transfer_1_1_2_1 = yes
+		JAP_ui_transfer_1_3_2_3 = yes
+	}
+	else = {
+		JAP_ui_transfer_1_1_2_2 = yes
+		JAP_ui_transfer_1_3_2_2 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 5 } }
+		JAP_ui_transfer_1_1_3_1 = yes
+		JAP_ui_transfer_1_2_3_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_region_id = 4 } }
+		JAP_ui_transfer_1_1_2_1 = yes
+		JAP_ui_transfer_1_3_2_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r1_heavy > JAP_ui_r1_civ } }
+		JAP_ui_transfer_1_2_1_1 = yes
+	}
+	else = {
+		JAP_ui_transfer_1_2_3_1 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r1_heat > 69 } }
+		JAP_ui_transfer_1_3_1_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r1_heat < 40 } }
+		JAP_ui_transfer_1_1_3_1 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r1_pressure > 0 } }
+		JAP_ui_transfer_1_1_3_2 = yes
+		JAP_ui_transfer_1_2_3_2 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r1_1 > 60 } }
+		JAP_ui_transfer_1_1_2_3 = yes
+		JAP_ui_transfer_1_1_3_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r1_2 > 60 } }
+		JAP_ui_transfer_1_2_1_3 = yes
+		JAP_ui_transfer_1_2_3_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r1_3 > 60 } }
+		JAP_ui_transfer_1_3_1_3 = yes
+		JAP_ui_transfer_1_3_2_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r1_lock > 0 } }
+		add_to_variable = { JAP_ui_r1_lock = -1 }
+	}
+}
+
+JAP_ui_transfer_2_2_1_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r2_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_3_1_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r2_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_1_3_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r2_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_2_3_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r2_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_1_2_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r2_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_3_2_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r2_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_1_2_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r2_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_3_2_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r2_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_1_3_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r2_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_2_3_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r2_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_3_2_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r2_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_2_1_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r2_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_3_1_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r2_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_1_2_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r2_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_1_3_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r2_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_2_1_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r2_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_2_3_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r2_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_3_1_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r2_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_1 = JAP_ui_move }
+}
+
+JAP_ui_drift_2 = {
+	# 地区议长、当地产业、工团热情、总同盟改组压力按月结算。第一个政治派别和共劳党都偏民同。
+	if = {
+		limit = { check_variable = { JAP_ui_r2_chair = 2 } }
+		JAP_ui_transfer_2_2_1_2 = yes
+		JAP_ui_transfer_2_3_1_2 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r2_chair = 4 } }
+		JAP_ui_transfer_2_1_3_2 = yes
+		JAP_ui_transfer_2_2_3_2 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r2_chair = 1 } }
+		JAP_ui_transfer_2_1_2_1 = yes
+		JAP_ui_transfer_2_3_2_3 = yes
+	}
+	else = {
+		JAP_ui_transfer_2_1_2_2 = yes
+		JAP_ui_transfer_2_3_2_2 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 5 } }
+		JAP_ui_transfer_2_1_3_1 = yes
+		JAP_ui_transfer_2_2_3_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_region_id = 4 } }
+		JAP_ui_transfer_2_1_2_1 = yes
+		JAP_ui_transfer_2_3_2_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r2_heavy > JAP_ui_r2_civ } }
+		JAP_ui_transfer_2_2_1_1 = yes
+	}
+	else = {
+		JAP_ui_transfer_2_2_3_1 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r2_heat > 69 } }
+		JAP_ui_transfer_2_3_1_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r2_heat < 40 } }
+		JAP_ui_transfer_2_1_3_1 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r2_pressure > 0 } }
+		JAP_ui_transfer_2_1_3_2 = yes
+		JAP_ui_transfer_2_2_3_2 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r2_1 > 60 } }
+		JAP_ui_transfer_2_1_2_3 = yes
+		JAP_ui_transfer_2_1_3_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r2_2 > 60 } }
+		JAP_ui_transfer_2_2_1_3 = yes
+		JAP_ui_transfer_2_2_3_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r2_3 > 60 } }
+		JAP_ui_transfer_2_3_1_3 = yes
+		JAP_ui_transfer_2_3_2_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r2_lock > 0 } }
+		add_to_variable = { JAP_ui_r2_lock = -1 }
+	}
+}
+
+JAP_ui_transfer_3_2_1_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r3_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_3_1_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r3_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_1_3_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r3_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_2_3_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r3_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_1_2_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r3_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_3_2_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r3_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_1_2_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r3_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_3_2_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r3_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_1_3_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r3_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_2_3_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r3_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_3_2_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r3_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_2_1_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r3_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_3_1_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r3_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_1_2_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r3_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_1_3_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r3_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_2_1_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r3_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_2_3_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r3_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_3_1_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r3_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_1 = JAP_ui_move }
+}
+
+JAP_ui_drift_3 = {
+	# 地区议长、当地产业、工团热情、总同盟改组压力按月结算。第一个政治派别和共劳党都偏民同。
+	if = {
+		limit = { check_variable = { JAP_ui_r3_chair = 2 } }
+		JAP_ui_transfer_3_2_1_2 = yes
+		JAP_ui_transfer_3_3_1_2 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r3_chair = 4 } }
+		JAP_ui_transfer_3_1_3_2 = yes
+		JAP_ui_transfer_3_2_3_2 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r3_chair = 1 } }
+		JAP_ui_transfer_3_1_2_1 = yes
+		JAP_ui_transfer_3_3_2_3 = yes
+	}
+	else = {
+		JAP_ui_transfer_3_1_2_2 = yes
+		JAP_ui_transfer_3_3_2_2 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 5 } }
+		JAP_ui_transfer_3_1_3_1 = yes
+		JAP_ui_transfer_3_2_3_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_region_id = 4 } }
+		JAP_ui_transfer_3_1_2_1 = yes
+		JAP_ui_transfer_3_3_2_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r3_heavy > JAP_ui_r3_civ } }
+		JAP_ui_transfer_3_2_1_1 = yes
+	}
+	else = {
+		JAP_ui_transfer_3_2_3_1 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r3_heat > 69 } }
+		JAP_ui_transfer_3_3_1_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r3_heat < 40 } }
+		JAP_ui_transfer_3_1_3_1 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r3_pressure > 0 } }
+		JAP_ui_transfer_3_1_3_2 = yes
+		JAP_ui_transfer_3_2_3_2 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r3_1 > 60 } }
+		JAP_ui_transfer_3_1_2_3 = yes
+		JAP_ui_transfer_3_1_3_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r3_2 > 60 } }
+		JAP_ui_transfer_3_2_1_3 = yes
+		JAP_ui_transfer_3_2_3_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r3_3 > 60 } }
+		JAP_ui_transfer_3_3_1_3 = yes
+		JAP_ui_transfer_3_3_2_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r3_lock > 0 } }
+		add_to_variable = { JAP_ui_r3_lock = -1 }
+	}
+}
+
+JAP_ui_transfer_4_2_1_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r4_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_3_1_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r4_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_1_3_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r4_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_2_3_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r4_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_1_2_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r4_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_3_2_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r4_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_1_3_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r4_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_2_3_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r4_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_3_2_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r4_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_2_1_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r4_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_3_1_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r4_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_1_2_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r4_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_1_3_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r4_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_2_1_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r4_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_2_3_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r4_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_3_1_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r4_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_1 = JAP_ui_move }
+}
+
+JAP_ui_drift_4 = {
+	# 地区议长、当地产业、工团热情、总同盟改组压力按月结算。第一个政治派别和共劳党都偏民同。
+	if = {
+		limit = { check_variable = { JAP_ui_r4_chair = 2 } }
+		JAP_ui_transfer_4_2_1_2 = yes
+		JAP_ui_transfer_4_3_1_2 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r4_chair = 4 } }
+		JAP_ui_transfer_4_1_3_2 = yes
+		JAP_ui_transfer_4_2_3_2 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r4_chair = 1 } }
+		JAP_ui_transfer_4_1_2_1 = yes
+		JAP_ui_transfer_4_3_2_3 = yes
+	}
+	else = {
+		JAP_ui_transfer_4_1_2_2 = yes
+		JAP_ui_transfer_4_3_2_2 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 5 } }
+		JAP_ui_transfer_4_1_3_1 = yes
+		JAP_ui_transfer_4_2_3_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_region_id = 4 } }
+		JAP_ui_transfer_4_1_2_1 = yes
+		JAP_ui_transfer_4_3_2_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r4_heavy > JAP_ui_r4_civ } }
+		JAP_ui_transfer_4_2_1_1 = yes
+	}
+	else = {
+		JAP_ui_transfer_4_2_3_1 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r4_heat > 69 } }
+		JAP_ui_transfer_4_3_1_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r4_heat < 40 } }
+		JAP_ui_transfer_4_1_3_1 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r4_pressure > 0 } }
+		JAP_ui_transfer_4_1_3_2 = yes
+		JAP_ui_transfer_4_2_3_2 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r4_1 > 60 } }
+		JAP_ui_transfer_4_1_2_3 = yes
+		JAP_ui_transfer_4_1_3_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r4_2 > 60 } }
+		JAP_ui_transfer_4_2_1_3 = yes
+		JAP_ui_transfer_4_2_3_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r4_3 > 60 } }
+		JAP_ui_transfer_4_3_1_3 = yes
+		JAP_ui_transfer_4_3_2_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r4_lock > 0 } }
+		add_to_variable = { JAP_ui_r4_lock = -1 }
+	}
+}
+
+JAP_ui_transfer_5_2_1_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r5_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_3_1_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r5_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_1_3_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r5_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_2_3_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r5_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_1_2_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r5_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_3_2_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r5_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_1_2_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r5_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_3_2_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r5_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_1_3_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r5_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_2_3_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r5_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_3_2_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r5_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_2_1_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r5_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_3_1_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r5_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_1_2_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r5_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_1_3_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r5_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_2_1_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r5_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_2_3_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r5_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_3_1_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r5_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_1 = JAP_ui_move }
+}
+
+JAP_ui_drift_5 = {
+	# 地区议长、当地产业、工团热情、总同盟改组压力按月结算。第一个政治派别和共劳党都偏民同。
+	if = {
+		limit = { check_variable = { JAP_ui_r5_chair = 2 } }
+		JAP_ui_transfer_5_2_1_2 = yes
+		JAP_ui_transfer_5_3_1_2 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r5_chair = 4 } }
+		JAP_ui_transfer_5_1_3_2 = yes
+		JAP_ui_transfer_5_2_3_2 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r5_chair = 1 } }
+		JAP_ui_transfer_5_1_2_1 = yes
+		JAP_ui_transfer_5_3_2_3 = yes
+	}
+	else = {
+		JAP_ui_transfer_5_1_2_2 = yes
+		JAP_ui_transfer_5_3_2_2 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 5 } }
+		JAP_ui_transfer_5_1_3_1 = yes
+		JAP_ui_transfer_5_2_3_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_region_id = 4 } }
+		JAP_ui_transfer_5_1_2_1 = yes
+		JAP_ui_transfer_5_3_2_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r5_heavy > JAP_ui_r5_civ } }
+		JAP_ui_transfer_5_2_1_1 = yes
+	}
+	else = {
+		JAP_ui_transfer_5_2_3_1 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r5_heat > 69 } }
+		JAP_ui_transfer_5_3_1_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r5_heat < 40 } }
+		JAP_ui_transfer_5_1_3_1 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r5_pressure > 0 } }
+		JAP_ui_transfer_5_1_3_2 = yes
+		JAP_ui_transfer_5_2_3_2 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r5_1 > 60 } }
+		JAP_ui_transfer_5_1_2_3 = yes
+		JAP_ui_transfer_5_1_3_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r5_2 > 60 } }
+		JAP_ui_transfer_5_2_1_3 = yes
+		JAP_ui_transfer_5_2_3_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r5_3 > 60 } }
+		JAP_ui_transfer_5_3_1_3 = yes
+		JAP_ui_transfer_5_3_2_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r5_lock > 0 } }
+		add_to_variable = { JAP_ui_r5_lock = -1 }
+	}
+}
+
+JAP_ui_transfer_6_2_1_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r6_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_3_1_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r6_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_1_3_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r6_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_2_3_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r6_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_1_2_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r6_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_3_2_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r6_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_1_2_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r6_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_3_2_2 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_ui_r6_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_1_3_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r6_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_2_3_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r6_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_3_2_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r6_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_2_1_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r6_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_3_1_1 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 1 }
+	subtract_from_variable = { JAP_ui_r6_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_1_2_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r6_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_2 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_1_3_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r6_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_2_1_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r6_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_2_3_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r6_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_3 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_3_1_3 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_ui_r6_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_1 = JAP_ui_move }
+}
+
+JAP_ui_drift_6 = {
+	# 地区议长、当地产业、工团热情、总同盟改组压力按月结算。第一个政治派别和共劳党都偏民同。
+	if = {
+		limit = { check_variable = { JAP_ui_r6_chair = 2 } }
+		JAP_ui_transfer_6_2_1_2 = yes
+		JAP_ui_transfer_6_3_1_2 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r6_chair = 4 } }
+		JAP_ui_transfer_6_1_3_2 = yes
+		JAP_ui_transfer_6_2_3_2 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r6_chair = 1 } }
+		JAP_ui_transfer_6_1_2_1 = yes
+		JAP_ui_transfer_6_3_2_3 = yes
+	}
+	else = {
+		JAP_ui_transfer_6_1_2_2 = yes
+		JAP_ui_transfer_6_3_2_2 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_region_id = 5 } }
+		JAP_ui_transfer_6_1_3_1 = yes
+		JAP_ui_transfer_6_2_3_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_region_id = 4 } }
+		JAP_ui_transfer_6_1_2_1 = yes
+		JAP_ui_transfer_6_3_2_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r6_heavy > JAP_ui_r6_civ } }
+		JAP_ui_transfer_6_2_1_1 = yes
+	}
+	else = {
+		JAP_ui_transfer_6_2_3_1 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r6_heat > 69 } }
+		JAP_ui_transfer_6_3_1_1 = yes
+	}
+	else_if = {
+		limit = { check_variable = { JAP_ui_r6_heat < 40 } }
+		JAP_ui_transfer_6_1_3_1 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r6_pressure > 0 } }
+		JAP_ui_transfer_6_1_3_2 = yes
+		JAP_ui_transfer_6_2_3_2 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r6_1 > 60 } }
+		JAP_ui_transfer_6_1_2_3 = yes
+		JAP_ui_transfer_6_1_3_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r6_2 > 60 } }
+		JAP_ui_transfer_6_2_1_3 = yes
+		JAP_ui_transfer_6_2_3_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r6_3 > 60 } }
+		JAP_ui_transfer_6_3_1_3 = yes
+		JAP_ui_transfer_6_3_2_3 = yes
+	}
+	if = {
+		limit = { check_variable = { JAP_ui_r6_lock > 0 } }
+		add_to_variable = { JAP_ui_r6_lock = -1 }
+	}
+}
+
+JAP_ui_month = {
+	JAP_ui_init = yes
+	JAP_ui_refresh = yes
+	set_variable = { JAP_ui_region_id = 1 }
+	JAP_ui_drift_1 = yes
+	set_variable = { JAP_ui_region_id = 2 }
+	JAP_ui_drift_2 = yes
+	set_variable = { JAP_ui_region_id = 3 }
+	JAP_ui_drift_3 = yes
+	set_variable = { JAP_ui_region_id = 4 }
+	JAP_ui_drift_4 = yes
+	set_variable = { JAP_ui_region_id = 5 }
+	JAP_ui_drift_5 = yes
+	set_variable = { JAP_ui_region_id = 6 }
+	JAP_ui_drift_6 = yes
+	if = {
+		limit = { check_variable = { JAP_GTU > 0 } }
+		if = {
+			limit = { check_variable = { JAP_ui_count2 > 2 } }
+			add_to_variable = { JAP_ui_line = -2 }
+		}
+		else_if = {
+			limit = { check_variable = { JAP_ui_count1 > 3 } }
+			add_to_variable = { JAP_ui_line = 1 }
+		}
+		else_if = {
+			limit = { check_variable = { JAP_ui_line > 50 } }
+			add_to_variable = { JAP_ui_line = -1 }
+		}
+		else_if = {
+			limit = { check_variable = { JAP_ui_line < 50 } }
+			add_to_variable = { JAP_ui_line = 1 }
+		}
+		if = {
+			limit = { check_variable = { JAP_ui_r1_civ > JAP_ui_r3_civ } }
+			add_to_variable = { JAP_ui_tokyo = 1 }
+		}
+		else_if = {
+			limit = { check_variable = { JAP_ui_r3_civ > JAP_ui_r1_civ } }
+			add_to_variable = { JAP_ui_tokyo = -1 }
+		}
+	}
+	JAP_ui_refresh = yes
+}
+
+JAP_ui_begin_session = {
+	set_country_flag = JAP_ui_session
+	set_variable = { JAP_ui_cooldown = 90 }
+	country_event = { id = JAP_labor.1 }
+}
+
+JAP_ui_convene = {
+	if = {
+		limit = {
+			check_variable = { JAP_GTU > 0 }
+			check_variable = { JAP_ui_cooldown = 0 }
+			has_political_power > 24
+			NOT = { has_country_flag = JAP_ui_session }
+		}
+		add_political_power = -25
+		JAP_ui_begin_session = yes
+	}
+}
+
+JAP_ui_seat_shift_GenUn_GTU_5 = {
+	set_variable = { JAP_ui_seats_to_move = JAP_GenUn }
+	clamp_variable = { var = JAP_ui_seats_to_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_GenUn = JAP_ui_seats_to_move }
+	add_to_variable = { JAP_GTU = JAP_ui_seats_to_move }
+	JAP_reload_trade_union_congress_gui = yes
+}
+
+JAP_ui_seat_shift_GTU_GenUn_5 = {
+	set_variable = { JAP_ui_seats_to_move = JAP_GTU }
+	clamp_variable = { var = JAP_ui_seats_to_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_GTU = JAP_ui_seats_to_move }
+	add_to_variable = { JAP_GenUn = JAP_ui_seats_to_move }
+	JAP_reload_trade_union_congress_gui = yes
+}
+
+JAP_ui_seat_shift_GenUn_GTU_4 = {
+	set_variable = { JAP_ui_seats_to_move = JAP_GenUn }
+	clamp_variable = { var = JAP_ui_seats_to_move min = 0 max = 4 }
+	subtract_from_variable = { JAP_GenUn = JAP_ui_seats_to_move }
+	add_to_variable = { JAP_GTU = JAP_ui_seats_to_move }
+	JAP_reload_trade_union_congress_gui = yes
+}
+
+JAP_ui_seat_shift_GenUn_GTU_25 = {
+	set_variable = { JAP_ui_seats_to_move = JAP_GenUn }
+	clamp_variable = { var = JAP_ui_seats_to_move min = 0 max = 25 }
+	subtract_from_variable = { JAP_GenUn = JAP_ui_seats_to_move }
+	add_to_variable = { JAP_GTU = JAP_ui_seats_to_move }
+	JAP_reload_trade_union_congress_gui = yes
+}
+
+JAP_ui_seat_shift_IndUn_GTU_3 = {
+	set_variable = { JAP_ui_seats_to_move = JAP_IndUn }
+	clamp_variable = { var = JAP_ui_seats_to_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_IndUn = JAP_ui_seats_to_move }
+	add_to_variable = { JAP_GTU = JAP_ui_seats_to_move }
+	JAP_reload_trade_union_congress_gui = yes
+}
+
+JAP_ui_seat_shift_GTU_DemLeg_2 = {
+	set_variable = { JAP_ui_seats_to_move = JAP_GTU }
+	clamp_variable = { var = JAP_ui_seats_to_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_GTU = JAP_ui_seats_to_move }
+	add_to_variable = { JAP_DemLeg = JAP_ui_seats_to_move }
+	JAP_reload_trade_union_congress_gui = yes
+}
+
+JAP_ui_seat_shift_GTU_IndUn_2 = {
+	set_variable = { JAP_ui_seats_to_move = JAP_GTU }
+	clamp_variable = { var = JAP_ui_seats_to_move min = 0 max = 2 }
+	subtract_from_variable = { JAP_GTU = JAP_ui_seats_to_move }
+	add_to_variable = { JAP_IndUn = JAP_ui_seats_to_move }
+	JAP_reload_trade_union_congress_gui = yes
+}
+
+JAP_ui_seat_shift_IndUn_GTU_5 = {
+	set_variable = { JAP_ui_seats_to_move = JAP_IndUn }
+	clamp_variable = { var = JAP_ui_seats_to_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_IndUn = JAP_ui_seats_to_move }
+	add_to_variable = { JAP_GTU = JAP_ui_seats_to_move }
+	JAP_reload_trade_union_congress_gui = yes
+}
+
+JAP_ui_seat_shift_GenUn_GTU_3 = {
+	set_variable = { JAP_ui_seats_to_move = JAP_GenUn }
+	clamp_variable = { var = JAP_ui_seats_to_move min = 0 max = 3 }
+	subtract_from_variable = { JAP_GenUn = JAP_ui_seats_to_move }
+	add_to_variable = { JAP_GTU = JAP_ui_seats_to_move }
+	JAP_reload_trade_union_congress_gui = yes
+}
+
+JAP_ui_transfer_1_2_1_4 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 4 }
+	subtract_from_variable = { JAP_ui_r1_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_1 = JAP_ui_move }
+}
+
+JAP_ui_local_event_1_2_1_4_3 = {
+	add_to_variable = { JAP_ui_r1_local = 3 }
+	clamp_variable = { var = JAP_ui_r1_local min = -35 max = 35 }
+	JAP_ui_transfer_1_2_1_4 = yes
+	JAP_ui_refresh = yes
+}
+
+JAP_ui_transfer_3_3_1_4 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 4 }
+	subtract_from_variable = { JAP_ui_r3_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_1 = JAP_ui_move }
+}
+
+JAP_ui_local_event_3_3_1_4_3 = {
+	add_to_variable = { JAP_ui_r3_local = 3 }
+	clamp_variable = { var = JAP_ui_r3_local min = -35 max = 35 }
+	JAP_ui_transfer_3_3_1_4 = yes
+	JAP_ui_refresh = yes
+}
+
+JAP_ui_transfer_2_1_2_4 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 4 }
+	subtract_from_variable = { JAP_ui_r2_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_2 = JAP_ui_move }
+}
+
+JAP_ui_local_event_2_1_2_4_3 = {
+	add_to_variable = { JAP_ui_r2_local = 3 }
+	clamp_variable = { var = JAP_ui_r2_local min = -35 max = 35 }
+	JAP_ui_transfer_2_1_2_4 = yes
+	JAP_ui_refresh = yes
+}
+
+JAP_ui_transfer_5_3_1_4 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 4 }
+	subtract_from_variable = { JAP_ui_r5_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_1 = JAP_ui_move }
+}
+
+JAP_ui_local_event_5_3_1_4_6 = {
+	add_to_variable = { JAP_ui_r5_local = 6 }
+	clamp_variable = { var = JAP_ui_r5_local min = -35 max = 35 }
+	JAP_ui_transfer_5_3_1_4 = yes
+	JAP_ui_refresh = yes
+}
+
+JAP_ui_local_event_1_3_1_3_4 = {
+	add_to_variable = { JAP_ui_r1_local = 4 }
+	clamp_variable = { var = JAP_ui_r1_local min = -35 max = 35 }
+	JAP_ui_transfer_1_3_1_3 = yes
+	JAP_ui_refresh = yes
+}
+
+JAP_ui_transfer_2_1_2_6 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 6 }
+	subtract_from_variable = { JAP_ui_r2_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_2 = JAP_ui_move }
+}
+
+JAP_ui_local_event_2_1_2_6_m3 = {
+	add_to_variable = { JAP_ui_r2_local = -3 }
+	clamp_variable = { var = JAP_ui_r2_local min = -35 max = 35 }
+	JAP_ui_transfer_2_1_2_6 = yes
+	JAP_ui_refresh = yes
+}
+
+JAP_ui_transfer_2_2_1_6 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 6 }
+	subtract_from_variable = { JAP_ui_r2_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_1 = JAP_ui_move }
+}
+
+JAP_ui_local_event_2_2_1_6_3 = {
+	add_to_variable = { JAP_ui_r2_local = 3 }
+	clamp_variable = { var = JAP_ui_r2_local min = -35 max = 35 }
+	JAP_ui_transfer_2_2_1_6 = yes
+	JAP_ui_refresh = yes
+}
+
+JAP_ui_transfer_3_2_1_4 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 4 }
+	subtract_from_variable = { JAP_ui_r3_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_1 = JAP_ui_move }
+}
+
+JAP_ui_local_event_3_2_1_4_2 = {
+	add_to_variable = { JAP_ui_r3_local = 2 }
+	clamp_variable = { var = JAP_ui_r3_local min = -35 max = 35 }
+	JAP_ui_transfer_3_2_1_4 = yes
+	JAP_ui_refresh = yes
+}
+
+JAP_ui_transfer_3_1_2_6 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_1 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 6 }
+	subtract_from_variable = { JAP_ui_r3_1 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_2 = JAP_ui_move }
+}
+
+JAP_ui_local_event_3_1_2_6_m7 = {
+	add_to_variable = { JAP_ui_r3_local = -7 }
+	clamp_variable = { var = JAP_ui_r3_local min = -35 max = 35 }
+	JAP_ui_transfer_3_1_2_6 = yes
+	JAP_ui_refresh = yes
+}
+
+JAP_ui_transfer_4_2_3_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r4_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_3 = JAP_ui_move }
+}
+
+JAP_ui_local_event_4_2_3_5_m4 = {
+	add_to_variable = { JAP_ui_r4_local = -4 }
+	clamp_variable = { var = JAP_ui_r4_local min = -35 max = 35 }
+	JAP_ui_transfer_4_2_3_5 = yes
+	JAP_ui_refresh = yes
+}
+
+JAP_ui_transfer_4_2_1_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_2 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r4_2 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_1 = JAP_ui_move }
+}
+
+JAP_ui_local_event_4_2_1_5_3 = {
+	add_to_variable = { JAP_ui_r4_local = 3 }
+	clamp_variable = { var = JAP_ui_r4_local min = -35 max = 35 }
+	JAP_ui_transfer_4_2_1_5 = yes
+	JAP_ui_refresh = yes
+}
+
+JAP_ui_transfer_1_3_1_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r1_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_1_3_2_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r1_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r1_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r1_2 = JAP_ui_move }
+}
+
+JAP_ui_elect_1 = {
+	if = {
+		limit = { check_variable = { JAP_ui_region = 1 } check_variable = { JAP_ui_r1_lock = 0 } NOT = { check_variable = { JAP_ui_r1_chair = JAP_ui_nominee } } has_political_power > 14 }
+		add_political_power = -15
+		set_variable = { JAP_ui_r1_chair = JAP_ui_nominee }
+		set_variable = { JAP_ui_r1_lock = 2 }
+		if = {
+			limit = { has_country_flag = JAP_ui_eda check_variable = { JAP_ui_r1_pressure = 1 } NOT = { check_variable = { JAP_ui_r1_chair = 4 } } }
+			set_variable = { JAP_ui_r1_pressure = 0 }
+			set_variable = { JAP_ui_r1_autonomy = 1 }
+			add_to_variable = { JAP_ui_r1_local = 6 }
+			if = {
+				limit = { check_variable = { JAP_ui_r1_chair = 2 } }
+				JAP_ui_transfer_1_2_1_2 = yes
+				JAP_ui_transfer_1_3_1_5 = yes
+			}
+			else = {
+				JAP_ui_transfer_1_1_2_2 = yes
+				JAP_ui_transfer_1_3_2_5 = yes
+			}
+		}
+		JAP_ui_refresh = yes
+	}
+}
+
+JAP_ui_transfer_2_3_1_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r2_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_2_3_2_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r2_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r2_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r2_2 = JAP_ui_move }
+}
+
+JAP_ui_elect_2 = {
+	if = {
+		limit = { check_variable = { JAP_ui_region = 2 } check_variable = { JAP_ui_r2_lock = 0 } NOT = { check_variable = { JAP_ui_r2_chair = JAP_ui_nominee } } has_political_power > 14 }
+		add_political_power = -15
+		set_variable = { JAP_ui_r2_chair = JAP_ui_nominee }
+		set_variable = { JAP_ui_r2_lock = 2 }
+		if = {
+			limit = { has_country_flag = JAP_ui_eda check_variable = { JAP_ui_r2_pressure = 1 } NOT = { check_variable = { JAP_ui_r2_chair = 4 } } }
+			set_variable = { JAP_ui_r2_pressure = 0 }
+			set_variable = { JAP_ui_r2_autonomy = 1 }
+			add_to_variable = { JAP_ui_r2_local = 6 }
+			if = {
+				limit = { check_variable = { JAP_ui_r2_chair = 2 } }
+				JAP_ui_transfer_2_2_1_2 = yes
+				JAP_ui_transfer_2_3_1_5 = yes
+			}
+			else = {
+				JAP_ui_transfer_2_1_2_2 = yes
+				JAP_ui_transfer_2_3_2_5 = yes
+			}
+		}
+		JAP_ui_refresh = yes
+	}
+}
+
+JAP_ui_transfer_3_3_1_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r3_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_3_3_2_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r3_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r3_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r3_2 = JAP_ui_move }
+}
+
+JAP_ui_elect_3 = {
+	if = {
+		limit = { check_variable = { JAP_ui_region = 3 } check_variable = { JAP_ui_r3_lock = 0 } NOT = { check_variable = { JAP_ui_r3_chair = JAP_ui_nominee } } has_political_power > 14 }
+		add_political_power = -15
+		set_variable = { JAP_ui_r3_chair = JAP_ui_nominee }
+		set_variable = { JAP_ui_r3_lock = 2 }
+		if = {
+			limit = { has_country_flag = JAP_ui_eda check_variable = { JAP_ui_r3_pressure = 1 } NOT = { check_variable = { JAP_ui_r3_chair = 4 } } }
+			set_variable = { JAP_ui_r3_pressure = 0 }
+			set_variable = { JAP_ui_r3_autonomy = 1 }
+			add_to_variable = { JAP_ui_r3_local = 6 }
+			if = {
+				limit = { check_variable = { JAP_ui_r3_chair = 2 } }
+				JAP_ui_transfer_3_2_1_2 = yes
+				JAP_ui_transfer_3_3_1_5 = yes
+			}
+			else = {
+				JAP_ui_transfer_3_1_2_2 = yes
+				JAP_ui_transfer_3_3_2_5 = yes
+			}
+		}
+		JAP_ui_refresh = yes
+	}
+}
+
+JAP_ui_transfer_4_3_1_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r4_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_4_3_2_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r4_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r4_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r4_2 = JAP_ui_move }
+}
+
+JAP_ui_elect_4 = {
+	if = {
+		limit = { check_variable = { JAP_ui_region = 4 } check_variable = { JAP_ui_r4_lock = 0 } NOT = { check_variable = { JAP_ui_r4_chair = JAP_ui_nominee } } has_political_power > 14 }
+		add_political_power = -15
+		set_variable = { JAP_ui_r4_chair = JAP_ui_nominee }
+		set_variable = { JAP_ui_r4_lock = 2 }
+		if = {
+			limit = { has_country_flag = JAP_ui_eda check_variable = { JAP_ui_r4_pressure = 1 } NOT = { check_variable = { JAP_ui_r4_chair = 4 } } }
+			set_variable = { JAP_ui_r4_pressure = 0 }
+			set_variable = { JAP_ui_r4_autonomy = 1 }
+			add_to_variable = { JAP_ui_r4_local = 6 }
+			if = {
+				limit = { check_variable = { JAP_ui_r4_chair = 2 } }
+				JAP_ui_transfer_4_2_1_2 = yes
+				JAP_ui_transfer_4_3_1_5 = yes
+			}
+			else = {
+				JAP_ui_transfer_4_1_2_2 = yes
+				JAP_ui_transfer_4_3_2_5 = yes
+			}
+		}
+		JAP_ui_refresh = yes
+	}
+}
+
+JAP_ui_transfer_5_3_1_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r5_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_5_3_2_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r5_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r5_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r5_2 = JAP_ui_move }
+}
+
+JAP_ui_elect_5 = {
+	if = {
+		limit = { check_variable = { JAP_ui_region = 5 } check_variable = { JAP_ui_r5_lock = 0 } NOT = { check_variable = { JAP_ui_r5_chair = JAP_ui_nominee } } has_political_power > 14 }
+		add_political_power = -15
+		set_variable = { JAP_ui_r5_chair = JAP_ui_nominee }
+		set_variable = { JAP_ui_r5_lock = 2 }
+		if = {
+			limit = { has_country_flag = JAP_ui_eda check_variable = { JAP_ui_r5_pressure = 1 } NOT = { check_variable = { JAP_ui_r5_chair = 4 } } }
+			set_variable = { JAP_ui_r5_pressure = 0 }
+			set_variable = { JAP_ui_r5_autonomy = 1 }
+			add_to_variable = { JAP_ui_r5_local = 6 }
+			if = {
+				limit = { check_variable = { JAP_ui_r5_chair = 2 } }
+				JAP_ui_transfer_5_2_1_2 = yes
+				JAP_ui_transfer_5_3_1_5 = yes
+			}
+			else = {
+				JAP_ui_transfer_5_1_2_2 = yes
+				JAP_ui_transfer_5_3_2_5 = yes
+			}
+		}
+		JAP_ui_refresh = yes
+	}
+}
+
+JAP_ui_transfer_6_3_1_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r6_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_1 = JAP_ui_move }
+}
+
+JAP_ui_transfer_6_3_2_5 = {
+	set_variable = { JAP_ui_move = JAP_ui_r6_3 }
+	subtract_from_variable = { JAP_ui_move = 5 }
+	clamp_variable = { var = JAP_ui_move min = 0 max = 5 }
+	subtract_from_variable = { JAP_ui_r6_3 = JAP_ui_move }
+	add_to_variable = { JAP_ui_r6_2 = JAP_ui_move }
+}
+
+JAP_ui_elect_6 = {
+	if = {
+		limit = { check_variable = { JAP_ui_region = 6 } check_variable = { JAP_ui_r6_lock = 0 } NOT = { check_variable = { JAP_ui_r6_chair = JAP_ui_nominee } } has_political_power > 14 }
+		add_political_power = -15
+		set_variable = { JAP_ui_r6_chair = JAP_ui_nominee }
+		set_variable = { JAP_ui_r6_lock = 2 }
+		if = {
+			limit = { has_country_flag = JAP_ui_eda check_variable = { JAP_ui_r6_pressure = 1 } NOT = { check_variable = { JAP_ui_r6_chair = 4 } } }
+			set_variable = { JAP_ui_r6_pressure = 0 }
+			set_variable = { JAP_ui_r6_autonomy = 1 }
+			add_to_variable = { JAP_ui_r6_local = 6 }
+			if = {
+				limit = { check_variable = { JAP_ui_r6_chair = 2 } }
+				JAP_ui_transfer_6_2_1_2 = yes
+				JAP_ui_transfer_6_3_1_5 = yes
+			}
+			else = {
+				JAP_ui_transfer_6_1_2_2 = yes
+				JAP_ui_transfer_6_3_2_5 = yes
+			}
+		}
+		JAP_ui_refresh = yes
+	}
+}

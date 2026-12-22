@@ -1,0 +1,113 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_JAP_ui_region1"
+		texturefile = "gfx/interface/TNW_JAP_labor/region1.png"
+		noOfFrames = 6
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_region2"
+		texturefile = "gfx/interface/TNW_JAP_labor/region2.png"
+		noOfFrames = 6
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_region3"
+		texturefile = "gfx/interface/TNW_JAP_labor/region3.png"
+		noOfFrames = 6
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_region4"
+		texturefile = "gfx/interface/TNW_JAP_labor/region4.png"
+		noOfFrames = 6
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_region5"
+		texturefile = "gfx/interface/TNW_JAP_labor/region5.png"
+		noOfFrames = 6
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_region6"
+		texturefile = "gfx/interface/TNW_JAP_labor/region6.png"
+		noOfFrames = 6
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_atlas"
+		texturefile = "gfx/interface/TNW_JAP_labor/atlas.png"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_country"
+		texturefile = "gfx/interface/TNW_JAP_labor/country.png"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_local"
+		texturefile = "gfx/interface/TNW_JAP_labor/local.png"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_bar1"
+		texturefile = "gfx/interface/TNW_JAP_labor/bar1.png"
+		noOfFrames = 26
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_bar2"
+		texturefile = "gfx/interface/TNW_JAP_labor/bar2.png"
+		noOfFrames = 26
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_bar3"
+		texturefile = "gfx/interface/TNW_JAP_labor/bar3.png"
+		noOfFrames = 26
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_return"
+		texturefile = "gfx/interface/TNW_JAP_labor/return.png"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_elect"
+		texturefile = "gfx/interface/TNW_JAP_labor/elect.png"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_meeting"
+		texturefile = "gfx/interface/TNW_JAP_labor/meeting.png"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_conference"
+		texturefile = "gfx/interface/TNW_JAP_labor/conference.png"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_needle"
+		texturefile = "gfx/interface/TNW_JAP_labor/needle.png"
+		noOfFrames = 13
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_power"
+		texturefile = "gfx/interface/TNW_JAP_labor/power.png"
+		noOfFrames = 17
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_progress"
+		texturefile = "gfx/interface/TNW_JAP_labor/progress.png"
+		noOfFrames = 25
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_reform_icon"
+		texturefile = "gfx/interface/TNW_JAP_labor/reform_icon.png"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_JAP_ui_conference_icon"
+		texturefile = "gfx/interface/TNW_JAP_labor/conference_icon.png"
+		noOfFrames = 1
+	}
+}

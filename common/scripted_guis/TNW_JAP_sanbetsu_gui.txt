@@ -1,0 +1,27 @@
+scripted_gui = {
+	TNW_JAP_sanbetsu_panel = {
+		context_type = decision_category
+		window_name = "TNW_JAP_sanbetsu_window"
+		effects = {
+			jui_convene_click = {
+				JAP_ui_convene = yes
+			}
+		}
+		triggers = {
+			jui_convene_click_enabled = {
+				check_variable = { JAP_GTU > 0 } check_variable = { JAP_ui_cooldown = 0 } has_political_power > 24 NOT = { has_country_flag = JAP_ui_session }
+			}
+		}
+		properties = {
+			jui_needle = {
+				frame = JAP_ui_line_frame
+			}
+			jui_power = {
+				frame = JAP_ui_balance_frame
+			}
+			jui_progress = {
+				frame = JAP_ui_time_frame
+			}
+		}
+	}
+}

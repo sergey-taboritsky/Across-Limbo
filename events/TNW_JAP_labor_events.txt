@@ -1,0 +1,82 @@
+add_namespace = JAP_labor
+
+country_event = {
+	id = JAP_labor.1
+	title = JAP_labor.1.t
+	desc = JAP_labor.1.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_labor.1.a
+		custom_effect_tooltip = JAP_labor.1.a_tt
+		hidden_effect = {
+			add_to_variable = { JAP_ui_line = 18 }
+			add_to_variable = { JAP_ui_tokyo = 8 }
+			JAP_ui_local_event_1_2_1_4_3 = yes
+			clr_country_flag = JAP_ui_session
+		}
+	}
+	option = {
+		name = JAP_labor.1.b
+		custom_effect_tooltip = JAP_labor.1.b_tt
+		hidden_effect = {
+			if = {
+				limit = { check_variable = { JAP_ui_line > 50 } }
+				add_to_variable = { JAP_ui_line = -20 }
+				clamp_variable = { var = JAP_ui_line min = 50 max = 100 }
+			}
+			else = {
+				add_to_variable = { JAP_ui_line = 20 }
+				clamp_variable = { var = JAP_ui_line min = 0 max = 50 }
+			}
+			add_to_variable = { JAP_ui_line = 0 }
+			add_to_variable = { JAP_ui_tokyo = -18 }
+			JAP_ui_local_event_3_3_1_4_3 = yes
+			clr_country_flag = JAP_ui_session
+		}
+	}
+	option = {
+		name = JAP_labor.1.c
+		custom_effect_tooltip = JAP_labor.1.c_tt
+		hidden_effect = {
+			add_to_variable = { JAP_ui_line = -22 }
+			add_to_variable = { JAP_ui_tokyo = -10 }
+			JAP_ui_local_event_2_1_2_4_3 = yes
+			clr_country_flag = JAP_ui_session
+		}
+	}
+}
+
+country_event = {
+	id = JAP_labor.2
+	title = JAP_labor.2.t
+	desc = JAP_labor.2.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_labor.2.a
+	}
+}
+
+country_event = {
+	id = JAP_labor.10
+	title = JAP_labor.10.t
+	desc = JAP_labor.10.d
+	picture = GFX_event_JAP_taiwannanbowan
+	is_triggered_only = yes
+	option = {
+		name = JAP_labor.10.a
+		custom_effect_tooltip = JAP_labor.10.a_tt
+		hidden_effect = {
+			set_country_flag = JAP_ui_inamura_won
+		}
+	}
+	option = {
+		name = JAP_labor.10.b
+		custom_effect_tooltip = JAP_labor.10.b_tt
+		hidden_effect = {
+			set_country_flag = JAP_ui_kato_won
+			country_event = { id = JAP_event.105 days = 7 }
+		}
+	}
+}

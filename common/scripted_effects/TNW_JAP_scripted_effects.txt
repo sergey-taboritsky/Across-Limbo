@@ -1073,6 +1073,12 @@ JAP_trade_union_congress_gui_initial = {
 # This should be called every time you need to update the gui, when you add/subtract seats for example.
 # Read the comments if you're interested in how it works
 JAP_reload_trade_union_congress_gui = {
+	# 从国策实际变动的单产数刷新总评和产别会议，避免沿用开局的席位副本。
+	clear_array = JAP_trade_union_congress_seat_array
+	add_to_array = { JAP_trade_union_congress_seat_array = JAP_DemLeg }
+	add_to_array = { JAP_trade_union_congress_seat_array = JAP_GTU }
+	add_to_array = { JAP_trade_union_congress_seat_array = JAP_GenUn }
+	add_to_array = { JAP_trade_union_congress_seat_array = JAP_IndUn }
 	# Clears what's currently on the gui, if there's anything there.
 	clear_array = JAP_trade_union_congress_main_array
 

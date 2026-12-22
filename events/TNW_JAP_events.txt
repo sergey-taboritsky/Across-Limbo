@@ -670,16 +670,21 @@ country_event = {
 	id = JAP_event.105
 	title = JAP_event.105.t
 	desc = JAP_event.105.d
+	immediate = { JAP_ui_reorganize = yes }
 	picture = GFX_event_JAP_taiwannanbowan
 	is_triggered_only = yes
 	option = {
 		name = JAP_event.105.a
+		if = {
+			limit = { has_country_flag = JAP_ui_motion }
+			custom_effect_tooltip = JAP_ui_nishio_tt
+		}
 		set_politics = {
 			ruling_party = Social_democracy
 		}
-		add_popularities = {
+		add_popularity = {
 			ideology = Social_democracy
-			popularity = 1
+			popularity = 0.01
 		}
 		set_party_name = {
 			ideology = Social_democracy
@@ -690,12 +695,17 @@ country_event = {
 	}
 	option = {
 		name = JAP_event.105.b
+		if = {
+			limit = { has_country_flag = JAP_ui_motion }
+			custom_effect_tooltip = JAP_ui_eda_tt
+			hidden_effect = { JAP_ui_resist = yes }
+		}
 		set_politics = {
 			ruling_party = Social_democracy
 		}
-		add_popularities = {
+		add_popularity = {
 			ideology = Social_democracy
-			popularity = 1
+			popularity = 0.01
 		}
 		set_party_name = {
 			ideology = Social_democracy
@@ -706,6 +716,7 @@ country_event = {
 	}
 	option = {
 		name = JAP_event.105.c
+		trigger = { NOT = { has_country_flag = JAP_ui_motion } }
 		set_politics = {
 			ruling_party = Absolutism
 		}
@@ -820,11 +831,12 @@ country_event = {
 	is_triggered_only = no
 	trigger = {
 		tag = JAP
-		date = 1948.4.1
+		date > 1948.3.31
 	}
 	fire_only_once = yes
 	option = {
 		name = JAP_event.900.a
+		hidden_effect = { JAP_ui_local_event_5_3_1_4_6 = yes }
 		add_stability = 0.02
 	}
 }
@@ -836,11 +848,12 @@ country_event = {
 	is_triggered_only = no
 	trigger = {
 		tag = JAP
-		date = 1948.11.1
+		date > 1948.10.31
 	}
 	fire_only_once = yes
 	option = {
 		name = JAP_event.901.a
+		hidden_effect = { JAP_ui_local_event_1_3_1_3_4 = yes }
 		add_stability = 0.02
 	}
 }
@@ -999,15 +1012,17 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		tag = JAP
-		date = 1948.7.1
+		date > 1948.6.30
 	}
 	# docx 0080 括号内「（我们将在日后事件中支持共労党）」为后端说明，不进玩家可见文案
 	option = {
 		name = JAP_event.300.a
+		hidden_effect = { JAP_ui_local_event_2_1_2_6_m3 = yes }
 	}
 	# docx 0081 括号内「（我们将在日后的事件支持社会党）」为后端说明，不进玩家可见文案
 	option = {
 		name = JAP_event.300.b
+		hidden_effect = { JAP_ui_local_event_2_2_1_6_3 = yes }
 	}
 }
 
@@ -1043,11 +1058,13 @@ country_event = {
 	# docx 0099：采纳折衷案 → 国铁反馘首斗争（实行折衷案）
 	option = {
 		name = JAP_event.302.a
+		hidden_effect = { JAP_ui_local_event_3_2_1_4_2 = yes }
 		country_event = { id = JAP_event.304 days = 2 }
 	}
 	# docx 0100：不采纳折衷案 → 国铁反馘首斗争（不实行折衷案）
 	option = {
 		name = JAP_event.302.b
+		hidden_effect = { JAP_ui_local_event_3_1_2_6_m7 = yes }
 		country_event = { id = JAP_event.303 days = 2 }
 	}
 }
@@ -1155,6 +1172,7 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = JAP_event.102.a
+		set_country_flag = JAP_ui_after_uno
 		# R62: last ruins layer cleared after the 28-day debate
 		subtract_from_variable = { var = JAP_ruins_level_var value = 1 }
 		clamp_variable = { var = JAP_ruins_level_var min = 0 max = 8 }
@@ -1368,8 +1386,10 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = JAP_event.412.a
+		hidden_effect = { JAP_ui_local_event_4_2_3_5_m4 = yes }
 	}
 	option = {
 		name = JAP_event.412.b
+		hidden_effect = { JAP_ui_local_event_4_2_1_5_3 = yes }
 	}
 }
