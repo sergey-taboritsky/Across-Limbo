@@ -12,7 +12,7 @@ focus_tree = {
 	###第四次推迟大选
 	focus = {
 		id = SYR_fourth_delay
-		icon = GFX_SYR_fourth_delay
+		icon = GFX_goal_generic_elections
 		x = 14
 		y = 0
 		cost = 3
@@ -26,7 +26,7 @@ focus_tree = {
 	###稳固对军队的控制
 	focus = {
 		id = SYR_army_control
-		icon = GFX_SYR_army_control
+		icon = GFX_goal_generic_army_high_command
 		prerequisite = {
 			focus = SYR_fourth_delay
 		}
@@ -42,7 +42,7 @@ focus_tree = {
 	###继续维稳大马士革
 	focus = {
 		id = SYR_damascus_security
-		icon = GFX_SYR_damascus_security
+		icon = GFX_goal_generic_police_state
 		prerequisite = {
 			focus = SYR_fourth_delay
 		}
@@ -57,7 +57,7 @@ focus_tree = {
 	###油管特权续约
 	focus = {
 		id = SYR_pipeline_renewal
-		icon = GFX_SYR_pipeline_renewal
+		icon = GFX_goal_generic_pipeline
 		prerequisite = {
 			focus = SYR_damascus_security
 		}
@@ -79,7 +79,7 @@ focus_tree = {
 	###镇压阿勒颇革命骚动
 	focus = {
 		id = SYR_aleppo_suppression
-		icon = GFX_SYR_aleppo_suppression
+		icon = GFX_goal_generic_oppression
 		prerequisite = {
 			focus = SYR_army_control
 		}
@@ -96,7 +96,7 @@ focus_tree = {
 	###整备王国道路
 	focus = {
 		id = SYR_royal_infrastructure
-		icon = GFX_SYR_royal_infrastructure
+		icon = GFX_goal_generic_road_construction
 		prerequisite = {
 			focus = SYR_aleppo_suppression
 		}
@@ -125,7 +125,7 @@ focus_tree = {
 	###扎伊姆政变（由事件自动完成，仅政变后显示）
 	focus = {
 		id = SYR_zaim_coup
-		icon = GFX_SYR_zaim_coup
+		icon = GFX_goal_generic_plotting
 		allow_branch = {
 			has_country_flag = SYR_zaim_coup_done_flag
 		}
@@ -139,7 +139,7 @@ focus_tree = {
 	###全国军事管制
 	focus = {
 		id = SYR_martial_law_full
-		icon = GFX_SYR_martial_law_full
+		icon = GFX_goal_generic_oppression
 		prerequisite = {
 			focus = SYR_zaim_coup
 		}
@@ -153,7 +153,7 @@ focus_tree = {
 	###挽留阿塔西
 	focus = {
 		id = SYR_attasi_coalition
-		icon = GFX_SYR_attasi_coalition
+		icon = GFX_goal_generic_deals
 		prerequisite = {
 			focus = SYR_zaim_coup
 		}
@@ -168,7 +168,7 @@ focus_tree = {
 	###宣布共和
 	focus = {
 		id = SYR_republic_proclamation
-		icon = GFX_SYR_republic_proclamation
+		icon = GFX_goal_generic_revolutionary_government
 		prerequisite = {
 			focus = SYR_martial_law_full
 		}
@@ -185,7 +185,7 @@ focus_tree = {
 	###清洗宫廷党羽
 	focus = {
 		id = SYR_hashemite_purge
-		icon = GFX_SYR_hashemite_purge
+		icon = GFX_goal_generic_political_purge
 		prerequisite = {
 			focus = SYR_martial_law_full
 		}
@@ -199,7 +199,7 @@ focus_tree = {
 	###陆军整编
 	focus = {
 		id = SYR_army_reorganization
-		icon = GFX_SYR_army_reorganization
+		icon = GFX_goal_generic_army_soldier
 		prerequisite = {
 			focus = SYR_republic_proclamation
 		}
@@ -218,7 +218,7 @@ focus_tree = {
 	###外约旦管道谅解
 	focus = {
 		id = SYR_tapline_agreement
-		icon = GFX_SYR_tapline_agreement
+		icon = GFX_goal_generic_pipeline
 		prerequisite = {
 			focus = SYR_republic_proclamation
 		}
@@ -240,7 +240,7 @@ focus_tree = {
 	###制宪议会
 	focus = {
 		id = SYR_constituent_assembly
-		icon = GFX_SYR_constituent_assembly
+		icon = GFX_goal_generic_constitutional_guarantees
 		prerequisite = {
 			focus = SYR_hashemite_purge
 		}
@@ -267,7 +267,7 @@ focus_tree = {
 	###黎凡特总动员
 	focus = {
 		id = SYR_levant_mobilization
-		icon = GFX_SYR_levant_mobilization
+		icon = GFX_goal_generic_propaganda_film
 		prerequisite = {
 			focus = SYR_constituent_assembly
 		}
@@ -282,7 +282,7 @@ focus_tree = {
 	###军事安全总局
 	focus = {
 		id = SYR_security_directorate
-		icon = GFX_SYR_security_directorate
+		icon = GFX_goal_generic_council
 		prerequisite = {
 			focus = SYR_martial_law_full
 		}
@@ -301,7 +301,7 @@ focus_tree = {
 	###革命军事法庭
 	focus = {
 		id = SYR_military_tribunals
-		icon = GFX_SYR_military_tribunals
+		icon = GFX_goal_generic_revolutionary_government
 		prerequisite = {
 			focus = SYR_security_directorate
 		}
@@ -319,7 +319,7 @@ focus_tree = {
 	###少壮派军官团
 	focus = {
 		id = SYR_young_officers_cadre
-		icon = GFX_SYR_young_officers_cadre
+		icon = GFX_goal_generic_officer
 		prerequisite = {
 			focus = SYR_military_tribunals
 		}
@@ -337,7 +337,7 @@ focus_tree = {
 	###扎伊姆个人统治
 	focus = {
 		id = SYR_zaim_personal_rule
-		icon = GFX_SYR_zaim_personal_rule
+		icon = GFX_goal_generic_authoritarian_government
 		prerequisite = {
 			focus = SYR_young_officers_cadre
 		}
@@ -355,7 +355,7 @@ focus_tree = {
 	###退伍军人垦殖
 	focus = {
 		id = SYR_veterans_settlement
-		icon = GFX_SYR_veterans_settlement
+		icon = GFX_goal_generic_army_cooperation
 		prerequisite = {
 			focus = SYR_army_reorganization
 		}
@@ -370,7 +370,7 @@ focus_tree = {
 	###边境要塞化
 	focus = {
 		id = SYR_border_fortification
-		icon = GFX_SYR_border_fortification
+		icon = GFX_goal_generic_castle
 		prerequisite = {
 			focus = SYR_army_reorganization
 		}
@@ -399,7 +399,7 @@ focus_tree = {
 	###战时征兵法
 	focus = {
 		id = SYR_mass_conscription
-		icon = GFX_SYR_mass_conscription
+		icon = GFX_goal_generic_drafted_army
 		prerequisite = {
 			focus = SYR_zaim_personal_rule
 		}
@@ -417,7 +417,7 @@ focus_tree = {
 	###巴拉齐理财
 	focus = {
 		id = SYR_barazi_finance
-		icon = GFX_SYR_barazi_finance
+		icon = GFX_goal_generic_banking_legislation
 		prerequisite = {
 			focus = SYR_tapline_agreement
 		}
@@ -438,7 +438,7 @@ focus_tree = {
 	###对以秘密渠道
 	focus = {
 		id = SYR_secret_israel_channel
-		icon = GFX_SYR_secret_israel_channel
+		icon = GFX_goal_generic_secret_agents
 		prerequisite = {
 			focus = SYR_barazi_finance
 		}
@@ -452,7 +452,7 @@ focus_tree = {
 	###文官联合内阁
 	focus = {
 		id = SYR_civil_cabinet
-		icon = GFX_SYR_civil_cabinet
+		icon = GFX_goal_generic_government_icon
 		prerequisite = {
 			focus = SYR_attasi_coalition
 		}
@@ -470,7 +470,7 @@ focus_tree = {
 	###民族党元老院
 	focus = {
 		id = SYR_national_party_elders
-		icon = GFX_SYR_national_party_elders
+		icon = GFX_goal_generic_party_bottle
 		prerequisite = {
 			focus = SYR_civil_cabinet
 		}
@@ -488,7 +488,7 @@ focus_tree = {
 	###人民党少壮系
 	focus = {
 		id = SYR_peoples_party_leaders
-		icon = GFX_SYR_peoples_party_leaders
+		icon = GFX_goal_generic_party_bottle
 		prerequisite = {
 			focus = SYR_civil_cabinet
 		}
@@ -506,7 +506,7 @@ focus_tree = {
 	###全国大赦令
 	focus = {
 		id = SYR_general_amnesty
-		icon = GFX_SYR_general_amnesty
+		icon = GFX_goal_generic_deals
 		prerequisite = {
 			focus = SYR_national_party_elders
 		}
@@ -528,7 +528,7 @@ focus_tree = {
 	###文官行政重建
 	focus = {
 		id = SYR_civil_administration
-		icon = GFX_SYR_civil_administration
+		icon = GFX_goal_generic_recovery
 		prerequisite = {
 			focus = SYR_general_amnesty
 		}
@@ -546,7 +546,7 @@ focus_tree = {
 	###议会回归
 	focus = {
 		id = SYR_parliament_restored
-		icon = GFX_SYR_parliament_restored
+		icon = GFX_goal_generic_parliament
 		prerequisite = {
 			focus = SYR_constituent_assembly
 		}
@@ -572,7 +572,7 @@ focus_tree = {
 	###大马士革防御圈
 	focus = {
 		id = SYR_damascus_defense_line
-		icon = GFX_SYR_damascus_defense_line
+		icon = GFX_goal_generic_castle
 		prerequisite = {
 			focus = SYR_republic_proclamation
 		}
@@ -593,7 +593,7 @@ focus_tree = {
 	###戈兰瞭望线
 	focus = {
 		id = SYR_golan_watchtowers
-		icon = GFX_SYR_golan_watchtowers
+		icon = GFX_goal_generic_castle
 		prerequisite = {
 			focus = SYR_damascus_defense_line
 		}
@@ -615,7 +615,7 @@ focus_tree = {
 	###德鲁兹山和约
 	focus = {
 		id = SYR_druze_mountain_pact
-		icon = GFX_SYR_druze_mountain_pact
+		icon = GFX_goal_generic_deals
 		prerequisite = {
 			focus = SYR_damascus_defense_line
 		}
@@ -637,7 +637,7 @@ focus_tree = {
 	###难民营整顿
 	focus = {
 		id = SYR_refugee_resettlement
-		icon = GFX_SYR_refugee_resettlement
+		icon = GFX_goal_generic_refugee_management
 		prerequisite = {
 			focus = SYR_republic_proclamation
 		}
@@ -652,7 +652,7 @@ focus_tree = {
 	###油管过境税
 	focus = {
 		id = SYR_pipeline_tolls
-		icon = GFX_SYR_pipeline_tolls
+		icon = GFX_goal_generic_pipeline
 		prerequisite = {
 			focus = SYR_tapline_agreement
 		}
@@ -676,7 +676,7 @@ focus_tree = {
 	###收复阿勒颇
 	focus = {
 		id = SYR_reclaim_aleppo
-		icon = GFX_SYR_reclaim_aleppo
+		icon = GFX_goal_generic_army_mass_assault
 		prerequisite = {
 			focus = SYR_levant_mobilization
 		}
@@ -702,7 +702,7 @@ focus_tree = {
 	###收复贝鲁特
 	focus = {
 		id = SYR_reclaim_beirut
-		icon = GFX_SYR_reclaim_beirut
+		icon = GFX_goal_generic_army_mass_assault
 		prerequisite = {
 			focus = SYR_levant_mobilization
 		}
@@ -728,7 +728,7 @@ focus_tree = {
 	###南征安曼
 	focus = {
 		id = SYR_reclaim_amman
-		icon = GFX_SYR_reclaim_amman
+		icon = GFX_goal_generic_army_mass_assault
 		prerequisite = {
 			focus = SYR_levant_mobilization
 		}
@@ -754,7 +754,7 @@ focus_tree = {
 	###黎凡特一统
 	focus = {
 		id = SYR_levant_unified
-		icon = GFX_SYR_levant_unified
+		icon = GFX_goal_generic_globe
 		prerequisite = {
 			focus = SYR_reclaim_aleppo
 		}

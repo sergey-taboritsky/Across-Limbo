@@ -15,7 +15,7 @@ focus_tree = {
 
 	focus = {
 		id = INS_Continue_Kasimo_Plan
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_planning_bonus
 		cost = 2.00
 		x = 13
 		y = 1
@@ -256,7 +256,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Support_Djuanda
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_government_icon
 		cost = 2.00
 		x = 19
 		y = 1
@@ -283,7 +283,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Normalize_Planning_Bureau
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_state_economy
 		cost = 4.00
 		x = 17
 		y = 2
@@ -493,7 +493,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Squeeze_Alien_Capital
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_economic_control
 		cost = 4.00
 		x = 20
 		y = 5
@@ -582,7 +582,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Sumitro_Plan
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_planning_bonus
 		cost = 5.00
 		x = 16
 		y = 8
@@ -765,7 +765,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Manage_New_Enterprises
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_production
 		cost = 4.00
 		x = 22
 		y = 10
@@ -981,7 +981,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Siliwangi_Model_Division
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_guy
 		cost = 5.00
 		x = 24
 		y = 3
@@ -1100,7 +1100,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Reorganize_Military_Districts
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_the_military_civilian_administration
 		cost = 5.00
 		x = 26
 		y = 4
@@ -1131,7 +1131,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Self_Funded_Army
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_bag_of_money
 		cost = 4.00
 		x = 24
 		y = 5
@@ -1159,7 +1159,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Guardian_Political_Action
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_secret_agents
 		cost = 4.00
 		x = 26
 		y = 5
@@ -1187,7 +1187,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Improve_Magelang_Academy
-		icon = GFX_goal_generic_army_training
+		icon = GFX_goal_generic_military_academy
 		cost = 4.00
 		x = 28
 		y = 5
@@ -1394,7 +1394,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Constitutional_Challenge
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_constitutional_guarantees
 		cost = 2.00
 		x = 6
 		y = 1
@@ -1430,7 +1430,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Sartono_Endorsement
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_government_icon
 		cost = 2.00
 		x = 3
 		y = 2
@@ -1476,7 +1476,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Prioritize_Masyumi
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_islamic_government
 		cost = 2.00
 		x = 9
 		y = 2
@@ -1498,7 +1498,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Petition_Founding_Father
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_big_news
 		cost = 4.00
 		x = 6
 		y = 3
@@ -1538,7 +1538,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Purge_Federalists
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_purge_opposition
 		cost = 4.00
 		x = 7
 		y = 4
@@ -1577,7 +1577,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Deploy_Siliwangi
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_army_guy
 		cost = 2.00
 		x = 9
 		y = 6
@@ -1601,7 +1601,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Dispatch_Sudirman
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_offensive_army
 		cost = 2.00
 		x = 11
 		y = 6
@@ -1664,7 +1664,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Amnesty_Peripheral_Fighters
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_integrate_the_militia
 		cost = 4.00
 		x = 11
 		y = 8
@@ -1689,7 +1689,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_End_Darul_Islam
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolution_arms
 		cost = 5.00
 		x = 10
 		y = 9
@@ -1712,7 +1712,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Fathers_Deathbed
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_graveyard
 		cost = 2.00
 		x = 6
 		y = 5
@@ -1750,7 +1750,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Sjahrir_Guardian
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_government_icon
 		cost = 2.00
 		x = 7
 		y = 6
@@ -1913,7 +1913,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Internal_Council_Vote
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_government_icon
 		cost = 2.00
 		x = 3
 		y = 11
@@ -1952,7 +1952,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Great_Indonesia_Territory
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_burning_globe
 		cost = 2.00
 		x = 5
 		y = 11
@@ -1976,7 +1976,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Urgency_of_Unity
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_national_mobilization
 		cost = 2.00
 		x = 7
 		y = 11
@@ -1998,7 +1998,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Interpret_Sumpah_Palapa
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_constitutional_guarantees
 		cost = 4.00
 		x = 6
 		y = 12
@@ -2070,7 +2070,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Dust_Settles
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_moving_forward
 		cost = 5.00
 		x = 6
 		y = 13
@@ -2087,7 +2087,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Propaganda_Master
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_radio
 		cost = 5.00
 		x = 4
 		y = 14
@@ -2158,7 +2158,7 @@ focus_tree = {
 	}
 	focus = {
 		id = INS_Peoples_Bannerman
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_red_star
 		cost = 5.00
 		x = 8
 		y = 14

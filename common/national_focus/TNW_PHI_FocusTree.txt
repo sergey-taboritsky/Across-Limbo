@@ -11,7 +11,7 @@ focus_tree = {
 
 	focus = {
 		id = PHI_Second_Republic
-		icon = GFX_PHI_Second_Republic
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 5.00
 		x = 14
 		y = 0
@@ -24,7 +24,7 @@ add_stability = 0.02
 
 	focus = {
 		id = PHI_Constitutional_Revision
-		icon = GFX_PHI_Constitutional_Revision
+		icon = GFX_goal_generic_constitutional_guarantees
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Second_Republic
@@ -41,7 +41,7 @@ clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Collaborator_Trials
-		icon = GFX_PHI_Collaborator_Trials
+		icon = GFX_goal_generic_trial
 		cost = 7.00
 		mutually_exclusive = { focus = PHI_Collaborator_Amnesty }
 		prerequisite = {
@@ -59,7 +59,7 @@ clamp_variable = { var = PHI_huk_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Collaborator_Amnesty
-		icon = GFX_PHI_Collaborator_Amnesty
+		icon = GFX_goal_generic_deals
 		cost = 7.00
 		mutually_exclusive = { focus = PHI_Collaborator_Trials }
 		prerequisite = {
@@ -77,7 +77,7 @@ clamp_variable = { var = PHI_union_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Democratic_Alliance
-		icon = GFX_PHI_Democratic_Alliance
+		icon = GFX_goal_generic_union_agreement
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Second_Republic
@@ -96,7 +96,7 @@ clamp_variable = { var = PHI_union_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Civil_Service_Bill
-		icon = GFX_PHI_Civil_Service_Bill
+		icon = GFX_goal_generic_civilian_oversight
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Constitutional_Revision
@@ -112,7 +112,7 @@ add_to_variable = { var = TNW_Bureaucracy_monthly_value value = 5 }
 
 	focus = {
 		id = PHI_University_Restoration
-		icon = GFX_PHI_University_Restoration
+		icon = GFX_goal_generic_culture2
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Civil_Service_Bill
@@ -129,7 +129,7 @@ clamp_variable = { var = TNW_Literacy_level_value max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Mass_Literacy
-		icon = GFX_PHI_Mass_Literacy
+		icon = GFX_goal_generic_culture2
 		cost = 10.00
 		prerequisite = {
 			focus = PHI_University_Restoration
@@ -148,7 +148,7 @@ clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Manila_Reborn
-		icon = GFX_PHI_Manila_Reborn
+		icon = GFX_goal_generic_recovery
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Second_Republic
@@ -172,7 +172,7 @@ clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Sugar_And_Hemp
-		icon = GFX_PHI_Sugar_And_Hemp
+		icon = GFX_goal_generic_agriculture2
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Manila_Reborn
@@ -189,7 +189,7 @@ clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Development_Bank
-		icon = GFX_PHI_Development_Bank
+		icon = GFX_goal_generic_banking_legislation
 		cost = 10.00
 		prerequisite = {
 			focus = PHI_Manila_Reborn
@@ -210,7 +210,7 @@ add_to_variable = { var = TNW_Industrial_scale_monthly_value value = 5 }
 
 	focus = {
 		id = PHI_Roads_And_Rails
-		icon = GFX_PHI_Roads_And_Rails
+		icon = GFX_goal_generic_railroad
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Sugar_And_Hemp
@@ -234,7 +234,7 @@ clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Economic_Council
-		icon = GFX_PHI_Economic_Council
+		icon = GFX_goal_generic_council
 		cost = 10.00
 		prerequisite = {
 			focus = PHI_Development_Bank
@@ -253,7 +253,7 @@ clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Tenancy_Inquiry
-		icon = GFX_PHI_Tenancy_Inquiry
+		icon = GFX_goal_generic_investigation
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Democratic_Alliance
@@ -269,7 +269,7 @@ add_to_variable = { var = TNW_Agriculture_monthly_value value = 5 }
 
 	focus = {
 		id = PHI_Rice_Share_Act
-		icon = GFX_PHI_Rice_Share_Act
+		icon = GFX_goal_generic_land_reform
 		cost = 10.00
 		prerequisite = {
 			focus = PHI_Tenancy_Inquiry
@@ -288,7 +288,7 @@ clamp_variable = { var = PHI_huk_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Land_Reform_Corps
-		icon = GFX_PHI_Land_Reform_Corps
+		icon = GFX_goal_generic_land_reform
 		cost = 10.00
 		prerequisite = {
 			focus = PHI_Rice_Share_Act
@@ -308,7 +308,7 @@ clamp_variable = { var = PHI_huk_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_New_Settlements
-		icon = GFX_PHI_New_Settlements
+		icon = GFX_goal_generic_globe
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Land_Reform_Corps
@@ -329,7 +329,7 @@ clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Veterans_Pensions
-		icon = GFX_PHI_Veterans_Pensions
+		icon = GFX_goal_generic_army_cooperation
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Second_Republic
@@ -344,7 +344,7 @@ army_experience = 25
 
 	focus = {
 		id = PHI_Guerrilla_Integration
-		icon = GFX_PHI_Guerrilla_Integration
+		icon = GFX_goal_generic_paramilitary
 		cost = 10.00
 		prerequisite = {
 			focus = PHI_Veterans_Pensions
@@ -365,7 +365,7 @@ clamp_variable = { var = PHI_union_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_US_Military_Mission
-		icon = GFX_PHI_US_Military_Mission
+		icon = GFX_goal_generic_officer
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Veterans_Pensions
@@ -386,7 +386,7 @@ clamp_variable = { var = PHI_lava_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Barrio_Militia
-		icon = GFX_PHI_Barrio_Militia
+		icon = GFX_goal_generic_paramilitary
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Guerrilla_Integration
@@ -407,7 +407,7 @@ clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Military_Academy
-		icon = GFX_PHI_Military_Academy
+		icon = GFX_goal_generic_military_academy
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_US_Military_Mission
@@ -422,7 +422,7 @@ army_experience = 30
 
 	focus = {
 		id = PHI_Offshore_Patrol
-		icon = GFX_PHI_Offshore_Patrol
+		icon = GFX_goal_generic_coastal_navy
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_US_Military_Mission
@@ -437,7 +437,7 @@ navy_experience = 25
 
 	focus = {
 		id = PHI_Internationale_Seat
-		icon = GFX_PHI_Internationale_Seat
+		icon = GFX_goal_generic_globe
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Second_Republic
@@ -454,7 +454,7 @@ clamp_variable = { var = PHI_lava_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Japan_Reparations
-		icon = GFX_PHI_Japan_Reparations
+		icon = GFX_goal_generic_globe
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Second_Republic
@@ -473,7 +473,7 @@ add_building_construction = {
 
 	focus = {
 		id = PHI_US_Special_Relations
-		icon = GFX_PHI_US_Special_Relations
+		icon = GFX_goal_generic_globe
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Internationale_Seat
@@ -490,7 +490,7 @@ clamp_variable = { var = PHI_union_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Malaya_Goodwill
-		icon = GFX_PHI_Malaya_Goodwill
+		icon = GFX_goal_generic_globe
 		cost = 5.00
 		prerequisite = {
 			focus = PHI_Internationale_Seat
@@ -505,7 +505,7 @@ clamp_variable = { var = PHI_union_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Party_Congress
-		icon = GFX_PHI_Party_Congress
+		icon = GFX_goal_generic_council
 		cost = 10.00
 		prerequisite = {
 			focus = PHI_Democratic_Alliance
@@ -520,7 +520,7 @@ set_country_flag = PHI_race_begun
 
 	focus = {
 		id = PHI_CLO_Unity
-		icon = GFX_PHI_CLO_Unity
+		icon = GFX_goal_generic_union_agreement
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Party_Congress
@@ -537,7 +537,7 @@ clamp_variable = { var = PHI_union_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Minimum_Wage
-		icon = GFX_PHI_Minimum_Wage
+		icon = GFX_goal_generic_labour_legislation
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_CLO_Unity
@@ -557,7 +557,7 @@ clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Profit_Sharing
-		icon = GFX_PHI_Profit_Sharing
+		icon = GFX_goal_generic_solidarity
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_CLO_Unity
@@ -576,7 +576,7 @@ add_to_variable = { var = TNW_Affluence_monthly_value value = 5 }
 
 	focus = {
 		id = PHI_Free_Labor_Mandate
-		icon = GFX_PHI_Free_Labor_Mandate
+		icon = GFX_goal_generic_syndicalism
 		cost = 10.00
 		mutually_exclusive = { focus = PHI_Huk_Vanguard }
 		mutually_exclusive = { focus = PHI_Insurrection_Thesis }
@@ -596,7 +596,7 @@ clamp_variable = { var = PHI_union_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Peasant_Leagues
-		icon = GFX_PHI_Peasant_Leagues
+		icon = GFX_goal_generic_farmer
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Party_Congress
@@ -613,7 +613,7 @@ clamp_variable = { var = PHI_huk_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Arms_Registration
-		icon = GFX_PHI_Arms_Registration
+		icon = GFX_goal_generic_elections
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Peasant_Leagues
@@ -633,7 +633,7 @@ clamp_variable = { var = PHI_union_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Barrio_Government
-		icon = GFX_PHI_Barrio_Government
+		icon = GFX_goal_generic_council
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Peasant_Leagues
@@ -653,7 +653,7 @@ clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Huk_Vanguard
-		icon = GFX_PHI_Huk_Vanguard
+		icon = GFX_goal_generic_paramilitary
 		cost = 10.00
 		mutually_exclusive = { focus = PHI_Free_Labor_Mandate }
 		mutually_exclusive = { focus = PHI_Insurrection_Thesis }
@@ -673,7 +673,7 @@ clamp_variable = { var = PHI_huk_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_PKP_Reorganization
-		icon = GFX_PHI_PKP_Reorganization
+		icon = GFX_goal_generic_party_bottle
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_Party_Congress
@@ -690,7 +690,7 @@ clamp_variable = { var = PHI_lava_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Paris_Liaison
-		icon = GFX_PHI_Paris_Liaison
+		icon = GFX_goal_generic_army_cooperation
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_PKP_Reorganization
@@ -707,7 +707,7 @@ clamp_variable = { var = PHI_lava_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Cadre_Schools
-		icon = GFX_PHI_Cadre_Schools
+		icon = GFX_goal_generic_culture2
 		cost = 7.00
 		prerequisite = {
 			focus = PHI_PKP_Reorganization
@@ -727,7 +727,7 @@ clamp_variable = { var = TNW_Literacy_level_value max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Insurrection_Thesis
-		icon = GFX_PHI_Insurrection_Thesis
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 10.00
 		mutually_exclusive = { focus = PHI_Free_Labor_Mandate }
 		mutually_exclusive = { focus = PHI_Huk_Vanguard }
@@ -750,7 +750,7 @@ clamp_variable = { var = PHI_union_power max = 100 min = 0 }
 
 	focus = {
 		id = PHI_Cid_Mandate
-		icon = GFX_PHI_Cid_Mandate
+		icon = GFX_goal_generic_syndicalism
 		cost = 10.00
 		prerequisite = {
 			focus = PHI_Free_Labor_Mandate
@@ -780,7 +780,7 @@ set_country_flag = PHI_union_won
 
 	focus = {
 		id = PHI_Taruc_Premier
-		icon = GFX_PHI_Taruc_Premier
+		icon = GFX_goal_generic_farmer
 		cost = 10.00
 		prerequisite = {
 			focus = PHI_Huk_Vanguard
@@ -810,7 +810,7 @@ set_country_flag = PHI_huk_won
 
 	focus = {
 		id = PHI_Lava_General_Secretary
-		icon = GFX_PHI_Lava_General_Secretary
+		icon = GFX_goal_generic_council
 		cost = 10.00
 		prerequisite = {
 			focus = PHI_Insurrection_Thesis

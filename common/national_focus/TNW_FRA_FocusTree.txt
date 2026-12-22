@@ -133,7 +133,7 @@ focus_tree = {
 	focus = {
 		id = FRA_dissolve_rhineland_trust
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_treaty_fails
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_dissolve_rhineland_trust"
 			swap_ideas = { remove_idea = FRA_reconstruction_nearing_completion_2 add_idea = FRA_reconstruction_nearing_completion_3 }
@@ -345,7 +345,7 @@ focus_tree = {
 	focus = {
 		id = FRA_reactivate_phalanstery_bureau
 		cost = 2
-		icon = GFX_goal_generic_globe
+		icon = GFX_goal_generic_civil_service
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_reactivate_phalanstery_bureau"
 			remove_ideas = FRA_reconstruction_nearing_completion_3
@@ -368,7 +368,7 @@ focus_tree = {
 	focus = {
 		id = FRA_restart_damocles
 		cost = 3
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_nuclear
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = FRA_reconstruction_final_layer_cleared_tt
@@ -403,7 +403,7 @@ focus_tree = {
 	focus = {
 		id = FRA_recruit_kaiser_wilhelm_fellows
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_military_academy
 		prerequisite = { focus = FRA_expand_joliot_curie_lab }
 		x = -7
 		y = 8
@@ -412,7 +412,7 @@ focus_tree = {
 	focus = {
 		id = FRA_solve_fissile_material
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_chemical_industry
 		prerequisite = { focus = FRA_restart_damocles }
 		x = -4
 		y = 7
@@ -421,7 +421,7 @@ focus_tree = {
 	focus = {
 		id = FRA_nuclear_material_survey
 		cost = 2
-		icon = GFX_goal_generic_council
+		icon = GFX_goal_generic_nuclear
 		prerequisite = { focus = FRA_solve_fissile_material }
 		x = -5
 		y = 8
@@ -449,7 +449,7 @@ focus_tree = {
 	focus = {
 		id = FRA_isotope_separation_pilot
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_double_research
 		prerequisite = { focus = FRA_nuclear_material_survey }
 		prerequisite = { focus = FRA_buy_material_stockpiles }
 		x = -4
@@ -459,7 +459,7 @@ focus_tree = {
 	focus = {
 		id = FRA_invest_centrifuge
 		cost = 3
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_factory_complex
 		prerequisite = { focus = FRA_atomic_theory_group }
 		prerequisite = { focus = FRA_isotope_separation_pilot }
 		mutually_exclusive = { focus = FRA_invest_gas_diffusion focus = FRA_invest_heavy_water }
@@ -470,7 +470,7 @@ focus_tree = {
 	focus = {
 		id = FRA_invest_gas_diffusion
 		cost = 3
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_chemical_industry
 		prerequisite = { focus = FRA_atomic_theory_group }
 		prerequisite = { focus = FRA_isotope_separation_pilot }
 		mutually_exclusive = { focus = FRA_invest_heavy_water focus = FRA_invest_centrifuge }
@@ -481,7 +481,7 @@ focus_tree = {
 	focus = {
 		id = FRA_invest_heavy_water
 		cost = 3
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_production
 		prerequisite = { focus = FRA_atomic_theory_group }
 		prerequisite = { focus = FRA_isotope_separation_pilot }
 		mutually_exclusive = { focus = FRA_invest_gas_diffusion focus = FRA_invest_centrifuge }
@@ -492,7 +492,7 @@ focus_tree = {
 	focus = {
 		id = FRA_first_plutonium_reactor
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_nuclear
 		prerequisite = { focus = FRA_invest_gas_diffusion focus = FRA_invest_heavy_water focus = FRA_invest_centrifuge }
 		x = -6
 		y = 11
@@ -510,7 +510,7 @@ focus_tree = {
 	focus = {
 		id = FRA_conventional_detonation_tests
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_nuclear
 		prerequisite = { focus = FRA_first_plutonium_reactor }
 		x = -6
 		y = 12
@@ -519,7 +519,7 @@ focus_tree = {
 	focus = {
 		id = FRA_civil_nuclear_theory
 		cost = 2
-		icon = GFX_goal_generic_culture2
+		icon = GFX_goal_generic_nuclear
 		prerequisite = { focus = FRA_first_plutonium_reactor }
 		x = -2
 		y = 12
@@ -537,7 +537,7 @@ focus_tree = {
 	focus = {
 		id = FRA_criticality_experiments
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_double_research
 		prerequisite = { focus = FRA_conventional_detonation_tests }
 		x = -5
 		y = 13
@@ -546,7 +546,7 @@ focus_tree = {
 	focus = {
 		id = FRA_device_one_test
 		cost = 6
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_nuclear
 		prerequisite = { focus = FRA_mobilize_fluid_dynamics }
 		prerequisite = { focus = FRA_criticality_experiments }
 		x = -6
@@ -565,7 +565,7 @@ focus_tree = {
 	focus = {
 		id = FRA_int_nuclear_control
 		cost = 2
-		icon = GFX_goal_generic_globe
+		icon = GFX_goal_generic_nuclear
 		prerequisite = { focus = FRA_atomic_oversight_committee }
 		x = -9
 		y = 13
@@ -574,7 +574,7 @@ focus_tree = {
 	focus = {
 		id = FRA_nuclear_protection_civil_defense
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_skull_fortification
 		prerequisite = { focus = FRA_secrecy_east_bloc }
 		prerequisite = { focus = FRA_int_nuclear_control }
 		x = -10
@@ -593,7 +593,7 @@ focus_tree = {
 	focus = {
 		id = FRA_nuclear_ships_aircraft
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_bluewater_navy
 		prerequisite = { focus = FRA_civil_nuclear_theory }
 		x = -1
 		y = 13
@@ -602,7 +602,7 @@ focus_tree = {
 	focus = {
 		id = FRA_thermonuclear_experiments
 		cost = 4
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_nuclear
 		prerequisite = { focus = FRA_nuclear_power_plant }
 		prerequisite = { focus = FRA_nuclear_ships_aircraft }
 		x = -2
@@ -723,7 +723,7 @@ focus_tree = {
 	focus = {
 		id = FRA_reorganize_algiers_pcf_group
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_red_star
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_reorganize_algiers_pcf_group"
 			ALG = {
@@ -742,7 +742,7 @@ focus_tree = {
 	focus = {
 		id = FRA_formalize_overseas_territory_office
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_government_icon
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_formalize_overseas_territory_office"
 			ALG = {
@@ -988,7 +988,7 @@ focus_tree = {
 	focus = {
 		id = FRA_plan_de_constantine
 		cost = 3
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_develop_provinces
 		available = {
 			custom_trigger_tooltip = { tooltip = FRA_capital_check_5_tt check_variable = { var = capital_reserves value = 5 compare = greater_than_or_equals } }
 		}
@@ -1147,7 +1147,7 @@ focus_tree = {
 	focus = {
 		id = FRA_trans_sahara_project
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_develop_provinces
 		available = {
 			custom_trigger_tooltip = { tooltip = FRA_capital_check_5_tt check_variable = { var = capital_reserves value = 5 compare = greater_than_or_equals } }
 		}
@@ -1171,7 +1171,7 @@ focus_tree = {
 	focus = {
 		id = FRA_industrialize_southern_farmers
 		cost = 2
-		icon = GFX_goal_generic_heavy_industry
+		icon = GFX_goal_generic_kr_agriculture2
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_industrialize_southern_farmers"
 			custom_effect_tooltip = FRA_capital_reserves_gain_tt
@@ -1270,7 +1270,7 @@ focus_tree = {
 	focus = {
 		id = FRA_merge_coops_procurement
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_agricultural_aid
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_merge_coops_procurement"
 			custom_effect_tooltip = TNW_econ_invest_up_tt
@@ -1378,7 +1378,7 @@ focus_tree = {
 	focus = {
 		id = FRA_european_unification
 		cost = 4
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_new_treaty
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = FRA_reconstruction_final_layer_cleared_tt
@@ -1496,7 +1496,7 @@ focus_tree = {
 	focus = {
 		id = FRA_three_post_combine
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_government_centralised_icon
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_three_post_combine"
 			add_to_variable = { var = FRA_planned_ind_cap_var value = 0.03 }
@@ -1530,7 +1530,7 @@ focus_tree = {
 	focus = {
 		id = FRA_cut_managerial_perks
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_state_economy
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_cut_managerial_perks"
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
@@ -1565,7 +1565,7 @@ focus_tree = {
 	focus = {
 		id = FRA_workshop_plan_meeting
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_production
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_workshop_plan_meeting"
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
@@ -1630,7 +1630,7 @@ focus_tree = {
 	focus = {
 		id = FRA_contracts_replace_levies
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_economic_control
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_contracts_replace_levies"
 			custom_effect_tooltip = TNW_econ_invest_up_tt
@@ -1695,7 +1695,7 @@ focus_tree = {
 	focus = {
 		id = FRA_factor_efficiency_assessment
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_production
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_factor_efficiency_assessment"
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
@@ -1744,7 +1744,7 @@ focus_tree = {
 	focus = {
 		id = FRA_industry_federation
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_syndicalist_industry
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_industry_federation"
 			custom_effect_tooltip = TNW_econ_invest_up_tt
@@ -1779,7 +1779,7 @@ focus_tree = {
 	focus = {
 		id = FRA_economic_arbitration_court
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_constitutional_guarantees
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_economic_arbitration_court"
 			add_ideas = FRA_arbitration_spirit
@@ -1799,7 +1799,7 @@ focus_tree = {
 	focus = {
 		id = FRA_asian_frontline
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_offensive_army
 		prerequisite = { focus = FRA_foreign_affairs_commissariat }
 		x = 36
 		y = 2
@@ -1855,7 +1855,7 @@ focus_tree = {
 	focus = {
 		id = FRA_support_balkan_allies
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_balkan_fist
 		prerequisite = {
 			focus = FRA_maintain_german_demilitarization_consensus
 			focus = FRA_accelerate_red_germany_rearmament
@@ -1894,7 +1894,7 @@ focus_tree = {
 	focus = {
 		id = FRA_final_calcutta_attempt
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_offensive_army
 		prerequisite = { focus = FRA_launch_phalanstere_international_asia_project }
 		x = 37
 		y = 5
@@ -1922,7 +1922,7 @@ focus_tree = {
 	focus = {
 		id = FRA_suppress_svoboda_in_asia_africa_latin_america
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_secret_police
 		prerequisite = { focus = FRA_iron_curtain_era }
 		x = 41
 		y = 7
@@ -2005,7 +2005,7 @@ focus_tree = {
 	focus = {
 		id = FRA_oppose_new_reactionary_nationalism_in_sea
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_national_populism
 		prerequisite = { focus = FRA_from_world_periphery_to_revolutionary_center }
 		x = 44
 		y = 9
@@ -2014,7 +2014,7 @@ focus_tree = {
 	focus = {
 		id = FRA_weak_overpowering_strong_gamble
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_checkmate
 		prerequisite = {
 			focus = FRA_sanction_plata_alliance
 			focus = FRA_oppose_new_reactionary_nationalism_in_sea
@@ -2035,7 +2035,7 @@ focus_tree = {
 	focus = {
 		id = FRA_intervene_in_burma_cambodia
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_revolution_arms
 		prerequisite = { focus = FRA_weak_overpowering_strong_gamble }
 		x = 43
 		y = 11
@@ -2044,7 +2044,7 @@ focus_tree = {
 	focus = {
 		id = FRA_handle_uruguayan_split
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_uruguayan_cooperation
 		prerequisite = { focus = FRA_weak_overpowering_strong_gamble }
 		x = 45
 		y = 11
@@ -2065,7 +2065,7 @@ focus_tree = {
 	focus = {
 		id = FRA_accept_americas_exiles
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_refugee_management
 		prerequisite = { focus = FRA_handle_uruguayan_split }
 		x = 44
 		y = 12
@@ -2083,7 +2083,7 @@ focus_tree = {
 	focus = {
 		id = FRA_cut_andean_strategy
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_develop_provinces
 		prerequisite = { focus = FRA_handle_uruguayan_split }
 		x = 45
 		y = 13
@@ -2101,7 +2101,7 @@ focus_tree = {
 	focus = {
 		id = FRA_southeast_asia_arbitration_action
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_constitutional_guarantees
 		prerequisite = { focus = FRA_socialist_international_outpost }
 		x = 34
 		y = 8
@@ -2131,7 +2131,7 @@ focus_tree = {
 	focus = {
 		id = FRA_konya_strategy
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_offensive_army
 		prerequisite = { focus = FRA_build_regional_revolutionary_radiation_center }
 		x = 37
 		y = 10
@@ -2140,7 +2140,7 @@ focus_tree = {
 	focus = {
 		id = FRA_canberra_strategy
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_offensive_army
 		prerequisite = { focus = FRA_build_regional_revolutionary_radiation_center }
 		x = 35
 		y = 10
@@ -2149,7 +2149,7 @@ focus_tree = {
 	focus = {
 		id = FRA_dakar_strategy
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_bluewater_navy
 		prerequisite = { focus = FRA_build_regional_revolutionary_radiation_center }
 		x = 33
 		y = 10
@@ -2158,7 +2158,7 @@ focus_tree = {
 	focus = {
 		id = FRA_rio_strategy
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_bluewater_navy
 		prerequisite = { focus = FRA_build_regional_revolutionary_radiation_center }
 		x = 34
 		y = 11
@@ -2167,7 +2167,7 @@ focus_tree = {
 	focus = {
 		id = FRA_monitor_syria_iraq_changes
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_secret_agents
 		prerequisite = { focus = FRA_konya_strategy }
 		x = 36
 		y = 11
@@ -2187,7 +2187,7 @@ focus_tree = {
 	focus = {
 		id = FRA_brazil_tour
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_big_news
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = FRA_reconstruction_final_layer_cleared_tt
@@ -2252,7 +2252,7 @@ focus_tree = {
 		id = FRA_visit_amazon_collectivization_pilot
 		cost = 0
 		available = { always = no }
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_agrarian_reform
 		completion_reward = {
 			custom_effect_tooltip = FRA_brazil_amazon_effect_tt
 		}
@@ -2274,7 +2274,7 @@ focus_tree = {
 	focus = {
 		id = FRA_end_of_transition_era
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_moving_forward
 		completion_reward = {
 			country_event = { id = FRA_event.2 days = 3 }
 		}
@@ -2286,7 +2286,7 @@ focus_tree = {
 	focus = {
 		id = FRA_council_president_treint
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_government_centralised_icon
 		prerequisite = { focus = FRA_end_of_transition_era }
 		x = -22
 		y = 7
@@ -2314,7 +2314,7 @@ focus_tree = {
 	focus = {
 		id = FRA_integrate_bureaucracy_new_leadership
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_civil_service
 		prerequisite = { focus = FRA_back_temporary_transfer_of_power }
 		x = -18
 		y = 2
@@ -2323,7 +2323,7 @@ focus_tree = {
 	focus = {
 		id = FRA_stabilize_anglo_american_alliance
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_new_treaty
 		prerequisite = { focus = FRA_convene_workers_international_provisional_conference }
 		x = -20
 		y = 3
@@ -2332,7 +2332,7 @@ focus_tree = {
 	focus = {
 		id = FRA_gradually_replace_cabinet_ministers
 		cost = 2
-		icon = GFX_goal_generic_parliament
+		icon = GFX_goal_generic_government_icon
 		prerequisite = { focus = FRA_integrate_bureaucracy_new_leadership }
 		x = -18
 		y = 3
@@ -2341,7 +2341,7 @@ focus_tree = {
 	focus = {
 		id = FRA_fill_domestic_vacuum_during_tour
 		cost = 2
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_government_icon
 		prerequisite = { focus = FRA_stabilize_anglo_american_alliance }
 		prerequisite = { focus = FRA_gradually_replace_cabinet_ministers }
 		x = -19

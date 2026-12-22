@@ -15,7 +15,7 @@
 
 	focus = {
 		id = TUR_The_Returnees
-		icon = GFX_TUR_The_Returnees
+		icon = GFX_goal_generic_globe
 		cost = 5.00
 		x = 20
 		y = 0
@@ -30,7 +30,7 @@
 	}
 	focus = {
 		id = TUR_Fifth_Congress_Convenes
-		icon = GFX_TUR_Fifth_Congress_Convenes
+		icon = GFX_goal_generic_globe
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_The_Returnees
@@ -46,7 +46,7 @@
 
 	focus = {
 		id = TUR_Kazan_Legacy
-		icon = GFX_TUR_Kazan_Legacy
+		icon = GFX_goal_generic_culture2
 		cost = 5.00
 		available = {
 			has_country_flag = TUR_congress_open_flag
@@ -68,7 +68,7 @@
 	}
 	focus = {
 		id = TUR_Countryside_Surveys
-		icon = GFX_TUR_Countryside_Surveys
+		icon = GFX_goal_generic_investigation
 		cost = 5.00
 		available = {
 			has_country_flag = TUR_congress_open_flag
@@ -93,7 +93,7 @@
 	}
 	focus = {
 		id = TUR_Party_Audit
-		icon = GFX_TUR_Party_Audit
+		icon = GFX_goal_generic_political_purge
 		cost = 5.00
 		available = {
 			has_country_flag = TUR_congress_open_flag
@@ -115,7 +115,7 @@
 	}
 	focus = {
 		id = TUR_Paris_Letters
-		icon = GFX_TUR_Paris_Letters
+		icon = GFX_goal_generic_secret_documents
 		cost = 5.00
 		available = {
 			has_country_flag = TUR_congress_open_flag
@@ -137,7 +137,7 @@
 	}
 	focus = {
 		id = TUR_Military_Committee_Question
-		icon = GFX_TUR_Military_Committee_Question
+		icon = GFX_goal_generic_council
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_The_Returnees
@@ -151,7 +151,7 @@
 	}
 	focus = {
 		id = TUR_Congress_Vote
-		icon = GFX_TUR_Congress_Vote
+		icon = GFX_goal_generic_elections
 		cost = 10.00
 		prerequisite = {
 			focus = TUR_Fifth_Congress_Convenes
@@ -168,7 +168,7 @@
 
 	focus = {
 		id = TUR_Route_Eastern
-		icon = GFX_TUR_Route_Eastern
+		icon = GFX_goal_generic_party_bottle
 		cost = 10.00
 		prerequisite = {
 			focus = TUR_Congress_Vote
@@ -200,7 +200,7 @@
 	}
 	focus = {
 		id = TUR_Route_Central
-		icon = GFX_TUR_Route_Central
+		icon = GFX_goal_generic_party_bottle
 		cost = 10.00
 		prerequisite = {
 			focus = TUR_Congress_Vote
@@ -230,7 +230,7 @@
 	}
 	focus = {
 		id = TUR_Route_Populist
-		icon = GFX_TUR_Route_Populist
+		icon = GFX_goal_generic_party_bottle
 		cost = 10.00
 		prerequisite = {
 			focus = TUR_Congress_Vote
@@ -265,7 +265,7 @@
 	}
 	focus = {
 		id = TUR_Route_Snowmoon
-		icon = GFX_TUR_Route_Snowmoon
+		icon = GFX_goal_generic_party_bottle
 		cost = 10.00
 		prerequisite = {
 			focus = TUR_Congress_Vote
@@ -297,7 +297,7 @@
 	}
 	focus = {
 		id = TUR_Congress_Compromise
-		icon = GFX_TUR_Congress_Compromise
+		icon = GFX_goal_generic_council
 		cost = 10.00
 		prerequisite = {
 			focus = TUR_Congress_Vote
@@ -331,7 +331,7 @@
 
 	focus = {
 		id = TUR_Snowmoon_Dominance
-		icon = GFX_TUR_Snowmoon_Dominance
+		icon = GFX_goal_generic_political_purge
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Route_Snowmoon
@@ -348,7 +348,7 @@
 	}
 	focus = {
 		id = TUR_Union_Power_Share
-		icon = GFX_TUR_Union_Power_Share
+		icon = GFX_goal_generic_syndicalism
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Route_Snowmoon
@@ -366,7 +366,7 @@
 
 	focus = {
 		id = TUR_Party_Constitution
-		icon = GFX_TUR_Party_Constitution
+		icon = GFX_goal_generic_constitutional_guarantees
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Route_Eastern
@@ -386,7 +386,7 @@
 	}
 	focus = {
 		id = TUR_State_Apparatus
-		icon = GFX_TUR_State_Apparatus
+		icon = GFX_goal_generic_stable_government
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Route_Eastern
@@ -406,7 +406,7 @@
 	}
 	focus = {
 		id = TUR_Literacy_Campaign
-		icon = GFX_TUR_Literacy_Campaign
+		icon = GFX_goal_generic_culture2
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Party_Constitution
@@ -422,7 +422,7 @@
 	}
 	focus = {
 		id = TUR_Spring_Sowing
-		icon = GFX_TUR_Spring_Sowing
+		icon = GFX_goal_generic_rice_field
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Party_Constitution
@@ -440,7 +440,7 @@
 	}
 	focus = {
 		id = TUR_Rebuild_Anatolia
-		icon = GFX_TUR_Rebuild_Anatolia
+		icon = GFX_goal_generic_recovery
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Party_Constitution
@@ -473,7 +473,7 @@
 	}
 	focus = {
 		id = TUR_Reorganize_Revolutionary_Army
-		icon = GFX_TUR_Reorganize_Revolutionary_Army
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 7.00
 		x = 20
 		y = 8
@@ -488,7 +488,7 @@
 	}
 	focus = {
 		id = TUR_Red_Army_Reorganization
-		icon = GFX_TUR_Red_Army_Reorganization
+		icon = GFX_goal_generic_socialist_army
 		cost = 10.00
 		prerequisite = {
 			focus = TUR_Reorganize_Revolutionary_Army
@@ -517,7 +517,7 @@
 	}
 	focus = {
 		id = TUR_Retain_Old_Officers
-		icon = GFX_TUR_Retain_Old_Officers
+		icon = GFX_goal_generic_officer
 		cost = 10.00
 		prerequisite = {
 			focus = TUR_Reorganize_Revolutionary_Army
@@ -547,7 +547,7 @@
 	}
 	focus = {
 		id = TUR_Militia_Doctrine
-		icon = GFX_TUR_Militia_Doctrine
+		icon = GFX_goal_generic_paramilitary
 		cost = 10.00
 		prerequisite = {
 			focus = TUR_Reorganize_Revolutionary_Army
@@ -576,7 +576,7 @@
 	}
 	focus = {
 		id = TUR_Southern_Campaign
-		icon = GFX_TUR_Southern_Campaign
+		icon = GFX_goal_generic_council
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Reorganize_Revolutionary_Army
@@ -594,7 +594,7 @@
 	}
 	focus = {
 		id = TUR_Straits_Defense_Plans
-		icon = GFX_TUR_Straits_Defense_Plans
+		icon = GFX_goal_generic_castle
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Reorganize_Revolutionary_Army
@@ -608,7 +608,7 @@
 	}
 	focus = {
 		id = TUR_Revolutionary_Army_Unified
-		icon = GFX_TUR_Revolutionary_Army_Unified
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 10.00
 		prerequisite = {
 			focus = TUR_Red_Army_Reorganization
@@ -628,7 +628,7 @@
 	}
 	focus = {
 		id = TUR_Army_Professionalization
-		icon = GFX_TUR_Army_Professionalization
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Reorganize_Revolutionary_Army
@@ -642,7 +642,7 @@
 	}
 	focus = {
 		id = TUR_Veteran_NCO_Corps
-		icon = GFX_TUR_Veteran_NCO_Corps
+		icon = GFX_goal_generic_officer
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Army_Professionalization
@@ -656,7 +656,7 @@
 	}
 	focus = {
 		id = TUR_Officer_Academy_Reform
-		icon = GFX_TUR_Officer_Academy_Reform
+		icon = GFX_goal_generic_military_academy
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Army_Professionalization
@@ -670,7 +670,7 @@
 	}
 	focus = {
 		id = TUR_Veterans_Resettlement
-		icon = GFX_TUR_Veterans_Resettlement
+		icon = GFX_goal_generic_build_housing
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Veteran_NCO_Corps
@@ -685,7 +685,7 @@
 	}
 	focus = {
 		id = TUR_Standardized_Arsenal
-		icon = GFX_TUR_Standardized_Arsenal
+		icon = GFX_goal_generic_national_arsenal
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Officer_Academy_Reform
@@ -704,7 +704,7 @@
 	}
 	focus = {
 		id = TUR_Border_Guard_Forces
-		icon = GFX_TUR_Border_Guard_Forces
+		icon = GFX_goal_generic_council
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Veterans_Resettlement
@@ -718,7 +718,7 @@
 	}
 	focus = {
 		id = TUR_Motorization_Program
-		icon = GFX_TUR_Motorization_Program
+		icon = GFX_goal_generic_mechanized_infantry
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Standardized_Arsenal
@@ -736,7 +736,7 @@
 	}
 	focus = {
 		id = TUR_Fortress_Network
-		icon = GFX_TUR_Fortress_Network
+		icon = GFX_goal_generic_castle
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Border_Guard_Forces
@@ -750,7 +750,7 @@
 	}
 	focus = {
 		id = TUR_Logistics_Command
-		icon = GFX_TUR_Logistics_Command
+		icon = GFX_goal_generic_army_high_command
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Motorization_Program
@@ -764,7 +764,7 @@
 	}
 	focus = {
 		id = TUR_Combined_Arms_Staff
-		icon = GFX_TUR_Combined_Arms_Staff
+		icon = GFX_goal_generic_army_high_command
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Fortress_Network
@@ -781,7 +781,7 @@
 	}
 	focus = {
 		id = TUR_Shield_of_Revolution
-		icon = GFX_TUR_Shield_of_Revolution
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 10.00
 		prerequisite = {
 			focus = TUR_Combined_Arms_Staff
@@ -795,7 +795,7 @@
 	}
 	focus = {
 		id = TUR_Internationalist_Liaison
-		icon = GFX_TUR_Internationalist_Liaison
+		icon = GFX_goal_generic_army_cooperation
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Reorganize_Revolutionary_Army
@@ -809,7 +809,7 @@
 	}
 	focus = {
 		id = TUR_Western_Socialist_Mission
-		icon = GFX_TUR_Western_Socialist_Mission
+		icon = GFX_goal_generic_globe
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Internationalist_Liaison
@@ -825,7 +825,7 @@
 	}
 	focus = {
 		id = TUR_Aegean_Joint_Exercises
-		icon = GFX_TUR_Aegean_Joint_Exercises
+		icon = GFX_goal_generic_aegean_sea
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Internationalist_Liaison
@@ -839,7 +839,7 @@
 	}
 	focus = {
 		id = TUR_Italian_Air_Exchange
-		icon = GFX_TUR_Italian_Air_Exchange
+		icon = GFX_goal_generic_air_command
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Western_Socialist_Mission
@@ -853,7 +853,7 @@
 	}
 	focus = {
 		id = TUR_Anglo_French_Arms_Deal
-		icon = GFX_TUR_Anglo_French_Arms_Deal
+		icon = GFX_goal_generic_deals
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Aegean_Joint_Exercises
@@ -872,7 +872,7 @@
 	}
 	focus = {
 		id = TUR_Joint_Training_Camps
-		icon = GFX_TUR_Joint_Training_Camps
+		icon = GFX_goal_generic_army_training
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Italian_Air_Exchange
@@ -886,7 +886,7 @@
 	}
 	focus = {
 		id = TUR_American_Industrial_Mission
-		icon = GFX_TUR_American_Industrial_Mission
+		icon = GFX_goal_generic_foreign_investments
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Anglo_French_Arms_Deal
@@ -913,7 +913,7 @@
 	}
 	focus = {
 		id = TUR_Mediterranean_Fleet_Visits
-		icon = GFX_TUR_Mediterranean_Fleet_Visits
+		icon = GFX_goal_generic_naval_fleet_in_being
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Joint_Training_Camps
@@ -927,7 +927,7 @@
 	}
 	focus = {
 		id = TUR_Foreign_Instructor_Corps
-		icon = GFX_TUR_Foreign_Instructor_Corps
+		icon = GFX_goal_generic_officer
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_American_Industrial_Mission
@@ -941,7 +941,7 @@
 	}
 	focus = {
 		id = TUR_Socialist_Defense_Council
-		icon = GFX_TUR_Socialist_Defense_Council
+		icon = GFX_goal_generic_council
 		cost = 10.00
 		prerequisite = {
 			focus = TUR_Mediterranean_Fleet_Visits
@@ -960,7 +960,7 @@
 	}
 	focus = {
 		id = TUR_Defense_Industry_Board
-		icon = GFX_TUR_Defense_Industry_Board
+		icon = GFX_goal_generic_council
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Reorganize_Revolutionary_Army
@@ -987,7 +987,7 @@
 	}
 	focus = {
 		id = TUR_Rifle_Works_Expansion
-		icon = GFX_TUR_Rifle_Works_Expansion
+		icon = GFX_goal_generic_military_equipment
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Defense_Industry_Board
@@ -1014,7 +1014,7 @@
 	}
 	focus = {
 		id = TUR_Ammunition_Combines
-		icon = GFX_TUR_Ammunition_Combines
+		icon = GFX_goal_generic_munitions_factories
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Defense_Industry_Board
@@ -1041,7 +1041,7 @@
 	}
 	focus = {
 		id = TUR_Artillery_Repair_Works
-		icon = GFX_TUR_Artillery_Repair_Works
+		icon = GFX_goal_generic_artillery_factories
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Rifle_Works_Expansion
@@ -1059,7 +1059,7 @@
 	}
 	focus = {
 		id = TUR_Military_Truck_Plant
-		icon = GFX_TUR_Military_Truck_Plant
+		icon = GFX_goal_generic_mechanized_infantry
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Ammunition_Combines
@@ -1077,7 +1077,7 @@
 	}
 	focus = {
 		id = TUR_Field_Radio_Network
-		icon = GFX_TUR_Field_Radio_Network
+		icon = GFX_goal_generic_radio
 		cost = 5.00
 		prerequisite = {
 			focus = TUR_Artillery_Repair_Works
@@ -1091,7 +1091,7 @@
 	}
 	focus = {
 		id = TUR_Aircraft_Repair_Base
-		icon = GFX_TUR_Aircraft_Repair_Base
+		icon = GFX_goal_generic_airports
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Military_Truck_Plant
@@ -1105,7 +1105,7 @@
 	}
 	focus = {
 		id = TUR_Naval_Shipyard_Section
-		icon = GFX_TUR_Naval_Shipyard_Section
+		icon = GFX_goal_generic_shipyard
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Field_Radio_Network
@@ -1119,7 +1119,7 @@
 	}
 	focus = {
 		id = TUR_Military_Research_Institute
-		icon = GFX_TUR_Military_Research_Institute
+		icon = GFX_goal_generic_culture2
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Aircraft_Repair_Base
@@ -1133,7 +1133,7 @@
 	}
 	focus = {
 		id = TUR_Arms_Export_Board
-		icon = GFX_TUR_Arms_Export_Board
+		icon = GFX_goal_generic_positive_trade_relations_gold
 		cost = 7.00
 		prerequisite = {
 			focus = TUR_Naval_Shipyard_Section
@@ -1151,7 +1151,7 @@
 	}
 	focus = {
 		id = TUR_Red_Mediterranean_Army
-		icon = GFX_TUR_Red_Mediterranean_Army
+		icon = GFX_goal_generic_mediterranean
 		cost = 10.00
 		prerequisite = {
 			focus = TUR_Shield_of_Revolution
@@ -1180,7 +1180,7 @@
 	}
 	focus = {
 	id = TUR_Econ_Reconstruction
-	icon = GFX_TUR_Econ_Reconstruction
+	icon = GFX_goal_generic_recovery
 	cost = 5
 	x = 22
 	y = 9
@@ -1191,7 +1191,7 @@
 }
 	focus = {
 	id = TUR_Central_Bank_Charter
-	icon = GFX_TUR_Central_Bank_Charter
+	icon = GFX_goal_generic_banking_legislation
 	cost = 5
 	prerequisite = { focus = TUR_Econ_Reconstruction }
 	x = 22
@@ -1204,7 +1204,7 @@
 }
 	focus = {
 	id = TUR_Tax_Unification
-	icon = GFX_TUR_Tax_Unification
+	icon = GFX_goal_generic_banking_legislation
 	cost = 5
 	prerequisite = { focus = TUR_Central_Bank_Charter }
 	x = 22
@@ -1218,7 +1218,7 @@
 }
 	focus = {
 	id = TUR_Railway_Integration
-	icon = GFX_TUR_Railway_Integration
+	icon = GFX_goal_generic_railroad
 	cost = 5
 	prerequisite = { focus = TUR_Tax_Unification }
 	x = 22
@@ -1246,7 +1246,7 @@
 }
 	focus = {
 	id = TUR_Land_and_Water_Works
-	icon = GFX_TUR_Land_and_Water_Works
+	icon = GFX_goal_generic_canal
 	cost = 5
 	prerequisite = { focus = TUR_Railway_Integration }
 	x = 22
@@ -1274,7 +1274,7 @@
 }
 	focus = {
 	id = TUR_Economic_Roadmap
-	icon = GFX_TUR_Economic_Roadmap
+	icon = GFX_goal_generic_government_deals
 	cost = 5
 	prerequisite = { focus = TUR_Land_and_Water_Works }
 	x = 22
@@ -1286,7 +1286,7 @@
 }
 	focus = {
 	id = TUR_Central_Planning
-	icon = GFX_TUR_Central_Planning
+	icon = GFX_goal_generic_government_deals
 	cost = 5
 	prerequisite = { focus = TUR_Economic_Roadmap }
 	mutually_exclusive = { focus = TUR_State_Market }
@@ -1300,7 +1300,7 @@
 }
 	focus = {
 	id = TUR_State_Market
-	icon = GFX_TUR_State_Market
+	icon = GFX_goal_generic_market_socialism
 	cost = 5
 	prerequisite = { focus = TUR_Economic_Roadmap }
 	mutually_exclusive = { focus = TUR_Central_Planning }
@@ -1314,7 +1314,7 @@
 }
 	focus = {
 	id = TUR_Committee_Participation
-	icon = GFX_TUR_Committee_Participation
+	icon = GFX_goal_generic_council
 	cost = 4
 	prerequisite = { focus = TUR_Central_Planning }
 	mutually_exclusive = { focus = TUR_State_Ownership }
@@ -1328,7 +1328,7 @@
 }
 	focus = {
 	id = TUR_Factory_Committees
-	icon = GFX_TUR_Factory_Committees
+	icon = GFX_goal_generic_council
 	cost = 4
 	prerequisite = { focus = TUR_Committee_Participation }
 	x = 16
@@ -1340,7 +1340,7 @@
 }
 	focus = {
 	id = TUR_Production_Conferences
-	icon = GFX_TUR_Production_Conferences
+	icon = GFX_goal_generic_production
 	cost = 4
 	prerequisite = { focus = TUR_Committee_Participation }
 	x = 18
@@ -1354,7 +1354,7 @@
 }
 	focus = {
 	id = TUR_Workers_Audit_Councils
-	icon = GFX_TUR_Workers_Audit_Councils
+	icon = GFX_goal_generic_investigation
 	cost = 4
 	prerequisite = { focus = TUR_Factory_Committees }
 	x = 16
@@ -1366,7 +1366,7 @@
 }
 	focus = {
 	id = TUR_Collective_Bonus_System
-	icon = GFX_TUR_Collective_Bonus_System
+	icon = GFX_goal_generic_labour_legislation
 	cost = 4
 	prerequisite = { focus = TUR_Production_Conferences }
 	x = 18
@@ -1383,7 +1383,7 @@
 }
 	focus = {
 	id = TUR_Committee_Economy_Final
-	icon = GFX_TUR_Committee_Economy_Final
+	icon = GFX_goal_generic_council
 	cost = 5
 	prerequisite = { focus = TUR_Workers_Audit_Councils focus = TUR_Collective_Bonus_System }
 	x = 17
@@ -1398,7 +1398,7 @@
 }
 	focus = {
 	id = TUR_State_Ownership
-	icon = GFX_TUR_State_Ownership
+	icon = GFX_goal_generic_takeover_industries
 	cost = 4
 	prerequisite = { focus = TUR_Central_Planning }
 	mutually_exclusive = { focus = TUR_Committee_Participation }
@@ -1413,7 +1413,7 @@
 }
 	focus = {
 	id = TUR_Full_Nationalization
-	icon = GFX_TUR_Full_Nationalization
+	icon = GFX_goal_generic_takeover_industries
 	cost = 4
 	prerequisite = { focus = TUR_State_Ownership }
 	x = 20
@@ -1427,7 +1427,7 @@
 }
 	focus = {
 	id = TUR_State_Farms_System
-	icon = GFX_TUR_State_Farms_System
+	icon = GFX_goal_generic_agriculture
 	cost = 4
 	prerequisite = { focus = TUR_State_Ownership }
 	x = 22
@@ -1441,7 +1441,7 @@
 }
 	focus = {
 	id = TUR_Unified_Procurement
-	icon = GFX_TUR_Unified_Procurement
+	icon = GFX_goal_generic_government_deals
 	cost = 4
 	prerequisite = { focus = TUR_Full_Nationalization }
 	x = 20
@@ -1455,7 +1455,7 @@
 }
 	focus = {
 	id = TUR_Command_Investment
-	icon = GFX_TUR_Command_Investment
+	icon = GFX_goal_generic_council
 	cost = 4
 	prerequisite = { focus = TUR_State_Farms_System }
 	x = 22
@@ -1483,7 +1483,7 @@
 }
 	focus = {
 	id = TUR_Command_Economy_Final
-	icon = GFX_TUR_Command_Economy_Final
+	icon = GFX_goal_generic_market_socialism
 	cost = 5
 	prerequisite = { focus = TUR_Unified_Procurement focus = TUR_Command_Investment }
 	x = 21
@@ -1498,7 +1498,7 @@
 }
 	focus = {
 	id = TUR_Cooperative_Mode
-	icon = GFX_TUR_Cooperative_Mode
+	icon = GFX_goal_generic_solidarity
 	cost = 4
 	prerequisite = { focus = TUR_State_Market }
 	mutually_exclusive = { focus = TUR_Keynesian_Mode }
@@ -1513,7 +1513,7 @@
 }
 	focus = {
 	id = TUR_Handicraft_Cooperatives
-	icon = GFX_TUR_Handicraft_Cooperatives
+	icon = GFX_goal_generic_solidarity
 	cost = 4
 	prerequisite = { focus = TUR_Cooperative_Mode }
 	x = 24
@@ -1527,7 +1527,7 @@
 }
 	focus = {
 	id = TUR_Agricultural_Cooperatives
-	icon = GFX_TUR_Agricultural_Cooperatives
+	icon = GFX_goal_generic_agriculture
 	cost = 4
 	prerequisite = { focus = TUR_Cooperative_Mode }
 	x = 26
@@ -1541,7 +1541,7 @@
 }
 	focus = {
 	id = TUR_Cooperative_Credit_Union
-	icon = GFX_TUR_Cooperative_Credit_Union
+	icon = GFX_goal_generic_loans
 	cost = 4
 	prerequisite = { focus = TUR_Handicraft_Cooperatives }
 	x = 24
@@ -1553,7 +1553,7 @@
 }
 	focus = {
 	id = TUR_Cooperative_Markets
-	icon = GFX_TUR_Cooperative_Markets
+	icon = GFX_goal_generic_solidarity
 	cost = 4
 	prerequisite = { focus = TUR_Agricultural_Cooperatives }
 	x = 26
@@ -1567,7 +1567,7 @@
 }
 	focus = {
 	id = TUR_Cooperative_Economy_Final
-	icon = GFX_TUR_Cooperative_Economy_Final
+	icon = GFX_goal_generic_solidarity
 	cost = 5
 	prerequisite = { focus = TUR_Cooperative_Credit_Union focus = TUR_Cooperative_Markets }
 	x = 25
@@ -1582,7 +1582,7 @@
 }
 	focus = {
 	id = TUR_Keynesian_Mode
-	icon = GFX_TUR_Keynesian_Mode
+	icon = GFX_goal_generic_cash_stimulus_plan
 	cost = 4
 	prerequisite = { focus = TUR_State_Market }
 	mutually_exclusive = { focus = TUR_Cooperative_Mode }
@@ -1597,7 +1597,7 @@
 }
 	focus = {
 	id = TUR_State_Investment_Bank
-	icon = GFX_TUR_State_Investment_Bank
+	icon = GFX_goal_generic_banking_legislation
 	cost = 4
 	prerequisite = { focus = TUR_Keynesian_Mode }
 	x = 28
@@ -1622,7 +1622,7 @@
 }
 	focus = {
 	id = TUR_Public_Works_Campaign
-	icon = GFX_TUR_Public_Works_Campaign
+	icon = GFX_goal_generic_cash_stimulus_plan
 	cost = 4
 	prerequisite = { focus = TUR_Keynesian_Mode }
 	x = 30
@@ -1647,7 +1647,7 @@
 }
 	focus = {
 	id = TUR_Tariff_Protection_System
-	icon = GFX_TUR_Tariff_Protection_System
+	icon = GFX_goal_generic_positive_trade_relations_gold
 	cost = 4
 	prerequisite = { focus = TUR_State_Investment_Bank }
 	x = 28
@@ -1661,7 +1661,7 @@
 }
 	focus = {
 	id = TUR_Demand_Stimulus_Program
-	icon = GFX_TUR_Demand_Stimulus_Program
+	icon = GFX_goal_generic_cash_stimulus_plan
 	cost = 4
 	prerequisite = { focus = TUR_Public_Works_Campaign }
 	x = 30
@@ -1675,7 +1675,7 @@
 }
 	focus = {
 	id = TUR_Keynesian_Economy_Final
-	icon = GFX_TUR_Keynesian_Economy_Final
+	icon = GFX_goal_generic_cash_stimulus_plan
 	cost = 5
 	prerequisite = { focus = TUR_Tariff_Protection_System focus = TUR_Demand_Stimulus_Program }
 	x = 29
@@ -1691,7 +1691,7 @@
 	#—————— 海峡危机（事件 TNW_straits 门控分支，平时隐藏）——————
 	focus = {
 		id = TUR_STR_Root
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_goal_generic_crisis
 		cost = 1.00
 		x = 2
 		y = 0
@@ -1705,7 +1705,7 @@
 	}
 	focus = {
 		id = TUR_STR_Fortify
-		icon = GFX_goal_generic_fortify_city
+		icon = GFX_goal_generic_castle
 		cost = 2.00
 		prerequisite = {
 			focus = TUR_STR_Root
@@ -1722,7 +1722,7 @@
 	}
 	focus = {
 		id = TUR_STR_Appeal
-		icon = GFX_goal_generic_military_sphere
+		icon = GFX_goal_generic_globe
 		cost = 2.00
 		prerequisite = {
 			focus = TUR_STR_Root
@@ -1739,7 +1739,7 @@
 	}
 	focus = {
 		id = TUR_STR_Navy
-		icon = GFX_goal_generic_build_navy
+		icon = GFX_goal_generic_naval_fleet_in_being
 		cost = 2.00
 		prerequisite = {
 			focus = TUR_STR_Root
