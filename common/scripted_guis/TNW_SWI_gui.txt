@@ -2,25 +2,26 @@ scripted_gui = {
 	TNW_SWI_members_gui = {
 		context_type = decision_category
 		window_name = "TNW_SWI_members_gui_container"
+		dirty = SWI_gui_version
 
 		dynamic_lists = {
 			SWI_ruling_grid = {
 				array = SWI_ruling_array
-				index = SWI_ruling_index
+				index = ruling_idx
 				value = SWI_party_value
 				change_scope = no
 				entry_container = TNW_SWI_party_entry_ruling
 			}
 			SWI_opposition_grid = {
 				array = SWI_opposition_array
-				index = SWI_opposition_index
+				index = opposition_idx
 				value = SWI_party_value
 				change_scope = no
 				entry_container = TNW_SWI_party_entry_opposition
 			}
 			SWI_observer_grid = {
 				array = SWI_observer_array
-				index = SWI_observer_index
+				index = observer_idx
 				value = SWI_party_value
 				change_scope = no
 				entry_container = TNW_SWI_party_entry_observer

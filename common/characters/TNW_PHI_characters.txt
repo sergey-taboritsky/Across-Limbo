@@ -1,4 +1,4 @@
-﻿characters = {
+characters = {
 	#—— 领袖 ——
 	#西普里亚诺·西德（劳联首任主席，亲美工会派旗手，开局领导人）
 	PHI_cipriano_cid = {

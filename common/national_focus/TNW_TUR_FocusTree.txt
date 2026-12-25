@@ -1,4 +1,4 @@
-﻿focus_tree = {
+focus_tree = {
 	id = TUR_initial
 	country = {
 		factor = 0

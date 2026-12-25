@@ -1,4 +1,4 @@
-﻿TNW_straits_crisis_task = {
+TNW_straits_crisis_task = {
 	icon = GFX_decision_generic_police_action
 	visible = {
 		has_global_flag = TNW_straits_crisis_active

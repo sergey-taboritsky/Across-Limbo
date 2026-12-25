@@ -2,128 +2,224 @@ guiTypes = {
 	containerWindowType = {
 		name = "TNW_SWI_members_gui_container"
 		position = { x = 0 y = 0 }
-		size = { width = 450 height = 400 }
+		size = { width = 502 height = 400 }
 
-		background = {
-			name = "Background"
-			quadTextureSprite = "GFX_tiled_paper_bg2"
+		containerWindowType = {
+			name = "SWI_ruling_column"
+			position = { x = 0 y = 0 }
+			size = { width = 166 height = 400 }
+
+			buttonType = {
+				name = "SWI_ruling_title_hitbox"
+				spriteType = "GFX_SWI_title_hitbox"
+				position = { x = 0 y = 0 }
+				pdx_tooltip = "SWI_ruling_title_tt"
+			}
+
+			instantTextboxType = {
+				name = "SWI_ruling_title"
+				position = { x = 0 y = 0 }
+				font = "hoi_16mbs"
+				text = "SWI_ruling_title"
+				maxWidth = 166
+				maxHeight = 24
+				format = center
+				alwaystransparent = yes
+			}
+
+			containerWindowType = {
+				name = "SWI_ruling_list"
+				position = { x = 0 y = 24 }
+				size = { width = 166 height = 376 }
+				background = {
+					name = "Background"
+					quadTextureSprite = GFX_tiled_bg
+				}
+				margin = { top = 10 bottom = 15 }
+				verticalScrollbar = "right_vertical_slider"
+				vertical_scroll_step = 42
+				scroll_wheel_factor = 42
+				smooth_scrolling = yes
+
+				gridboxtype = {
+					name = "SWI_ruling_grid"
+					position = { x = 0 y = 0 }
+					size = { width = 100%% height = 100%% }
+					orientation = upper_left
+					slotsize = { width = 142 height = 42 }
+					max_slots_horizontal = 1
+				}
+			}
 		}
 
-		instantTextBoxType = {
-			name = "SWI_ruling_title"
-			position = { x = 0 y = 4 }
-			font = "hoi_16mbs"
-			text = "SWI_ruling_title"
-			maxWidth = 150
-			maxHeight = 20
-			format = center
-			pdx_tooltip = "SWI_ruling_title_tt"
+		containerWindowType = {
+			name = "SWI_opposition_column"
+			position = { x = 168 y = 0 }
+			size = { width = 166 height = 400 }
+
+			buttonType = {
+				name = "SWI_opposition_title_hitbox"
+				spriteType = "GFX_SWI_title_hitbox"
+				position = { x = 0 y = 0 }
+				pdx_tooltip = "SWI_opposition_title_tt"
+			}
+
+			instantTextboxType = {
+				name = "SWI_opposition_title"
+				position = { x = 0 y = 0 }
+				font = "hoi_16mbs"
+				text = "SWI_opposition_title"
+				maxWidth = 166
+				maxHeight = 24
+				format = center
+				alwaystransparent = yes
+			}
+
+			containerWindowType = {
+				name = "SWI_opposition_list"
+				position = { x = 0 y = 24 }
+				size = { width = 166 height = 376 }
+				background = {
+					name = "Background"
+					quadTextureSprite = GFX_tiled_bg
+				}
+				margin = { top = 10 bottom = 15 }
+				verticalScrollbar = "right_vertical_slider"
+				vertical_scroll_step = 42
+				scroll_wheel_factor = 42
+				smooth_scrolling = yes
+
+				gridboxtype = {
+					name = "SWI_opposition_grid"
+					position = { x = 0 y = 0 }
+					size = { width = 100%% height = 100%% }
+					orientation = upper_left
+					slotsize = { width = 142 height = 42 }
+					max_slots_horizontal = 1
+				}
+			}
 		}
 
-		gridboxtype = {
-			name = "SWI_ruling_grid"
-			position = { x = 0 y = 28 }
-			size = { width = 150 height = 100%% }
-			slotsize = { width = 150 height = 28 }
-			max_slots_horizontal = 1
-			max_slots_vertical = 13
-			add_horizontal = no
+		containerWindowType = {
+			name = "SWI_observer_column"
+			position = { x = 336 y = 0 }
+			size = { width = 166 height = 400 }
+
+			buttonType = {
+				name = "SWI_observer_title_hitbox"
+				spriteType = "GFX_SWI_title_hitbox"
+				position = { x = 0 y = 0 }
+				pdx_tooltip = "SWI_observer_title_tt"
+			}
+
+			instantTextboxType = {
+				name = "SWI_observer_title"
+				position = { x = 0 y = 0 }
+				font = "hoi_16mbs"
+				text = "SWI_observer_title"
+				maxWidth = 166
+				maxHeight = 24
+				format = center
+				alwaystransparent = yes
+			}
+
+			containerWindowType = {
+				name = "SWI_observer_list"
+				position = { x = 0 y = 24 }
+				size = { width = 166 height = 376 }
+				background = {
+					name = "Background"
+					quadTextureSprite = GFX_tiled_bg
+				}
+				margin = { top = 10 bottom = 15 }
+				verticalScrollbar = "right_vertical_slider"
+				vertical_scroll_step = 42
+				scroll_wheel_factor = 42
+				smooth_scrolling = yes
+
+				gridboxtype = {
+					name = "SWI_observer_grid"
+					position = { x = 0 y = 0 }
+					size = { width = 100%% height = 100%% }
+					orientation = upper_left
+					slotsize = { width = 142 height = 42 }
+					max_slots_horizontal = 1
+				}
+			}
 		}
 
-		instantTextBoxType = {
-			name = "SWI_opposition_title"
-			position = { x = 150 y = 4 }
-			font = "hoi_16mbs"
-			text = "SWI_opposition_title"
-			maxWidth = 150
-			maxHeight = 20
-			format = center
-			pdx_tooltip = "SWI_opposition_title_tt"
-		}
-
-		gridboxtype = {
-			name = "SWI_opposition_grid"
-			position = { x = 150 y = 28 }
-			size = { width = 150 height = 100%% }
-			slotsize = { width = 150 height = 28 }
-			max_slots_horizontal = 1
-			max_slots_vertical = 13
-			add_horizontal = no
-		}
-
-		instantTextBoxType = {
-			name = "SWI_observer_title"
-			position = { x = 300 y = 4 }
-			font = "hoi_16mbs"
-			text = "SWI_observer_title"
-			maxWidth = 150
-			maxHeight = 20
-			format = center
-			pdx_tooltip = "SWI_observer_title_tt"
-		}
-
-		gridboxtype = {
-			name = "SWI_observer_grid"
-			position = { x = 300 y = 28 }
-			size = { width = 150 height = 100%% }
-			slotsize = { width = 150 height = 28 }
-			max_slots_horizontal = 1
-			max_slots_vertical = 13
-			add_horizontal = no
-		}
 	}
 
 	containerWindowType = {
 		name = "TNW_SWI_party_entry_ruling"
 		position = { x = 0 y = 0 }
-		size = { width = 150 height = 28 }
+		size = { width = 142 height = 42 }
 		clipping = yes
+
+		buttonType = {
+			name = "SWI_party_entry_bg_ruling"
+			spriteType = "GFX_SWI_party_entry_bg"
+			pdx_tooltip = "SWI_party_entry_name"
+		}
 
 		instantTextboxType = {
 			name = "SWI_party_entry_name_ruling"
-			position = { x = 2 y = 2 }
+			position = { x = 2 y = 3 }
 			font = "hoi_16mbs"
-			text = "SWI_party_entry_name"
-			maxWidth = 146
-			maxHeight = 24
+			text = "[GetSWIPartyName]"
+			maxWidth = 138
+			maxHeight = 36
 			format = center
-			pdx_tooltip = "SWI_party_entry_name"
+			alwaystransparent = yes
 		}
 	}
 
 	containerWindowType = {
 		name = "TNW_SWI_party_entry_opposition"
 		position = { x = 0 y = 0 }
-		size = { width = 150 height = 28 }
+		size = { width = 142 height = 42 }
 		clipping = yes
+
+		buttonType = {
+			name = "SWI_party_entry_bg_opposition"
+			spriteType = "GFX_SWI_party_entry_bg"
+			pdx_tooltip = "SWI_party_entry_name"
+		}
 
 		instantTextboxType = {
 			name = "SWI_party_entry_name_opposition"
-			position = { x = 2 y = 2 }
+			position = { x = 2 y = 3 }
 			font = "hoi_16mbs"
-			text = "SWI_party_entry_name"
-			maxWidth = 146
-			maxHeight = 24
+			text = "[GetSWIPartyName]"
+			maxWidth = 138
+			maxHeight = 36
 			format = center
-			pdx_tooltip = "SWI_party_entry_name"
+			alwaystransparent = yes
 		}
 	}
 
 	containerWindowType = {
 		name = "TNW_SWI_party_entry_observer"
 		position = { x = 0 y = 0 }
-		size = { width = 150 height = 28 }
+		size = { width = 142 height = 42 }
 		clipping = yes
+
+		buttonType = {
+			name = "SWI_party_entry_bg_observer"
+			spriteType = "GFX_SWI_party_entry_bg"
+			pdx_tooltip = "SWI_party_entry_name"
+		}
 
 		instantTextboxType = {
 			name = "SWI_party_entry_name_observer"
-			position = { x = 2 y = 2 }
+			position = { x = 2 y = 3 }
 			font = "hoi_16mbs"
-			text = "SWI_party_entry_name"
-			maxWidth = 146
-			maxHeight = 24
+			text = "[GetSWIPartyName]"
+			maxWidth = 138
+			maxHeight = 36
 			format = center
-			pdx_tooltip = "SWI_party_entry_name"
+			alwaystransparent = yes
 		}
 	}
+
 }

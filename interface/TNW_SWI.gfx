@@ -1,0 +1,11 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_SWI_party_entry_bg"
+		textureFile = "gfx/interface/TNW_SWI_party_entry_bg.png"
+	}
+
+	spriteType = {
+		name = "GFX_SWI_title_hitbox"
+		textureFile = "gfx/interface/TNW_SWI_title_hitbox.png"
+	}
+}

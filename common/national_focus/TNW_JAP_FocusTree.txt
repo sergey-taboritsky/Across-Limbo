@@ -1,4 +1,4 @@
-﻿focus_tree = {
+focus_tree = {
 	id = JAP_initial
 	country = {
 		factor = 0

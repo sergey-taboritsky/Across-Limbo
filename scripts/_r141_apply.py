@@ -132,10 +132,11 @@ for col, title, x in cols:
 		gridboxtype = {{
 			name = "SWI_{col}_grid"
 			position = {{ x = {x} y = 28 }}
-			size = {{ width = 150 height = 100%% }}
+			size = {{ width = 150 height = 360 }}
 			slotsize = {{ width = 150 height = 28 }}
 			max_slots_horizontal = 1
 			max_slots_vertical = 13
+			format = "UPPER_LEFT"
 			add_horizontal = no
 		}}
 """
@@ -148,11 +149,16 @@ for col, _, _ in cols:
 		size = {{ width = 150 height = 28 }}
 		clipping = yes
 
+		background = {{
+			name = "Background"
+			quadTextureSprite = "GFX_tiled_paper_bg2"
+		}}
+
 		instantTextboxType = {{
 			name = "SWI_party_entry_name_{col}"
 			position = {{ x = 2 y = 2 }}
 			font = "hoi_16mbs"
-			text = "SWI_party_entry_name"
+			text = "[GetSWIPartyName]"
 			maxWidth = 146
 			maxHeight = 24
 			format = center

@@ -1,9 +1,34 @@
-﻿on_actions = {
-	# ROOT is country, this is ran for every country
+on_actions = {
+	# on_startup 作用域为 none，须用 every_country 逐国执行
 	on_startup = {
 		effect = {
-			# R141: 社会主义工人国际三栏名录初始化
-			TNW_SWI_init_effect = yes
+			# R141: 社会主义工人国际三栏名录初始化（on_startup 作用域为 none，内联 every_country，对齐 welcome）
+			every_country = {
+				clear_array = SWI_ruling_array
+				clear_array = SWI_opposition_array
+				clear_array = SWI_observer_array
+				add_to_array = { SWI_ruling_array = 1 }
+				add_to_array = { SWI_ruling_array = 2 }
+				add_to_array = { SWI_ruling_array = 3 }
+				add_to_array = { SWI_ruling_array = 4 }
+				add_to_array = { SWI_ruling_array = 5 }
+				add_to_array = { SWI_opposition_array = 6 }
+				add_to_array = { SWI_opposition_array = 7 }
+				add_to_array = { SWI_opposition_array = 8 }
+				add_to_array = { SWI_opposition_array = 9 }
+				add_to_array = { SWI_opposition_array = 10 }
+				add_to_array = { SWI_opposition_array = 11 }
+				add_to_array = { SWI_opposition_array = 12 }
+				add_to_array = { SWI_opposition_array = 13 }
+				add_to_array = { SWI_opposition_array = 14 }
+				add_to_array = { SWI_opposition_array = 15 }
+				add_to_array = { SWI_observer_array = 16 }
+				add_to_array = { SWI_observer_array = 17 }
+				add_to_array = { SWI_observer_array = 18 }
+				add_to_array = { SWI_observer_array = 19 }
+				set_variable = { SWI_init_done = 1 }
+				add_to_variable = { SWI_gui_version = 1 }
+			}
 #Econ Init
 			every_country = {
 
