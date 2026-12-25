@@ -112,6 +112,7 @@ country_event = {
 			set_country_flag = KOR_path_park
 			add_ideas = phalanstere_aligned_nation
 			remove_ideas = moscow_aligned_nation
+			TNW_SWI_KOR_communist_promote_effect = yes
 			country_event = { id = TNW_KOR.5 days = 150 }
 		}
 }

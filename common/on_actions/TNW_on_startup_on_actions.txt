@@ -2,6 +2,8 @@
 	# ROOT is country, this is ran for every country
 	on_startup = {
 		effect = {
+			# R141: 社会主义工人国际三栏名录初始化
+			TNW_SWI_init_effect = yes
 #Econ Init
 			every_country = {
 
