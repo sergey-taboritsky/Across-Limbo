@@ -34,9 +34,9 @@ MOD_FILES = [
 ]
 
 EXPECTED = {
-    "ruling": (5, [1, 2, 3, 4, 5]),
-    "opposition": (10, [6, 7, 8, 9, 10, 11, 12, 13, 14, 15]),
-    "observer": (4, [16, 17, 18, 19]),
+    "ruling": (23, list(range(1, 24))),
+    "opposition": (28, list(range(24, 52))),
+    "observer": (22, list(range(52, 74))),
 }
 ARRAYS = {
     "ruling": "SWI_ruling_array",
@@ -82,10 +82,10 @@ for col, (n, ids) in EXPECTED.items():
     check(got == ids, f"init {col} ids {got} == {ids}")
     check(f"clear_array = {arr}" in body, f"init {col} cleared")
     all_ids += got
-check(len(all_ids) == 19 and len(set(all_ids)) == 19, "19 unique party ids")
+check(len(all_ids) == 73 and len(set(all_ids)) == 73, "73 unique party ids")
 
 # 3. 两处 promote 效果
-for name, party_id in (("TNW_SWI_KOR_communist_promote_effect", 8), ("TNW_SWI_JAP_socialist_promote_effect", 11)):
+for name, party_id in (("TNW_SWI_KOR_communist_promote_effect", 43), ("TNW_SWI_JAP_socialist_promote_effect", 27)):
     m = re.search(rf"{name} = \{{(.*?)\n\}}", eff, re.S)
     check(bool(m), f"{name} exists")
     if m:
@@ -100,63 +100,10 @@ loc_keys = dict(re.findall(r'^\s*([A-Za-z0-9_]+):0?\s*"([^"]*)"', loc, re.M))
 check("check_variable = { v =" not in sloc, "no unbound default v variable")
 check("name = GetSWIPartyName" in sloc, "GetSWIPartyName defined")
 check("GetSWISlot_" not in sloc, "no fixed-slot remnants")
-check(f"check_variable = {{ SWI_party_value = 1 }}" in sloc, "defined_text value=1")
-check(f"localization_key = SWI_party_1" in sloc, "defined_text -> party 1")
-check(f"SWI_party_1" in loc_keys and loc_keys[f"SWI_party_1"], "loc SWI_party_1 non-empty")
-check(f"check_variable = {{ SWI_party_value = 2 }}" in sloc, "defined_text value=2")
-check(f"localization_key = SWI_party_2" in sloc, "defined_text -> party 2")
-check(f"SWI_party_2" in loc_keys and loc_keys[f"SWI_party_2"], "loc SWI_party_2 non-empty")
-check(f"check_variable = {{ SWI_party_value = 3 }}" in sloc, "defined_text value=3")
-check(f"localization_key = SWI_party_3" in sloc, "defined_text -> party 3")
-check(f"SWI_party_3" in loc_keys and loc_keys[f"SWI_party_3"], "loc SWI_party_3 non-empty")
-check(f"check_variable = {{ SWI_party_value = 4 }}" in sloc, "defined_text value=4")
-check(f"localization_key = SWI_party_4" in sloc, "defined_text -> party 4")
-check(f"SWI_party_4" in loc_keys and loc_keys[f"SWI_party_4"], "loc SWI_party_4 non-empty")
-check(f"check_variable = {{ SWI_party_value = 5 }}" in sloc, "defined_text value=5")
-check(f"localization_key = SWI_party_5" in sloc, "defined_text -> party 5")
-check(f"SWI_party_5" in loc_keys and loc_keys[f"SWI_party_5"], "loc SWI_party_5 non-empty")
-check(f"check_variable = {{ SWI_party_value = 6 }}" in sloc, "defined_text value=6")
-check(f"localization_key = SWI_party_6" in sloc, "defined_text -> party 6")
-check(f"SWI_party_6" in loc_keys and loc_keys[f"SWI_party_6"], "loc SWI_party_6 non-empty")
-check(f"check_variable = {{ SWI_party_value = 7 }}" in sloc, "defined_text value=7")
-check(f"localization_key = SWI_party_7" in sloc, "defined_text -> party 7")
-check(f"SWI_party_7" in loc_keys and loc_keys[f"SWI_party_7"], "loc SWI_party_7 non-empty")
-check(f"check_variable = {{ SWI_party_value = 8 }}" in sloc, "defined_text value=8")
-check(f"localization_key = SWI_party_8" in sloc, "defined_text -> party 8")
-check(f"SWI_party_8" in loc_keys and loc_keys[f"SWI_party_8"], "loc SWI_party_8 non-empty")
-check(f"check_variable = {{ SWI_party_value = 9 }}" in sloc, "defined_text value=9")
-check(f"localization_key = SWI_party_9" in sloc, "defined_text -> party 9")
-check(f"SWI_party_9" in loc_keys and loc_keys[f"SWI_party_9"], "loc SWI_party_9 non-empty")
-check(f"check_variable = {{ SWI_party_value = 10 }}" in sloc, "defined_text value=10")
-check(f"localization_key = SWI_party_10" in sloc, "defined_text -> party 10")
-check(f"SWI_party_10" in loc_keys and loc_keys[f"SWI_party_10"], "loc SWI_party_10 non-empty")
-check(f"check_variable = {{ SWI_party_value = 11 }}" in sloc, "defined_text value=11")
-check(f"localization_key = SWI_party_11" in sloc, "defined_text -> party 11")
-check(f"SWI_party_11" in loc_keys and loc_keys[f"SWI_party_11"], "loc SWI_party_11 non-empty")
-check(f"check_variable = {{ SWI_party_value = 12 }}" in sloc, "defined_text value=12")
-check(f"localization_key = SWI_party_12" in sloc, "defined_text -> party 12")
-check(f"SWI_party_12" in loc_keys and loc_keys[f"SWI_party_12"], "loc SWI_party_12 non-empty")
-check(f"check_variable = {{ SWI_party_value = 13 }}" in sloc, "defined_text value=13")
-check(f"localization_key = SWI_party_13" in sloc, "defined_text -> party 13")
-check(f"SWI_party_13" in loc_keys and loc_keys[f"SWI_party_13"], "loc SWI_party_13 non-empty")
-check(f"check_variable = {{ SWI_party_value = 14 }}" in sloc, "defined_text value=14")
-check(f"localization_key = SWI_party_14" in sloc, "defined_text -> party 14")
-check(f"SWI_party_14" in loc_keys and loc_keys[f"SWI_party_14"], "loc SWI_party_14 non-empty")
-check(f"check_variable = {{ SWI_party_value = 15 }}" in sloc, "defined_text value=15")
-check(f"localization_key = SWI_party_15" in sloc, "defined_text -> party 15")
-check(f"SWI_party_15" in loc_keys and loc_keys[f"SWI_party_15"], "loc SWI_party_15 non-empty")
-check(f"check_variable = {{ SWI_party_value = 16 }}" in sloc, "defined_text value=16")
-check(f"localization_key = SWI_party_16" in sloc, "defined_text -> party 16")
-check(f"SWI_party_16" in loc_keys and loc_keys[f"SWI_party_16"], "loc SWI_party_16 non-empty")
-check(f"check_variable = {{ SWI_party_value = 17 }}" in sloc, "defined_text value=17")
-check(f"localization_key = SWI_party_17" in sloc, "defined_text -> party 17")
-check(f"SWI_party_17" in loc_keys and loc_keys[f"SWI_party_17"], "loc SWI_party_17 non-empty")
-check(f"check_variable = {{ SWI_party_value = 18 }}" in sloc, "defined_text value=18")
-check(f"localization_key = SWI_party_18" in sloc, "defined_text -> party 18")
-check(f"SWI_party_18" in loc_keys and loc_keys[f"SWI_party_18"], "loc SWI_party_18 non-empty")
-check(f"check_variable = {{ SWI_party_value = 19 }}" in sloc, "defined_text value=19")
-check(f"localization_key = SWI_party_19" in sloc, "defined_text -> party 19")
-check(f"SWI_party_19" in loc_keys and loc_keys[f"SWI_party_19"], "loc SWI_party_19 non-empty")
+for i in range(1, 74):
+    check(f"check_variable = {{ SWI_party_value = {i} }}" in sloc, f"defined_text value={i}")
+    check(f"localization_key = SWI_party_{i}" in sloc, f"defined_text -> party {i}")
+    check(f"SWI_party_{i}" in loc_keys and loc_keys[f"SWI_party_{i}"], f"loc SWI_party_{i} non-empty")
 for title in ("SWI_ruling_title", "SWI_opposition_title", "SWI_observer_title", "SWI_party_entry_name"):
     check(title in loc_keys, f"loc {title}")
 
@@ -255,7 +202,7 @@ check("max_slots_horizontal = 1" in gui, "GUI max_slots_horizontal 1")
 check("max_slots_vertical" not in gui and "add_horizontal" not in gui, "no dynamic slot height / overlap params")
 check(gui.count('text = "[GetSWIPartyName]"') == 3, "GUI entry defined_text hook x3")
 check(gui.count("alwaystransparent = yes") == 6, "GUI title/entry alwaystransparent x6")
-check(all(re.search(r'^ SWI_party_' + str(i) + r':0 "\[[A-Z]{3}\.GetFlag\] ', loc, re.M) for i in range(1, 20)), "19 party flags in loc")
+check(all(re.search(r'^ SWI_party_' + str(i) + r':0 "\[[A-Z]{3}\.GetFlag\] ', loc, re.M) for i in range(1, 74)), "73 party flags in loc")
 check("SWI_diag_static_text" not in gui and "GetSWIDiag" not in gui, "GUI diagnostic removed")
 
 # 6. 三处触发

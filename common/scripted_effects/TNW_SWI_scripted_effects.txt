@@ -9,49 +9,101 @@ TNW_SWI_init_effect = {
 		clear_array = SWI_opposition_array
 		clear_array = SWI_observer_array
 
-		# ruling: 1, 2, 3, 4, 5
+		# 执政党: 1..23
 		add_to_array = { SWI_ruling_array = 1 }
 		add_to_array = { SWI_ruling_array = 2 }
 		add_to_array = { SWI_ruling_array = 3 }
 		add_to_array = { SWI_ruling_array = 4 }
 		add_to_array = { SWI_ruling_array = 5 }
-
-		# opposition: 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
-		add_to_array = { SWI_opposition_array = 6 }
-		add_to_array = { SWI_opposition_array = 7 }
-		add_to_array = { SWI_opposition_array = 8 }
-		add_to_array = { SWI_opposition_array = 9 }
-		add_to_array = { SWI_opposition_array = 10 }
-		add_to_array = { SWI_opposition_array = 11 }
-		add_to_array = { SWI_opposition_array = 12 }
-		add_to_array = { SWI_opposition_array = 13 }
-		add_to_array = { SWI_opposition_array = 14 }
-		add_to_array = { SWI_opposition_array = 15 }
-
-		# observer: 16, 17, 18, 19
-		add_to_array = { SWI_observer_array = 16 }
-		add_to_array = { SWI_observer_array = 17 }
-		add_to_array = { SWI_observer_array = 18 }
-		add_to_array = { SWI_observer_array = 19 }
+		add_to_array = { SWI_ruling_array = 6 }
+		add_to_array = { SWI_ruling_array = 7 }
+		add_to_array = { SWI_ruling_array = 8 }
+		add_to_array = { SWI_ruling_array = 9 }
+		add_to_array = { SWI_ruling_array = 10 }
+		add_to_array = { SWI_ruling_array = 11 }
+		add_to_array = { SWI_ruling_array = 12 }
+		add_to_array = { SWI_ruling_array = 13 }
+		add_to_array = { SWI_ruling_array = 14 }
+		add_to_array = { SWI_ruling_array = 15 }
+		add_to_array = { SWI_ruling_array = 16 }
+		add_to_array = { SWI_ruling_array = 17 }
+		add_to_array = { SWI_ruling_array = 18 }
+		add_to_array = { SWI_ruling_array = 19 }
+		add_to_array = { SWI_ruling_array = 20 }
+		add_to_array = { SWI_ruling_array = 21 }
+		add_to_array = { SWI_ruling_array = 22 }
+		add_to_array = { SWI_ruling_array = 23 }
+		# 在野党: 24..51
+		add_to_array = { SWI_opposition_array = 24 }
+		add_to_array = { SWI_opposition_array = 25 }
+		add_to_array = { SWI_opposition_array = 26 }
+		add_to_array = { SWI_opposition_array = 27 }
+		add_to_array = { SWI_opposition_array = 28 }
+		add_to_array = { SWI_opposition_array = 29 }
+		add_to_array = { SWI_opposition_array = 30 }
+		add_to_array = { SWI_opposition_array = 31 }
+		add_to_array = { SWI_opposition_array = 32 }
+		add_to_array = { SWI_opposition_array = 33 }
+		add_to_array = { SWI_opposition_array = 34 }
+		add_to_array = { SWI_opposition_array = 35 }
+		add_to_array = { SWI_opposition_array = 36 }
+		add_to_array = { SWI_opposition_array = 37 }
+		add_to_array = { SWI_opposition_array = 38 }
+		add_to_array = { SWI_opposition_array = 39 }
+		add_to_array = { SWI_opposition_array = 40 }
+		add_to_array = { SWI_opposition_array = 41 }
+		add_to_array = { SWI_opposition_array = 42 }
+		add_to_array = { SWI_opposition_array = 43 }
+		add_to_array = { SWI_opposition_array = 44 }
+		add_to_array = { SWI_opposition_array = 45 }
+		add_to_array = { SWI_opposition_array = 46 }
+		add_to_array = { SWI_opposition_array = 47 }
+		add_to_array = { SWI_opposition_array = 48 }
+		add_to_array = { SWI_opposition_array = 49 }
+		add_to_array = { SWI_opposition_array = 50 }
+		add_to_array = { SWI_opposition_array = 51 }
+		# 观察员: 52..73
+		add_to_array = { SWI_observer_array = 52 }
+		add_to_array = { SWI_observer_array = 53 }
+		add_to_array = { SWI_observer_array = 54 }
+		add_to_array = { SWI_observer_array = 55 }
+		add_to_array = { SWI_observer_array = 56 }
+		add_to_array = { SWI_observer_array = 57 }
+		add_to_array = { SWI_observer_array = 58 }
+		add_to_array = { SWI_observer_array = 59 }
+		add_to_array = { SWI_observer_array = 60 }
+		add_to_array = { SWI_observer_array = 61 }
+		add_to_array = { SWI_observer_array = 62 }
+		add_to_array = { SWI_observer_array = 63 }
+		add_to_array = { SWI_observer_array = 64 }
+		add_to_array = { SWI_observer_array = 65 }
+		add_to_array = { SWI_observer_array = 66 }
+		add_to_array = { SWI_observer_array = 67 }
+		add_to_array = { SWI_observer_array = 68 }
+		add_to_array = { SWI_observer_array = 69 }
+		add_to_array = { SWI_observer_array = 70 }
+		add_to_array = { SWI_observer_array = 71 }
+		add_to_array = { SWI_observer_array = 72 }
+		add_to_array = { SWI_observer_array = 73 }
 		set_variable = { SWI_init_done = 1 }
 		add_to_variable = { SWI_gui_version = 1 }
 	}
 }
 
-# 韩共上台（TNW_KOR.4.g / KOR_path_park）：韩国共产党 8 在野党 -> 执政党
+# 韩共上台（TNW_KOR.4.g / KOR_path_park）：韩国共产党 43 在野党 -> 执政党
 TNW_SWI_KOR_communist_promote_effect = {
 	every_country = {
-		remove_from_array = { SWI_opposition_array = 8 }
-		add_to_array = { SWI_ruling_array = 8 }
+		remove_from_array = { SWI_opposition_array = 43 }
+		add_to_array = { SWI_ruling_array = 43 }
 		add_to_variable = { SWI_gui_version = 1 }
 	}
 }
 
-# 南日本完成首次选举（米山提携政府 / 社会革命一段论）：日本社会党 11 在野党 -> 执政党
+# 南日本完成首次选举（米山提携政府 / 社会革命一段论）：日本社会党 27 在野党 -> 执政党
 TNW_SWI_JAP_socialist_promote_effect = {
 	every_country = {
-		remove_from_array = { SWI_opposition_array = 11 }
-		add_to_array = { SWI_ruling_array = 11 }
+		remove_from_array = { SWI_opposition_array = 27 }
+		add_to_array = { SWI_ruling_array = 27 }
 		add_to_variable = { SWI_gui_version = 1 }
 	}
 }

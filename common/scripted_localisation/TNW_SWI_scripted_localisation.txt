@@ -115,6 +115,329 @@ defined_text = {
 		localization_key = SWI_party_19
 	}
 	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 20 }
+		}
+		localization_key = SWI_party_20
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 21 }
+		}
+		localization_key = SWI_party_21
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 22 }
+		}
+		localization_key = SWI_party_22
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 23 }
+		}
+		localization_key = SWI_party_23
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 24 }
+		}
+		localization_key = SWI_party_24
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 25 }
+		}
+		localization_key = SWI_party_25
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 26 }
+		}
+		localization_key = SWI_party_26
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 27 }
+		}
+		localization_key = SWI_party_27
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 28 }
+		}
+		localization_key = SWI_party_28
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 29 }
+		}
+		localization_key = SWI_party_29
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 30 }
+		}
+		localization_key = SWI_party_30
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 31 }
+		}
+		localization_key = SWI_party_31
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 32 }
+		}
+		localization_key = SWI_party_32
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 33 }
+		}
+		localization_key = SWI_party_33
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 34 }
+		}
+		localization_key = SWI_party_34
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 35 }
+		}
+		localization_key = SWI_party_35
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 36 }
+		}
+		localization_key = SWI_party_36
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 37 }
+		}
+		localization_key = SWI_party_37
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 38 }
+		}
+		localization_key = SWI_party_38
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 39 }
+		}
+		localization_key = SWI_party_39
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 40 }
+		}
+		localization_key = SWI_party_40
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 41 }
+		}
+		localization_key = SWI_party_41
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 42 }
+		}
+		localization_key = SWI_party_42
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 43 }
+		}
+		localization_key = SWI_party_43
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 44 }
+		}
+		localization_key = SWI_party_44
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 45 }
+		}
+		localization_key = SWI_party_45
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 46 }
+		}
+		localization_key = SWI_party_46
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 47 }
+		}
+		localization_key = SWI_party_47
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 48 }
+		}
+		localization_key = SWI_party_48
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 49 }
+		}
+		localization_key = SWI_party_49
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 50 }
+		}
+		localization_key = SWI_party_50
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 51 }
+		}
+		localization_key = SWI_party_51
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 52 }
+		}
+		localization_key = SWI_party_52
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 53 }
+		}
+		localization_key = SWI_party_53
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 54 }
+		}
+		localization_key = SWI_party_54
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 55 }
+		}
+		localization_key = SWI_party_55
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 56 }
+		}
+		localization_key = SWI_party_56
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 57 }
+		}
+		localization_key = SWI_party_57
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 58 }
+		}
+		localization_key = SWI_party_58
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 59 }
+		}
+		localization_key = SWI_party_59
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 60 }
+		}
+		localization_key = SWI_party_60
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 61 }
+		}
+		localization_key = SWI_party_61
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 62 }
+		}
+		localization_key = SWI_party_62
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 63 }
+		}
+		localization_key = SWI_party_63
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 64 }
+		}
+		localization_key = SWI_party_64
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 65 }
+		}
+		localization_key = SWI_party_65
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 66 }
+		}
+		localization_key = SWI_party_66
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 67 }
+		}
+		localization_key = SWI_party_67
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 68 }
+		}
+		localization_key = SWI_party_68
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 69 }
+		}
+		localization_key = SWI_party_69
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 70 }
+		}
+		localization_key = SWI_party_70
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 71 }
+		}
+		localization_key = SWI_party_71
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 72 }
+		}
+		localization_key = SWI_party_72
+	}
+	text = {
+		trigger = {
+			check_variable = { SWI_party_value = 73 }
+		}
+		localization_key = SWI_party_73
+	}
 		localization_key = ""
 	}
 }
