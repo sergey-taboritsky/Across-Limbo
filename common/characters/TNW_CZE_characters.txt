@@ -1,6 +1,11 @@
 characters = {
 	CZE_edvard_benesh = {
 		name = CZE_edvard_benesh
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_CZE_edvard_benesh
+			}
+		}
 		country_leader = {
 			desc = CZE_edvard_benesh_desc
 			ideology = Social_democratic

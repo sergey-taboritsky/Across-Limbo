@@ -3,17 +3,18 @@ state={
 	name="STATE_946"
 
 	history={
-		owner = IRQ
+		owner = ASH
 		victory_points = {
-			13323 1
+			13794 1 
 		}
-		add_core_of = IRQ
+		victory_points = {
+			13792 2 
+		}
+		add_core_of = ASH
 
 	}
 	
-	provinces={
-		4951 12855 13314 13323 14668 
-	}
+	provinces={12787 13790 13792 13793 13794 13795 }
 	manpower=22842
 	buildings_max_level_factor=1.000
 	state_category=wasteland

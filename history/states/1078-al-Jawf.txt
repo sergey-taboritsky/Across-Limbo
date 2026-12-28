@@ -12,13 +12,17 @@ state={
 			infrastructure = 1
 
 		}
+		victory_points = {
+			4440 1 
+		}
+		victory_points = {
+			13323 1 
+		}
 		add_core_of = SAU
 
 	}
 
-	provinces={
-		4974 5058 7970 8101 10815 10901 12455 12749 13589 13590 13591 15116
-	}
+	provinces={4440 4974 5058 7970 8101 10815 10901 12455 12749 12855 13314 13323 13589 13590 13591 15116 }
 	manpower=272930
 	buildings_max_level_factor=1.000
 	state_category=pastoral

@@ -30,9 +30,7 @@ state={
 
 	}
 	
-	provinces={
-		12046 12372 12413 12839 13328 13329 13330 15144 10744
-	}
+	provinces={4951 10744 12046 12372 12413 12839 13328 13329 13330 14668 15144 }
 	manpower=171148
 	buildings_max_level_factor=1.000
 	state_category=pastoral

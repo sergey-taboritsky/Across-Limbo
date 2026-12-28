@@ -9,13 +9,7 @@ state={
 			10862 5
 		}
 		victory_points = {
-			13792 2
-		}
-		victory_points = {
 			12742 2
-		}
-		victory_points = {
-			13794 1
 		}
 		buildings = {
 			infrastructure = 1
@@ -29,9 +23,7 @@ state={
 
 	}
 
-	provinces={
-		10862 12742 12787 13788 13789 13790 13791 13792 13793 13794 13795 
-	}
+	provinces={10862 12742 13788 13789 13791 }
 	manpower=3536905
 	buildings_max_level_factor=1.000
 	state_category=rural

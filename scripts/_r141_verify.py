@@ -202,7 +202,8 @@ check("max_slots_horizontal = 1" in gui, "GUI max_slots_horizontal 1")
 check("max_slots_vertical" not in gui and "add_horizontal" not in gui, "no dynamic slot height / overlap params")
 check(gui.count('text = "[GetSWIPartyName]"') == 3, "GUI entry defined_text hook x3")
 check(gui.count("alwaystransparent = yes") == 6, "GUI title/entry alwaystransparent x6")
-check(all(re.search(r'^ SWI_party_' + str(i) + r':0 "\[[A-Z]{3}\.GetFlag\] ', loc, re.M) for i in range(1, 74)), "73 party flags in loc")
+# 用户 R143 手动修订口径：国旗与中文之间不留空格，且省略 :0 版本标记
+check(all(re.search(r'^ SWI_party_' + str(i) + r': "\[[A-Z]{3}\.GetFlag\][^\s]', loc, re.M) for i in range(1, 74)), "73 party flags in loc")
 check("SWI_diag_static_text" not in gui and "GetSWIDiag" not in gui, "GUI diagnostic removed")
 
 # 6. 三处触发
@@ -237,9 +238,10 @@ check("TNW_SWI_JAP_socialist_promote_effect = yes" in a_jap, "AL_HBS JAP promote
 
 
 
-# 全仓字节硬规：common/** 禁止 BOM、纯 CRLF（BOM 会导致 HOI4 整文件解析失败）
+# 全仓字节硬规：common/** 禁止 BOM、纯 CRLF、花括号配平（BOM/缺括号会导致 HOI4 整文件解析失败）
 def check_no_bom_in_common():
     bad = []
+    unbalanced = []
     for p in sorted((ROOT / "common").rglob("*")):
         if not p.is_file():
             continue
@@ -247,10 +249,23 @@ def check_no_bom_in_common():
         if b.startswith(b"\xef\xbb\xbf"):
             bad.append(p.relative_to(ROOT).as_posix())
         assert b"\n" not in b.replace(b"\r\n", b""), p
+        if p.suffix == ".txt":
+            t = b.decode("utf-8-sig", errors="replace").replace("\r\n", "\n")
+            t = "\n".join(re.sub(r"#.*$", "", ln) for ln in t.split("\n"))
+            if t.count("{") != t.count("}"):
+                unbalanced.append((p.relative_to(ROOT).as_posix(), t.count("{"), t.count("}")))
     check(not bad, f"common/** BOM = 0 (found {bad})")
+    check(not unbalanced, f"common/** balanced braces (found {unbalanced})")
 
 
 check_no_bom_in_common()
+# 本地化语言根键硬规
+bad_loc = []
+for p in sorted((ROOT / "localisation").rglob("*.yml")):
+    b = p.read_bytes()
+    if not b.startswith(b"\xef\xbb\xbf" + b"l_simp_chinese:"):
+        bad_loc.append(p.relative_to(ROOT).as_posix())
+check(not bad_loc, f"localisation/** root key (found {bad_loc})")
 # GFX 注册硬规：顶层必须 spriteTypes = {}，GUI 自定义 sprite 全部已注册
 gfx = (ROOT / "interface/TNW_SWI.gfx").read_text(encoding="utf-8")
 check(gfx.startswith("spriteTypes = {"), "SWI gfx has spriteTypes wrapper")
