@@ -1,0 +1,1531 @@
+# R161: 加纳国策树（AL加纳.drawio 76 节点 / 110 连线 1:1 实装；6 条双向箭头=互斥）
+# 效果按本仓法国国策标准：cost / icon / completion_reward(log + custom_effect_tooltip + 变量与flag) / prerequisite / mutually_exclusive / x / y
+# 地域口径仅含「下沃尔特统一」（阿肯族领地／洛美方向／达戈姆巴），不涉及上沃尔特或 VOL。
+focus_tree = {
+	id = GHA_initial
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = GHA
+		}
+	}
+	default = yes
+	continuous_focus_position = { x = 1 y = 40 }
+
+	### 扩张行政委员会
+	focus = {
+		id = GHA_expand_executive_council
+		cost = 3
+		icon = GFX_goal_generic_council
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_expand_executive_council"
+			custom_effect_tooltip = GHA_expand_executive_council_tt
+			add_political_power = 20
+			add_stability = 5
+			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
+			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		x = 0
+		y = 0
+	}
+
+	### 重订可可收入主权法案
+	focus = {
+		id = GHA_revise_cocoa_revenue_act
+		cost = 2
+		icon = GFX_goal_generic_coffee_exports
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_revise_cocoa_revenue_act"
+			custom_effect_tooltip = GHA_revise_cocoa_revenue_act_tt
+			set_country_flag = GHA_cocoa_settlement_active_flag
+			unlock_decision_category_tooltip = GHA_cocoa_settlement_decision_category
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_expand_executive_council }
+		x = -2
+		y = 2
+	}
+
+	### 清算西非商人联盟的账务
+	focus = {
+		id = GHA_liquidate_awam_accounts
+		cost = 2
+		icon = GFX_goal_generic_banking_legislation
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_liquidate_awam_accounts"
+			custom_effect_tooltip = GHA_liquidate_awam_accounts_tt
+			set_country_flag = GHA_awam_ledger_open_flag
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_expand_executive_council }
+		x = 2
+		y = 2
+	}
+
+	### 转正罢工委员会
+	focus = {
+		id = GHA_turn_strike_committee_legal
+		cost = 3
+		icon = GFX_goal_generic_union_agreement
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_turn_strike_committee_legal"
+			custom_effect_tooltip = GHA_turn_strike_committee_legal_tt
+			set_country_flag = GHA_rdf_active_flag
+			unlock_decision_category_tooltip = GHA_revolutionary_front_decision_category
+			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
+			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_stability_var value = -0.02 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_revise_cocoa_revenue_act }
+		prerequisite = { focus = GHA_liquidate_awam_accounts }
+		x = 0
+		y = 4
+	}
+
+	### 安置革命老兵
+	focus = {
+		id = GHA_settle_revolution_veterans
+		cost = 2
+		icon = GFX_goal_generic_volunteer_alliance
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_settle_revolution_veterans"
+			custom_effect_tooltip = GHA_settle_revolution_veterans_tt
+			add_stability = 3
+			add_to_variable = { var = GHA_pdf_conscription_var value = 0.02 }
+			clamp_variable = { var = GHA_pdf_conscription_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_war_support_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_turn_strike_committee_legal }
+		x = -4
+		y = 6
+	}
+
+	### 留任英裔事务官
+	focus = {
+		id = GHA_retain_british_officials
+		cost = 2
+		icon = GFX_goal_generic_civil_service
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_retain_british_officials"
+			custom_effect_tooltip = GHA_retain_british_officials_tt
+			add_political_power = -10
+			add_stability = 5
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_supply_var value = 0.02 }
+			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_turn_strike_committee_legal }
+		mutually_exclusive = { focus = GHA_purge_civil_service }
+		x = 0
+		y = 6
+	}
+
+	### 清洗公务员系统
+	focus = {
+		id = GHA_purge_civil_service
+		cost = 2
+		icon = GFX_goal_generic_purge_bureaucracy
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_purge_civil_service"
+			custom_effect_tooltip = GHA_purge_civil_service_tt
+			add_political_power = 15
+			add_stability = -5
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_org_var value = -0.02 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_turn_strike_committee_legal }
+		mutually_exclusive = { focus = GHA_retain_british_officials }
+		x = 4
+		y = 6
+	}
+
+	### 国家化革命军队纠察队
+	focus = {
+		id = GHA_nationalize_revolutionary_pickets
+		cost = 3
+		icon = GFX_goal_generic_reform_socialist_army
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_nationalize_revolutionary_pickets"
+			custom_effect_tooltip = GHA_nationalize_revolutionary_pickets_tt
+			set_country_flag = GHA_pdf_active_flag
+			unlock_decision_category_tooltip = GHA_peoples_defence_force_decision_category
+			army_experience = 5
+			add_to_variable = { var = GHA_pdf_org_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_readiness_var value = 1 }
+			clamp_variable = { var = GHA_pdf_readiness_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_settle_revolution_veterans }
+		prerequisite = { focus = GHA_retain_british_officials }
+		prerequisite = { focus = GHA_purge_civil_service }
+		x = 0
+		y = 8
+	}
+
+	### 召开特别党代会
+	focus = {
+		id = GHA_extraordinary_party_congress
+		cost = 3
+		icon = GFX_goal_generic_party_bottle
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_extraordinary_party_congress"
+			custom_effect_tooltip = GHA_extraordinary_party_congress_tt
+			add_political_power = 25
+			add_stability = -5
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.05 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_nationalize_revolutionary_pickets }
+		mutually_exclusive = { focus = GHA_parliamentary_elections }
+		mutually_exclusive = { focus = GHA_third_constitutionalist_campaign }
+		x = -16
+		y = 10
+	}
+
+	### 落实议会选举
+	focus = {
+		id = GHA_parliamentary_elections
+		cost = 3
+		icon = GFX_goal_generic_elections
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_parliamentary_elections"
+			custom_effect_tooltip = GHA_parliamentary_elections_tt
+			add_stability = 10
+			add_political_power = 15
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
+			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
+		}
+		prerequisite = { focus = GHA_nationalize_revolutionary_pickets }
+		mutually_exclusive = { focus = GHA_extraordinary_party_congress }
+		mutually_exclusive = { focus = GHA_third_constitutionalist_campaign }
+		x = 0
+		y = 10
+	}
+
+	### 第三次护宪运动
+	focus = {
+		id = GHA_third_constitutionalist_campaign
+		cost = 3
+		icon = GFX_goal_generic_martial_law
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_third_constitutionalist_campaign"
+			custom_effect_tooltip = GHA_third_constitutionalist_campaign_tt
+			add_stability = 8
+			add_political_power = 10
+			add_to_variable = { var = GHA_pdf_org_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_nationalize_revolutionary_pickets }
+		mutually_exclusive = { focus = GHA_extraordinary_party_congress }
+		mutually_exclusive = { focus = GHA_parliamentary_elections }
+		x = 16
+		y = 10
+	}
+
+	### 总统恩克鲁玛
+	focus = {
+		id = GHA_president_nkrumah
+		cost = 3
+		icon = GFX_goal_generic_revolutionary_government
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_president_nkrumah"
+			custom_effect_tooltip = GHA_president_nkrumah_tt
+			set_country_flag = GHA_nkrumah_presidency_flag
+			remove_ideas = GHA_provisional_revolution_government
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.05 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_war_support_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_extraordinary_party_congress }
+		x = -18
+		y = 12
+	}
+
+	### 总理帕德莫尔
+	focus = {
+		id = GHA_prime_minister_padmore
+		cost = 3
+		icon = GFX_goal_generic_Communist_Discourse
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_prime_minister_padmore"
+			custom_effect_tooltip = GHA_prime_minister_padmore_tt
+			set_country_flag = GHA_padmore_premiership_flag
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.05 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_drift_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_war_support_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_extraordinary_party_congress }
+		x = -14
+		y = 12
+	}
+
+	### 实权归于总统
+	focus = {
+		id = GHA_presidential_power_vested
+		cost = 3
+		icon = GFX_goal_generic_stable_government
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_presidential_power_vested"
+			custom_effect_tooltip = GHA_presidential_power_vested_tt
+			set_country_flag = GHA_mills_vested_power_flag
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.05 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_parliamentary_elections }
+		mutually_exclusive = { focus = GHA_first_danquah_cabinet }
+		x = -2
+		y = 12
+	}
+
+	### 第一届丹夸内阁
+	focus = {
+		id = GHA_first_danquah_cabinet
+		cost = 3
+		icon = GFX_goal_generic_parliament
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_first_danquah_cabinet"
+			custom_effect_tooltip = GHA_first_danquah_cabinet_tt
+			set_country_flag = GHA_danquah_cabinet_flag
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_consumer_goods_var value = -0.02 }
+			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_parliamentary_elections }
+		mutually_exclusive = { focus = GHA_presidential_power_vested }
+		x = 2
+		y = 12
+	}
+
+	### 组建看守内阁
+	focus = {
+		id = GHA_caretaker_cabinet
+		cost = 3
+		icon = GFX_goal_generic_government_centralised_icon
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_caretaker_cabinet"
+			custom_effect_tooltip = GHA_caretaker_cabinet_tt
+			set_country_flag = GHA_caretaker_cabinet_flag
+			remove_ideas = GHA_provisional_revolution_government
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.05 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_org_var value = 0.02 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_third_constitutionalist_campaign }
+		x = 16
+		y = 12
+	}
+
+	### 接入国际非洲事务局
+	focus = {
+		id = GHA_join_iasb
+		cost = 2
+		icon = GFX_goal_generic_globe
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_join_iasb"
+			custom_effect_tooltip = GHA_join_iasb_tt
+			add_political_power = 10
+			add_to_variable = { var = GHA_rdf_opinion_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_drift_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_president_nkrumah }
+		prerequisite = { focus = GHA_prime_minister_padmore }
+		x = -16
+		y = 14
+	}
+
+	### 反对新托管
+	focus = {
+		id = GHA_oppose_new_trusteeship
+		cost = 2
+		icon = GFX_goal_generic_bulwark_against_colonialism
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_oppose_new_trusteeship"
+			custom_effect_tooltip = GHA_oppose_new_trusteeship_tt
+			set_country_flag = GHA_anti_new_trusteeship_flag
+			add_to_variable = { var = GHA_rdf_drift_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_resistance_var value = -0.03 }
+			clamp_variable = { var = GHA_rdf_resistance_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_war_support_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_prime_minister_padmore }
+		x = -20
+		y = 14
+	}
+
+	### 没收亲德商盟资产
+	focus = {
+		id = GHA_confiscate_pro_german_assets
+		cost = 2
+		icon = GFX_goal_generic_seize_money
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_confiscate_pro_german_assets"
+			custom_effect_tooltip = GHA_confiscate_pro_german_assets_tt
+			add_political_power = -15
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 100 }
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_president_nkrumah }
+		x = -12
+		y = 14
+	}
+
+	### 港口工人监督委员会
+	focus = {
+		id = GHA_port_workers_control_committee
+		cost = 2
+		icon = GFX_goal_generic_syndicalist_council
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_port_workers_control_committee"
+			custom_effect_tooltip = GHA_port_workers_control_committee_tt
+			add_stability = -3
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
+			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
+		}
+		prerequisite = { focus = GHA_oppose_new_trusteeship }
+		x = -20
+		y = 16
+	}
+
+	### 武装人民纠察护产队
+	focus = {
+		id = GHA_arm_peoples_pickets
+		cost = 2
+		icon = GFX_goal_generic_revolution_arms
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_arm_peoples_pickets"
+			custom_effect_tooltip = GHA_arm_peoples_pickets_tt
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 150 }
+			army_experience = 5
+			add_to_variable = { var = GHA_pdf_attack_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_attack_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_stability_var value = -0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_oppose_new_trusteeship }
+		x = -18
+		y = 16
+	}
+
+	### 建立可可出口国家垄断
+	focus = {
+		id = GHA_cocoa_export_state_monopoly
+		cost = 2
+		icon = GFX_goal_generic_trade_interdiction
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_cocoa_export_state_monopoly"
+			custom_effect_tooltip = GHA_cocoa_export_state_monopoly_tt
+			add_political_power = -20
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 2 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_confiscate_pro_german_assets }
+		x = -14
+		y = 16
+	}
+
+	### 推广《阿克拉晚报》
+	focus = {
+		id = GHA_spread_accra_evening_news
+		cost = 2
+		icon = GFX_goal_generic_big_news
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_spread_accra_evening_news"
+			custom_effect_tooltip = GHA_spread_accra_evening_news_tt
+			add_political_power = 10
+			add_to_variable = { var = GHA_rdf_opinion_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_drift_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_confiscate_pro_german_assets }
+		x = -12
+		y = 16
+	}
+
+	### 全面清退殖民官僚
+	focus = {
+		id = GHA_expel_colonial_bureaucrats
+		cost = 2
+		icon = GFX_goal_generic_political_purge
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_expel_colonial_bureaucrats"
+			custom_effect_tooltip = GHA_expel_colonial_bureaucrats_tt
+			add_political_power = 20
+			add_stability = -8
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.05 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_supply_var value = -0.02 }
+			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_join_iasb }
+		x = -16
+		y = 18
+	}
+
+	### 建立党的青年组织
+	focus = {
+		id = GHA_build_party_youth_league
+		cost = 2
+		icon = GFX_goal_generic_spreading_the_revolution
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_build_party_youth_league"
+			custom_effect_tooltip = GHA_build_party_youth_league_tt
+			add_political_power = 10
+			add_to_variable = { var = GHA_rdf_opinion_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
+			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
+		}
+		prerequisite = { focus = GHA_port_workers_control_committee }
+		prerequisite = { focus = GHA_arm_peoples_pickets }
+		x = -19
+		y = 18
+	}
+
+	### 成立老兵近卫队
+	focus = {
+		id = GHA_form_veteran_guard
+		cost = 2
+		icon = GFX_goal_generic_paramilitary
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_form_veteran_guard"
+			custom_effect_tooltip = GHA_form_veteran_guard_tt
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 200 }
+			army_experience = 10
+			add_to_variable = { var = GHA_pdf_attack_var value = 0.04 }
+			clamp_variable = { var = GHA_pdf_attack_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_org_var value = 0.02 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_cocoa_export_state_monopoly }
+		prerequisite = { focus = GHA_spread_accra_evening_news }
+		x = -13
+		y = 18
+	}
+
+	### 社会主义修宪运动
+	focus = {
+		id = GHA_socialist_constitutional_reform
+		cost = 2
+		icon = GFX_goal_generic_socialist_constitution
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_socialist_constitutional_reform"
+			custom_effect_tooltip = GHA_socialist_constitutional_reform_tt
+			add_stability = -5
+			add_to_variable = { var = GHA_rdf_drift_var value = 0.05 }
+			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_expel_colonial_bureaucrats }
+		prerequisite = { focus = GHA_build_party_youth_league }
+		prerequisite = { focus = GHA_form_veteran_guard }
+		x = -16
+		y = 20
+	}
+
+	### 启动革命法庭
+	focus = {
+		id = GHA_launch_revolutionary_tribunal
+		cost = 2
+		icon = GFX_goal_generic_oppression
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_launch_revolutionary_tribunal"
+			custom_effect_tooltip = GHA_launch_revolutionary_tribunal_tt
+			add_political_power = 15
+			add_stability = -8
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_resistance_var value = -0.04 }
+			clamp_variable = { var = GHA_rdf_resistance_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_socialist_constitutional_reform }
+		x = -18
+		y = 22
+	}
+
+	### 申请正式成员地位
+	focus = {
+		id = GHA_apply_full_swi_membership
+		cost = 2
+		icon = GFX_goal_generic_red_star_gold_wreath
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_apply_full_swi_membership"
+			custom_effect_tooltip = GHA_apply_full_swi_membership_tt
+			add_political_power = 10
+			add_to_variable = { var = GHA_rdf_opinion_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_drift_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_socialist_constitutional_reform }
+		x = -14
+		y = 22
+	}
+
+	### 闪耀的西非红星
+	focus = {
+		id = GHA_red_star_of_west_africa
+		cost = 2
+		icon = GFX_goal_generic_red_star
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_red_star_of_west_africa"
+			custom_effect_tooltip = GHA_red_star_of_west_africa_tt
+			add_stability = 5
+			army_experience = 10
+			add_to_variable = { var = GHA_rdf_war_support_var value = 0.05 }
+			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_launch_revolutionary_tribunal }
+		prerequisite = { focus = GHA_apply_full_swi_membership }
+		x = -16
+		y = 24
+	}
+
+	### 建立可可价格稳定基金
+	focus = {
+		id = GHA_cocoa_price_stabilisation_fund
+		cost = 2
+		icon = GFX_goal_generic_price_controls
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_cocoa_price_stabilisation_fund"
+			custom_effect_tooltip = GHA_cocoa_price_stabilisation_fund_tt
+			add_stability = 5
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_presidential_power_vested }
+		prerequisite = { focus = GHA_first_danquah_cabinet }
+		x = -4
+		y = 14
+	}
+
+	### 三方定价委员会
+	focus = {
+		id = GHA_tripartite_pricing_board
+		cost = 2
+		icon = GFX_goal_generic_council
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_tripartite_pricing_board"
+			custom_effect_tooltip = GHA_tripartite_pricing_board_tt
+			add_political_power = -10
+			add_stability = 5
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_presidential_power_vested }
+		x = -2
+		y = 14
+	}
+
+	### 殖民资产清算与补偿
+	focus = {
+		id = GHA_colonial_asset_compensation
+		cost = 2
+		icon = GFX_goal_generic_government_deals
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_colonial_asset_compensation"
+			custom_effect_tooltip = GHA_colonial_asset_compensation_tt
+			add_political_power = -15
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_opinion_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_presidential_power_vested }
+		x = 0
+		y = 14
+	}
+
+	### 普及基础教育
+	focus = {
+		id = GHA_universal_primary_education
+		cost = 2
+		icon = GFX_goal_generic_social_reforms
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_universal_primary_education"
+			custom_effect_tooltip = GHA_universal_primary_education_tt
+			add_political_power = -10
+			add_to_variable = { var = GHA_rdf_opinion_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_first_danquah_cabinet }
+		x = 3
+		y = 14
+	}
+
+	### 联合省议会改革
+	focus = {
+		id = GHA_provincial_council_reform
+		cost = 2
+		icon = GFX_goal_generic_parliament2
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_provincial_council_reform"
+			custom_effect_tooltip = GHA_provincial_council_reform_tt
+			add_stability = 5
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
+			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
+		}
+		prerequisite = { focus = GHA_first_danquah_cabinet }
+		x = 5
+		y = 14
+	}
+
+	### 结汇审计委员会
+	focus = {
+		id = GHA_cocoa_exchange_audit_committee
+		cost = 2
+		icon = GFX_goal_generic_foreign_investments
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_cocoa_exchange_audit_committee"
+			custom_effect_tooltip = GHA_cocoa_exchange_audit_committee_tt
+			add_political_power = -10
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_tripartite_pricing_board }
+		prerequisite = { focus = GHA_colonial_asset_compensation }
+		x = -1
+		y = 16
+	}
+
+	### 重订酋长的议会席位
+	focus = {
+		id = GHA_revise_chiefs_seats
+		cost = 2
+		icon = GFX_goal_generic_constitutional_guarantees
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_revise_chiefs_seats"
+			custom_effect_tooltip = GHA_revise_chiefs_seats_tt
+			add_stability = 5
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_opinion_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_universal_primary_education }
+		prerequisite = { focus = GHA_provincial_council_reform }
+		x = 4
+		y = 16
+	}
+
+	### 将罢工委员会转向法律主体
+	focus = {
+		id = GHA_strike_committee_legal_entity
+		cost = 3
+		icon = GFX_goal_generic_GBR_fate_of_unions
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_strike_committee_legal_entity"
+			custom_effect_tooltip = GHA_strike_committee_legal_entity_tt
+			add_stability = 5
+			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
+			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_pp_var value = -0.02 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_cocoa_price_stabilisation_fund }
+		prerequisite = { focus = GHA_cocoa_exchange_audit_committee }
+		prerequisite = { focus = GHA_revise_chiefs_seats }
+		x = 1
+		y = 18
+	}
+
+	### 放眼北方
+	focus = {
+		id = GHA_look_north
+		cost = 2
+		icon = GFX_goal_generic_native_integration
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_look_north"
+			custom_effect_tooltip = GHA_look_north_tt
+			add_political_power = 10
+			add_to_variable = { var = GHA_rdf_opinion_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_strike_committee_legal_entity }
+		x = -1
+		y = 20
+	}
+
+	### 改编纠察队为国家宪兵
+	focus = {
+		id = GHA_convert_pickets_to_gendarmerie
+		cost = 2
+		icon = GFX_goal_generic_enlist_the_police
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_convert_pickets_to_gendarmerie"
+			custom_effect_tooltip = GHA_convert_pickets_to_gendarmerie_tt
+			army_experience = 5
+			add_to_variable = { var = GHA_pdf_org_var value = 0.04 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_strike_committee_legal_entity }
+		mutually_exclusive = { focus = GHA_veterans_pensions_first }
+		x = 1
+		y = 20
+	}
+
+	### 优先抚恤退伍军人
+	focus = {
+		id = GHA_veterans_pensions_first
+		cost = 2
+		icon = GFX_goal_generic_war_in_the_plate
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_veterans_pensions_first"
+			custom_effect_tooltip = GHA_veterans_pensions_first_tt
+			add_stability = 5
+			add_political_power = -10
+			add_to_variable = { var = GHA_pdf_conscription_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_conscription_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_war_support_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_strike_committee_legal_entity }
+		mutually_exclusive = { focus = GHA_convert_pickets_to_gendarmerie }
+		x = 3
+		y = 20
+	}
+
+	### 筹备联邦化整合
+	focus = {
+		id = GHA_prepare_federal_integration
+		cost = 2
+		icon = GFX_goal_generic_elections_agreement
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_prepare_federal_integration"
+			custom_effect_tooltip = GHA_prepare_federal_integration_tt
+			add_stability = 5
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_drift_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_look_north }
+		x = 0
+		y = 22
+	}
+
+	### 完成军队国家化
+	focus = {
+		id = GHA_complete_army_nationalisation
+		cost = 2
+		icon = GFX_goal_generic_drafted_army
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_complete_army_nationalisation"
+			custom_effect_tooltip = GHA_complete_army_nationalisation_tt
+			army_experience = 10
+			add_to_variable = { var = GHA_pdf_org_var value = 0.04 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_training_var value = -0.02 }
+			clamp_variable = { var = GHA_pdf_training_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_readiness_var value = 1 }
+			clamp_variable = { var = GHA_pdf_readiness_var max = 5 min = 0 }
+		}
+		prerequisite = { focus = GHA_convert_pickets_to_gendarmerie }
+		prerequisite = { focus = GHA_veterans_pensions_first }
+		x = 2
+		y = 22
+	}
+
+	### 阿肯民族的心脏
+	focus = {
+		id = GHA_heart_of_akan_nation
+		cost = 2
+		icon = GFX_goal_generic_africa_flames
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_heart_of_akan_nation"
+			custom_effect_tooltip = GHA_heart_of_akan_nation_tt
+			add_stability = 5
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_war_support_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_prepare_federal_integration }
+		prerequisite = { focus = GHA_complete_army_nationalisation }
+		x = 1
+		y = 24
+	}
+
+	### 重组财政委员会
+	focus = {
+		id = GHA_reorganize_finance_committee
+		cost = 2
+		icon = GFX_goal_generic_GBR_exchequer
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_reorganize_finance_committee"
+			custom_effect_tooltip = GHA_reorganize_finance_committee_tt
+			add_political_power = 10
+			add_stability = 5
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_caretaker_cabinet }
+		x = 16
+		y = 14
+	}
+
+	### 驱散政客对港口的占领
+	focus = {
+		id = GHA_dispel_politician_port_occupation
+		cost = 2
+		icon = GFX_goal_generic_police_state
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_dispel_politician_port_occupation"
+			custom_effect_tooltip = GHA_dispel_politician_port_occupation_tt
+			add_stability = 5
+			add_political_power = -15
+			add_to_variable = { var = GHA_pdf_org_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_pp_var value = -0.03 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_caretaker_cabinet }
+		x = 18
+		y = 14
+	}
+
+	### 清偿老兵欠饷
+	focus = {
+		id = GHA_pay_veteran_arrears
+		cost = 2
+		icon = GFX_goal_generic_bag_of_money
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_pay_veteran_arrears"
+			custom_effect_tooltip = GHA_pay_veteran_arrears_tt
+			add_political_power = -15
+			add_stability = 5
+			add_to_variable = { var = GHA_pdf_conscription_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_conscription_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_war_support_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_caretaker_cabinet }
+		x = 20
+		y = 14
+	}
+
+	### 重建商盟互市
+	focus = {
+		id = GHA_rebuild_merchant_exchange
+		cost = 2
+		icon = GFX_goal_generic_positive_trade_relations_gold
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_rebuild_merchant_exchange"
+			custom_effect_tooltip = GHA_rebuild_merchant_exchange_tt
+			add_political_power = -10
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_reorganize_finance_committee }
+		x = 16
+		y = 16
+	}
+
+	### 恢复海关与可可结汇
+	focus = {
+		id = GHA_restore_customs_cocoa_remittance
+		cost = 2
+		icon = GFX_goal_generic_GBR_british_money
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_restore_customs_cocoa_remittance"
+			custom_effect_tooltip = GHA_restore_customs_cocoa_remittance_tt
+			remove_ideas = GHA_unliquidated_cocoa_revenue
+			add_political_power = 20
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_reorganize_finance_committee }
+		prerequisite = { focus = GHA_dispel_politician_port_occupation }
+		x = 18
+		y = 16
+	}
+
+	### 解除准军事部队武装
+	focus = {
+		id = GHA_disarm_paramilitaries
+		cost = 2
+		icon = GFX_goal_generic_white_flag
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_disarm_paramilitaries"
+			custom_effect_tooltip = GHA_disarm_paramilitaries_tt
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 120 }
+			add_stability = 5
+			add_political_power = -15
+			add_to_variable = { var = GHA_pdf_org_var value = 0.04 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_dispel_politician_port_occupation }
+		prerequisite = { focus = GHA_pay_veteran_arrears }
+		x = 19
+		y = 16
+	}
+
+	### 挑选宪兵队伍
+	focus = {
+		id = GHA_select_gendarmerie_cadres
+		cost = 2
+		icon = GFX_goal_generic_army_training
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_select_gendarmerie_cadres"
+			custom_effect_tooltip = GHA_select_gendarmerie_cadres_tt
+			army_experience = 5
+			add_to_variable = { var = GHA_pdf_org_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_training_var value = -0.02 }
+			clamp_variable = { var = GHA_pdf_training_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_pay_veteran_arrears }
+		x = 21
+		y = 16
+	}
+
+	### 重新启动出口信贷
+	focus = {
+		id = GHA_restart_export_credit
+		cost = 2
+		icon = GFX_goal_generic_loans
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_restart_export_credit"
+			custom_effect_tooltip = GHA_restart_export_credit_tt
+			add_political_power = -10
+			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+		}
+		prerequisite = { focus = GHA_rebuild_merchant_exchange }
+		prerequisite = { focus = GHA_restore_customs_cocoa_remittance }
+		x = 18
+		y = 18
+	}
+
+	### 成立国民联盟
+	focus = {
+		id = GHA_form_national_union
+		cost = 2
+		icon = GFX_goal_generic_ideology_coalition_social_democrat_social_liberal
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_form_national_union"
+			custom_effect_tooltip = GHA_form_national_union_tt
+			add_stability = 5
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
+			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
+		}
+		prerequisite = { focus = GHA_disarm_paramilitaries }
+		prerequisite = { focus = GHA_select_gendarmerie_cadres }
+		x = 20
+		y = 18
+	}
+
+	### 整合左翼温和派
+	focus = {
+		id = GHA_integrate_moderate_left
+		cost = 2
+		icon = GFX_goal_generic_ideology_coalition_radical_socialist_social_democrat
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_integrate_moderate_left"
+			custom_effect_tooltip = GHA_integrate_moderate_left_tt
+			add_political_power = 10
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_pp_var value = -0.02 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_form_national_union }
+		x = 22
+		y = 18
+	}
+
+	### 紧急票证条例
+	focus = {
+		id = GHA_emergency_ration_ordinance
+		cost = 2
+		icon = GFX_goal_generic_price_controls
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_emergency_ration_ordinance"
+			custom_effect_tooltip = GHA_emergency_ration_ordinance_tt
+			add_stability = 5
+			add_political_power = -10
+			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_restart_export_credit }
+		x = 18
+		y = 20
+	}
+
+	### 吸引船运回归
+	focus = {
+		id = GHA_attract_shipping_return
+		cost = 2
+		icon = GFX_goal_generic_buy_ships
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_attract_shipping_return"
+			custom_effect_tooltip = GHA_attract_shipping_return_tt
+			add_political_power = -10
+			add_to_variable = { var = GHA_pdf_supply_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_restart_export_credit }
+		x = 19
+		y = 20
+	}
+
+	### 新基础设施建设项目
+	focus = {
+		id = GHA_new_infrastructure_programme
+		cost = 2
+		icon = GFX_goal_generic_railway_construction
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_new_infrastructure_programme"
+			custom_effect_tooltip = GHA_new_infrastructure_programme_tt
+			add_offsite_building = { type = infrastructure level = 1 }
+			add_political_power = -15
+			add_to_variable = { var = GHA_pdf_supply_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_form_national_union }
+		x = 21
+		y = 20
+	}
+
+	### 技术与发展委员会
+	focus = {
+		id = GHA_technical_development_council
+		cost = 2
+		icon = GFX_goal_generic_civilian_oversight
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_technical_development_council"
+			custom_effect_tooltip = GHA_technical_development_council_tt
+			add_political_power = 10
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_emergency_ration_ordinance }
+		x = 18
+		y = 22
+	}
+
+	### 实现预算平衡
+	focus = {
+		id = GHA_balance_budget
+		cost = 2
+		icon = GFX_goal_generic_austerity_measures
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_balance_budget"
+			custom_effect_tooltip = GHA_balance_budget_tt
+			add_stability = 5
+			add_political_power = 15
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_readiness_var value = 1 }
+			clamp_variable = { var = GHA_pdf_readiness_var max = 5 min = 0 }
+		}
+		prerequisite = { focus = GHA_attract_shipping_return }
+		prerequisite = { focus = GHA_new_infrastructure_programme }
+		x = 19
+		y = 22
+	}
+
+	### 吸收抵制联盟的酋长势力
+	focus = {
+		id = GHA_absorb_boycott_chiefs
+		cost = 2
+		icon = GFX_goal_generic_GBR_conservative_and_unionist_party
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_absorb_boycott_chiefs"
+			custom_effect_tooltip = GHA_absorb_boycott_chiefs_tt
+			add_stability = 5
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
+			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
+		}
+		prerequisite = { focus = GHA_integrate_moderate_left }
+		x = 22
+		y = 22
+	}
+
+	### 敲定过渡期限
+	focus = {
+		id = GHA_set_transition_timetable
+		cost = 2
+		icon = GFX_goal_generic_constitutional_guarantees
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_set_transition_timetable"
+			custom_effect_tooltip = GHA_set_transition_timetable_tt
+			add_stability = 8
+			add_political_power = 10
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_org_var value = 0.02 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_balance_budget }
+		prerequisite = { focus = GHA_technical_development_council }
+		prerequisite = { focus = GHA_absorb_boycott_chiefs }
+		x = 20
+		y = 24
+	}
+
+	### 整军备战
+	focus = {
+		id = GHA_military_preparedness
+		cost = 3
+		icon = GFX_goal_generic_Military_Mobilisation
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_military_preparedness"
+			custom_effect_tooltip = GHA_military_preparedness_tt
+			army_experience = 15
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 300 }
+			add_to_variable = { var = GHA_pdf_attack_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_attack_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_org_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_readiness_var value = 1 }
+			clamp_variable = { var = GHA_pdf_readiness_var max = 5 min = 0 }
+		}
+		prerequisite = { focus = GHA_red_star_of_west_africa }
+		prerequisite = { focus = GHA_heart_of_akan_nation }
+		prerequisite = { focus = GHA_set_transition_timetable }
+		x = 1
+		y = 26
+	}
+
+	### 统一阿肯族领地
+	focus = {
+		id = GHA_unify_akan_territories
+		cost = 2
+		icon = GFX_goal_generic_africa2
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_unify_akan_territories"
+			custom_effect_tooltip = GHA_unify_akan_territories_tt
+			add_stability = 5
+			add_to_variable = { var = GHA_pdf_org_var value = 0.02 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_war_support_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_military_preparedness }
+		x = -4
+		y = 28
+	}
+
+	### 德属多哥崩溃的余波
+	focus = {
+		id = GHA_aftermath_of_german_togo_collapse
+		cost = 2
+		icon = GFX_goal_generic_flag_mittelafrika
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_aftermath_of_german_togo_collapse"
+			custom_effect_tooltip = GHA_aftermath_of_german_togo_collapse_tt
+			add_political_power = 10
+			add_to_variable = { var = GHA_rdf_opinion_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_military_preparedness }
+		x = 4
+		y = 28
+	}
+
+	### 看向北方
+	focus = {
+		id = GHA_look_to_the_north
+		cost = 2
+		icon = GFX_goal_generic_agrarian_soldiers
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_look_to_the_north"
+			custom_effect_tooltip = GHA_look_to_the_north_tt
+			add_political_power = 10
+			add_to_variable = { var = GHA_pdf_conscription_var value = 0.02 }
+			clamp_variable = { var = GHA_pdf_conscription_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_military_preparedness }
+		x = 8
+		y = 28
+	}
+
+	### 获取农民联盟的跨境情报
+	focus = {
+		id = GHA_gather_farmers_union_intelligence
+		cost = 2
+		icon = GFX_goal_generic_spy_connections
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_gather_farmers_union_intelligence"
+			custom_effect_tooltip = GHA_gather_farmers_union_intelligence_tt
+			army_experience = 5
+			add_to_variable = { var = GHA_pdf_org_var value = 0.02 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_unify_akan_territories }
+		x = -6
+		y = 30
+	}
+
+	### 解放宣传
+	focus = {
+		id = GHA_liberation_propaganda
+		cost = 2
+		icon = GFX_goal_generic_spreading_the_revolution
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_liberation_propaganda"
+			custom_effect_tooltip = GHA_liberation_propaganda_tt
+			add_political_power = -10
+			add_to_variable = { var = GHA_rdf_opinion_var value = 0.04 }
+			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_resistance_var value = -0.03 }
+			clamp_variable = { var = GHA_rdf_resistance_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_unify_akan_territories }
+		x = -2
+		y = 30
+	}
+
+	### 巩固西境防卫
+	focus = {
+		id = GHA_consolidate_western_defence
+		cost = 2
+		icon = GFX_goal_generic_air_defense2
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_consolidate_western_defence"
+			custom_effect_tooltip = GHA_consolidate_western_defence_tt
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 100 }
+			add_to_variable = { var = GHA_pdf_defence_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_defence_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_aftermath_of_german_togo_collapse }
+		x = 4
+		y = 30
+	}
+
+	### 旧殖民政权的宣称
+	focus = {
+		id = GHA_old_colonial_regime_claim
+		cost = 2
+		icon = GFX_goal_generic_orthodox_defense
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_old_colonial_regime_claim"
+			custom_effect_tooltip = GHA_old_colonial_regime_claim_tt
+			add_political_power = 10
+			add_to_variable = { var = GHA_rdf_drift_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_look_to_the_north }
+		x = 7
+		y = 30
+	}
+
+	### 浮桥与后勤准备
+	focus = {
+		id = GHA_pontoon_and_logistics_preparation
+		cost = 2
+		icon = GFX_goal_generic_bridge
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_pontoon_and_logistics_preparation"
+			custom_effect_tooltip = GHA_pontoon_and_logistics_preparation_tt
+			add_equipment_to_stockpile = { type = support_equipment amount = 100 }
+			add_to_variable = { var = GHA_pdf_supply_var value = 0.04 }
+			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_look_to_the_north }
+		x = 9
+		y = 30
+	}
+
+	### 推翻复辟王国
+	focus = {
+		id = GHA_overthrow_restored_kingdom
+		cost = 3
+		icon = GFX_goal_generic_revolution_arms
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_overthrow_restored_kingdom"
+			custom_effect_tooltip = GHA_overthrow_restored_kingdom_tt
+			army_experience = 15
+			add_to_variable = { var = GHA_pdf_attack_var value = 0.04 }
+			clamp_variable = { var = GHA_pdf_attack_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_conscription_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_conscription_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_resistance_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_resistance_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_gather_farmers_union_intelligence }
+		prerequisite = { focus = GHA_liberation_propaganda }
+		x = -4
+		y = 32
+	}
+
+	### 向洛美进军
+	focus = {
+		id = GHA_march_on_lome
+		cost = 3
+		icon = GFX_goal_generic_offensive_army
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_march_on_lome"
+			custom_effect_tooltip = GHA_march_on_lome_tt
+			army_experience = 10
+			add_to_variable = { var = GHA_pdf_attack_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_attack_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_supply_var value = 0.02 }
+			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_consolidate_western_defence }
+		x = 4
+		y = 32
+	}
+
+	### 突袭达戈姆巴
+	focus = {
+		id = GHA_raid_dagbon
+		cost = 3
+		icon = GFX_goal_generic_army_mass_assault
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_raid_dagbon"
+			custom_effect_tooltip = GHA_raid_dagbon_tt
+			army_experience = 15
+			add_to_variable = { var = GHA_pdf_attack_var value = 0.04 }
+			clamp_variable = { var = GHA_pdf_attack_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_conscription_var value = 0.03 }
+			clamp_variable = { var = GHA_pdf_conscription_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_old_colonial_regime_claim }
+		prerequisite = { focus = GHA_pontoon_and_logistics_preparation }
+		x = 8
+		y = 32
+	}
+
+	### 下沃尔特的统一
+	focus = {
+		id = GHA_lower_volta_unification
+		cost = 4
+		icon = GFX_goal_generic_revolution
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_lower_volta_unification"
+			custom_effect_tooltip = GHA_lower_volta_unification_tt
+			remove_ideas = GHA_coastal_enclave
+			add_stability = 10
+			set_country_flag = GHA_lower_volta_unified_flag
+			add_to_variable = { var = GHA_pdf_org_var value = 0.04 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.05 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
+			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
+		}
+		prerequisite = { focus = GHA_overthrow_restored_kingdom }
+		prerequisite = { focus = GHA_march_on_lome }
+		prerequisite = { focus = GHA_raid_dagbon }
+		x = 2
+		y = 34
+	}
+
+	### 整合跨国政党
+	focus = {
+		id = GHA_integrate_transnational_parties
+		cost = 2
+		icon = GFX_goal_generic_volunteer_alliance
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_integrate_transnational_parties"
+			custom_effect_tooltip = GHA_integrate_transnational_parties_tt
+			add_political_power = 15
+			add_to_variable = { var = GHA_rdf_opinion_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_drift_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_lower_volta_unification }
+		x = 0
+		y = 36
+	}
+
+	### 选举省议会和立法委员
+	focus = {
+		id = GHA_elect_provincial_councils
+		cost = 2
+		icon = GFX_goal_generic_elections_agreement
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed GHA_elect_provincial_councils"
+			custom_effect_tooltip = GHA_elect_provincial_councils_tt
+			add_stability = 10
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.05 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		prerequisite = { focus = GHA_lower_volta_unification }
+		x = 4
+		y = 36
+	}
+
+}

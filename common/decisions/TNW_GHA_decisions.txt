@@ -1,0 +1,279 @@
+# R161: 加纳三组配套决议（由国策 flag 解锁，与两个动态修正变量咬合）
+GHA_cocoa_settlement_decision_category = {
+	GHA_audit_cocoa_ledger = {
+		icon = GFX_decision_generic_factory
+		cost = 10
+		days_re_enable = 30
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_cocoa_settlement_active_flag
+				original_tag = GHA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = GHA_audit_cocoa_ledger_tt
+			add_political_power = -10
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.01 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		ai_will_do = { base = 0 }
+	}
+	GHA_compensate_cocoa_farmers = {
+		icon = GFX_decision_generic_factory
+		cost = 15
+		days_re_enable = 60
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_cocoa_settlement_active_flag
+				original_tag = GHA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = GHA_compensate_cocoa_farmers_tt
+			add_political_power = -15
+			add_stability = 3
+			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
+		}
+		ai_will_do = { base = 0 }
+	}
+	GHA_register_cocoa_export_bond = {
+		icon = GFX_decision_generic_factory
+		cost = 15
+		days_re_enable = 45
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_cocoa_settlement_active_flag
+				original_tag = GHA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = GHA_register_cocoa_export_bond_tt
+			add_political_power = -10
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		ai_will_do = { base = 0 }
+	}
+	GHA_seize_awam_warehouses = {
+		icon = GFX_decision_generic_factory
+		cost = 20
+		days_re_enable = 60
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_cocoa_settlement_active_flag
+				original_tag = GHA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = GHA_seize_awam_warehouses_tt
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 80 }
+			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
+			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.03 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		ai_will_do = { base = 0 }
+	}
+}
+
+GHA_peoples_defence_force_decision_category = {
+	GHA_pdf_register_pickets = {
+		icon = GFX_decision_generic_factory
+		cost = 10
+		days_re_enable = 30
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_pdf_active_flag
+				original_tag = GHA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = GHA_pdf_register_pickets_tt
+			add_political_power = -10
+			add_to_variable = { var = GHA_pdf_org_var value = 0.02 }
+			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.01 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		ai_will_do = { base = 0 }
+	}
+	GHA_pdf_veteran_cadre_school = {
+		icon = GFX_decision_generic_factory
+		cost = 15
+		days_re_enable = 60
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_pdf_active_flag
+				original_tag = GHA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = GHA_pdf_veteran_cadre_school_tt
+			army_experience = 10
+			add_political_power = -15
+			add_to_variable = { var = GHA_pdf_training_var value = -0.02 }
+			clamp_variable = { var = GHA_pdf_training_var max = 0.5 min = -0.5 }
+		}
+		ai_will_do = { base = 0 }
+	}
+	GHA_pdf_fortify_accra_port = {
+		icon = GFX_decision_generic_factory
+		cost = 20
+		days_re_enable = 60
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_pdf_active_flag
+				original_tag = GHA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = GHA_pdf_fortify_accra_port_tt
+			add_offsite_building = { type = bunker level = 1 }
+			add_political_power = -15
+			add_to_variable = { var = GHA_pdf_defence_var value = 0.02 }
+			clamp_variable = { var = GHA_pdf_defence_var max = 0.5 min = -0.5 }
+		}
+		ai_will_do = { base = 0 }
+	}
+	GHA_pdf_uniform_supply_chain = {
+		icon = GFX_decision_generic_factory
+		cost = 15
+		days_re_enable = 45
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_pdf_active_flag
+				original_tag = GHA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = GHA_pdf_uniform_supply_chain_tt
+			add_political_power = -10
+			add_to_variable = { var = GHA_pdf_supply_var value = 0.02 }
+			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_pdf_readiness_var value = 1 }
+			clamp_variable = { var = GHA_pdf_readiness_var max = 5 min = 0 }
+		}
+		ai_will_do = { base = 0 }
+	}
+}
+
+GHA_revolutionary_front_decision_category = {
+	GHA_rdf_tuc_coordination = {
+		icon = GFX_decision_generic_factory
+		cost = 10
+		days_re_enable = 30
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_rdf_active_flag
+				original_tag = GHA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = GHA_rdf_tuc_coordination_tt
+			add_political_power = -10
+			add_to_variable = { var = GHA_rdf_pp_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
+			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
+		}
+		ai_will_do = { base = 0 }
+	}
+	GHA_rdf_farmers_cocoa_pact = {
+		icon = GFX_decision_generic_factory
+		cost = 15
+		days_re_enable = 45
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_rdf_active_flag
+				original_tag = GHA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = GHA_rdf_farmers_cocoa_pact_tt
+			add_stability = 3
+			add_political_power = -15
+			add_to_variable = { var = GHA_rdf_stability_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		ai_will_do = { base = 0 }
+	}
+	GHA_rdf_market_women_supply = {
+		icon = GFX_decision_generic_factory
+		cost = 10
+		days_re_enable = 30
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_rdf_active_flag
+				original_tag = GHA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = GHA_rdf_market_women_supply_tt
+			add_political_power = -10
+			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
+		}
+		ai_will_do = { base = 0 }
+	}
+	GHA_rdf_youth_cadre_drive = {
+		icon = GFX_decision_generic_factory
+		cost = 15
+		days_re_enable = 45
+		fire_only_once = no
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_rdf_active_flag
+				original_tag = GHA
+			}
+		}
+		is_good = yes
+		complete_effect = {
+			custom_effect_tooltip = GHA_rdf_youth_cadre_drive_tt
+			add_political_power = -10
+			add_to_variable = { var = GHA_rdf_opinion_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
+			add_to_variable = { var = GHA_rdf_drift_var value = 0.02 }
+			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
+		}
+		ai_will_do = { base = 0 }
+	}
+}

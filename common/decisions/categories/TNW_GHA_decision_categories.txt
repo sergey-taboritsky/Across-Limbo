@@ -1,0 +1,24 @@
+# R161: 加纳决议组分类（由国策置 flag 解锁）
+GHA_cocoa_settlement_decision_category = {
+	icon = GFX_decision_generic_factory
+	allowed = { original_tag = GHA }
+	visible = { has_country_flag = GHA_cocoa_settlement_active_flag }
+	visible_when_empty = yes
+	priority = 100
+}
+
+GHA_peoples_defence_force_decision_category = {
+	icon = GFX_decision_generic_factory
+	allowed = { original_tag = GHA }
+	visible = { has_country_flag = GHA_pdf_active_flag }
+	visible_when_empty = yes
+	priority = 100
+}
+
+GHA_revolutionary_front_decision_category = {
+	icon = GFX_decision_generic_factory
+	allowed = { original_tag = GHA }
+	visible = { has_country_flag = GHA_rdf_active_flag }
+	visible_when_empty = yes
+	priority = 100
+}

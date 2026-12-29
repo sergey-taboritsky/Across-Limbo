@@ -1,0 +1,25 @@
+# R161: 加纳两个常驻动态修正——加纳人民防卫军、革命民主阵线
+# 变量初值均置 0（history/countries/GHA - Ghana.txt），国策与决议组逐级改变量
+
+GHA_peoples_defence_force_dm = {
+	icon = GFX_idea_generic_army_war_college
+	enable = { always = yes }
+	army_org_factor = var:GHA_pdf_org_var
+	army_attack_factor = var:GHA_pdf_attack_var
+	army_defence_factor = var:GHA_pdf_defence_var
+	training_time_army_factor = var:GHA_pdf_training_var
+	conscription_factor = var:GHA_pdf_conscription_var
+	supply_factor = var:GHA_pdf_supply_var
+}
+
+GHA_revolutionary_democratic_front_dm = {
+	icon = GFX_idea_generic_political_support
+	enable = { always = yes }
+	political_power_factor = var:GHA_rdf_pp_var
+	stability_factor = var:GHA_rdf_stability_var
+	war_support_factor = var:GHA_rdf_war_support_var
+	drift_defence_factor = var:GHA_rdf_drift_var
+	resistance_growth = var:GHA_rdf_resistance_var
+	consumer_goods_factor = var:GHA_rdf_consumer_goods_var
+	opinion_gain_monthly_factor = var:GHA_rdf_opinion_var
+}

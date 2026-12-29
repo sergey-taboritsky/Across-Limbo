@@ -1,288 +1,563 @@
-# 第三国际联合国策 · 英法美共享焦点定义（AL法国.drawio 最下方右半 + 开头）
-# R148 生成、R149 统一改用 SWI_ 前缀：31 个 shared_focus，全部零效果；FRA / ENG / USA 三棵树各自挂载。
-# 坐标沿用 drawio；法国专属左半（马克思的法兰西化身分支）保留在法国树的普通 focus 中。
-### 英特纳雄耐尔
+# 第三国际联合国策 · 英法美共享焦点（原版北欧理事会 joint_focus 机制）
+# 结构：shared_focus = SWI_internationale 为唯一入口（各国树各挂一行），
+# 其余 30 个顶层 joint_focus 以 relative_position_id 相对入口定位，
+# 由 joint_trigger = { SWI_basic_joint_trigger = yes } 判定参与国（FRA/ENG/USA），
+# 配 completion_reward_joint_originator / _member 双段奖励；
+# 法国专属「马克思的法兰西化身」左半分支始终只在 TNW_FRA_FocusTree.txt 普通 focus 中。
+
+### internationale (shared_focus entry)
 shared_focus = {
 	id = SWI_internationale
+	dynamic = yes
 	icon = GFX_goal_generic_goal_communist_world_revolution
 	cost = 2
 	x = 25
 	y = 13
 }
-### 铁幕时代的革命斗争
-shared_focus = {
+
+### revolutionary_struggle_iron_curtain_era
+joint_focus = {
 	id = SWI_revolutionary_struggle_iron_curtain_era
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_revolution
 	cost = 2
 	prerequisite = { focus = SWI_internationale }
-	x = 30
-	y = 14
+	relative_position_id = SWI_internationale
+	x = 5
+	y = 1
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 社会主义国际前哨
-shared_focus = {
+
+### socialist_international_outpost
+joint_focus = {
 	id = SWI_socialist_international_outpost
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_democratic_socialism
 	cost = 2
 	prerequisite = { focus = SWI_revolutionary_struggle_iron_curtain_era }
-	x = 27
-	y = 15
+	relative_position_id = SWI_internationale
+	x = 2
+	y = 2
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 围剿亚非拉的斯沃博达分子
-shared_focus = {
+
+### suppress_svoboda_in_asia_africa_latin_america
+joint_focus = {
 	id = SWI_suppress_svoboda_in_asia_africa_latin_america
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_secret_police
 	cost = 2
 	prerequisite = { focus = SWI_revolutionary_struggle_iron_curtain_era }
-	x = 33
-	y = 15
+	relative_position_id = SWI_internationale
+	x = 8
+	y = 2
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 支援东南亚成员
-shared_focus = {
+
+### southeast_asia_arbitration_action
+joint_focus = {
 	id = SWI_southeast_asia_arbitration_action
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_constitutional_guarantees
 	cost = 2
 	prerequisite = { focus = SWI_socialist_international_outpost }
-	x = 26
-	y = 16
+	relative_position_id = SWI_internationale
+	x = 1
+	y = 3
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 促进欧洲各党的活跃
-shared_focus = {
+
+### expand_pan_european_garrisons
+joint_focus = {
 	id = SWI_expand_pan_european_garrisons
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_police_state
 	cost = 2
 	prerequisite = { focus = SWI_socialist_international_outpost }
-	x = 28
-	y = 16
+	relative_position_id = SWI_internationale
+	x = 3
+	y = 3
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 追杀反动前政权余部
-shared_focus = {
+
+### pursue_former_regime_remnants
+joint_focus = {
 	id = SWI_pursue_former_regime_remnants
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_stable_government
 	cost = 2
 	prerequisite = { focus = SWI_suppress_svoboda_in_asia_africa_latin_america }
-	x = 31
-	y = 16
+	relative_position_id = SWI_internationale
+	x = 6
+	y = 3
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 巩固各成员的党际关系
-shared_focus = {
+
+### party_relations_support_foreign_strategy
+joint_focus = {
 	id = SWI_party_relations_support_foreign_strategy
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_army_cooperation
 	cost = 2
 	prerequisite = { focus = SWI_suppress_svoboda_in_asia_africa_latin_america }
-	x = 33
-	y = 16
+	relative_position_id = SWI_internationale
+	x = 8
+	y = 3
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 从世界边缘到革命中心
-shared_focus = {
+
+### from_world_periphery_to_revolutionary_center
+joint_focus = {
 	id = SWI_from_world_periphery_to_revolutionary_center
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_revolutionary_government
 	cost = 2
 	prerequisite = { focus = SWI_suppress_svoboda_in_asia_africa_latin_america }
-	x = 35
-	y = 16
+	relative_position_id = SWI_internationale
+	x = 10
+	y = 3
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 打造地区革命辐射中心
-shared_focus = {
+
+### build_regional_revolutionary_radiation_center
+joint_focus = {
 	id = SWI_build_regional_revolutionary_radiation_center
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_revolutionary_government
 	cost = 2
 	prerequisite = { focus = SWI_southeast_asia_arbitration_action }
 	prerequisite = { focus = SWI_expand_pan_european_garrisons }
-	x = 27
-	y = 17
+	relative_position_id = SWI_internationale
+	x = 2
+	y = 4
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 针对帝国殖民地残余
-shared_focus = {
+
+### target_imperial_colonial_remnants
+joint_focus = {
 	id = SWI_target_imperial_colonial_remnants
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_crush_natpops
 	cost = 2
 	prerequisite = { focus = SWI_pursue_former_regime_remnants }
 	mutually_exclusive = { focus = SWI_target_independent_anti_socialist_regimes }
-	x = 30
-	y = 17
+	relative_position_id = SWI_internationale
+	x = 5
+	y = 4
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 针对独立反社会主义政权
-shared_focus = {
+
+### target_independent_anti_socialist_regimes
+joint_focus = {
 	id = SWI_target_independent_anti_socialist_regimes
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_stable_government
 	cost = 2
 	prerequisite = { focus = SWI_party_relations_support_foreign_strategy }
 	prerequisite = { focus = SWI_target_imperial_colonial_remnants }
 	mutually_exclusive = { focus = SWI_target_imperial_colonial_remnants }
-	x = 32
-	y = 17
+	relative_position_id = SWI_internationale
+	x = 7
+	y = 4
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 制裁普拉塔河同盟
-shared_focus = {
+
+### sanction_plata_alliance
+joint_focus = {
 	id = SWI_sanction_plata_alliance
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_trade_interdiction
 	cost = 2
 	prerequisite = { focus = SWI_from_world_periphery_to_revolutionary_center }
-	x = 34
-	y = 17
+	relative_position_id = SWI_internationale
+	x = 9
+	y = 4
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 反对东南亚的新兴反动民族主义
-shared_focus = {
+
+### oppose_new_reactionary_nationalism_in_sea
+joint_focus = {
 	id = SWI_oppose_new_reactionary_nationalism_in_sea
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_national_populism
 	cost = 2
 	prerequisite = { focus = SWI_from_world_periphery_to_revolutionary_center }
-	x = 36
-	y = 17
+	relative_position_id = SWI_internationale
+	x = 11
+	y = 4
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 达喀尔战略
-shared_focus = {
+
+### dakar_strategy
+joint_focus = {
 	id = SWI_dakar_strategy
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_bluewater_navy
 	cost = 2
 	prerequisite = { focus = SWI_build_regional_revolutionary_radiation_center }
-	x = 25
-	y = 18
+	relative_position_id = SWI_internationale
+	x = 0
+	y = 5
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 堪培拉战略
-shared_focus = {
+
+### canberra_strategy
+joint_focus = {
 	id = SWI_canberra_strategy
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_offensive_army
 	cost = 2
 	prerequisite = { focus = SWI_build_regional_revolutionary_radiation_center }
-	x = 27
-	y = 18
+	relative_position_id = SWI_internationale
+	x = 2
+	y = 5
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 科尼亚战略
-shared_focus = {
+
+### konya_strategy
+joint_focus = {
 	id = SWI_konya_strategy
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_offensive_army
 	cost = 2
 	prerequisite = { focus = SWI_build_regional_revolutionary_radiation_center }
-	x = 29
-	y = 18
+	relative_position_id = SWI_internationale
+	x = 4
+	y = 5
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 构建西非包围网
-shared_focus = {
+
+### build_west_african_encirclement
+joint_focus = {
 	id = SWI_build_west_african_encirclement
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_spreading_the_revolution
 	cost = 2
 	prerequisite = { focus = SWI_target_imperial_colonial_remnants }
 	prerequisite = { focus = SWI_target_independent_anti_socialist_regimes }
-	x = 31
-	y = 18
+	relative_position_id = SWI_internationale
+	x = 6
+	y = 5
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 支持各成员的主观能动性
-shared_focus = {
+
+### support_socialist_workers_international_initiative
+joint_focus = {
 	id = SWI_support_socialist_workers_international_initiative
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_globe
 	cost = 2
 	prerequisite = { focus = SWI_party_relations_support_foreign_strategy }
-	x = 33
-	y = 18
+	relative_position_id = SWI_internationale
+	x = 8
+	y = 5
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 以弱胜强的博弈
-shared_focus = {
+
+### weak_overpowering_strong_gamble
+joint_focus = {
 	id = SWI_weak_overpowering_strong_gamble
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_checkmate
 	cost = 2
 	prerequisite = { focus = SWI_sanction_plata_alliance }
 	prerequisite = { focus = SWI_oppose_new_reactionary_nationalism_in_sea }
-	x = 35
-	y = 18
+	relative_position_id = SWI_internationale
+	x = 10
+	y = 5
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 里约战略
-shared_focus = {
+
+### rio_strategy
+joint_focus = {
 	id = SWI_rio_strategy
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_bluewater_navy
 	cost = 2
 	prerequisite = { focus = SWI_build_regional_revolutionary_radiation_center }
-	x = 26
-	y = 19
+	relative_position_id = SWI_internationale
+	x = 1
+	y = 6
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 关注叙利亚与伊拉克的新变化
-shared_focus = {
+
+### monitor_syria_iraq_changes
+joint_focus = {
 	id = SWI_monitor_syria_iraq_changes
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_secret_agents
 	cost = 2
 	prerequisite = { focus = SWI_konya_strategy }
-	x = 28
-	y = 19
+	relative_position_id = SWI_internationale
+	x = 3
+	y = 6
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 动摇中非各政权
-shared_focus = {
+
+### destabilize_central_african_regimes
+joint_focus = {
 	id = SWI_destabilize_central_african_regimes
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_stable_government
 	cost = 2
 	prerequisite = { focus = SWI_build_west_african_encirclement }
-	x = 31
-	y = 19
+	relative_position_id = SWI_internationale
+	x = 6
+	y = 6
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 支持马菲澳的群岛包围网
-shared_focus = {
+
+### support_mafiao_archipelago_encirclement
+joint_focus = {
 	id = SWI_support_mafiao_archipelago_encirclement
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_spreading_the_revolution
 	cost = 2
 	prerequisite = { focus = SWI_weak_overpowering_strong_gamble }
-	x = 33
-	y = 19
+	relative_position_id = SWI_internationale
+	x = 8
+	y = 6
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 插手缅甸与柬埔寨事物
-shared_focus = {
+
+### intervene_in_burma_cambodia
+joint_focus = {
 	id = SWI_intervene_in_burma_cambodia
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_revolution_arms
 	cost = 2
 	prerequisite = { focus = SWI_weak_overpowering_strong_gamble }
-	x = 35
-	y = 19
+	relative_position_id = SWI_internationale
+	x = 10
+	y = 6
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 处理乌拉圭分裂
-shared_focus = {
+
+### handle_uruguayan_split
+joint_focus = {
 	id = SWI_handle_uruguayan_split
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_uruguayan_cooperation
 	cost = 2
 	prerequisite = { focus = SWI_weak_overpowering_strong_gamble }
-	x = 37
-	y = 19
+	relative_position_id = SWI_internationale
+	x = 12
+	y = 6
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 巩固的黎波里革命副中心
-shared_focus = {
+
+### consolidate_tripoli_revolutionary_subcenter
+joint_focus = {
 	id = SWI_consolidate_tripoli_revolutionary_subcenter
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_revolutionary_government
 	cost = 2
 	prerequisite = { focus = SWI_konya_strategy }
-	x = 29
-	y = 20
+	relative_position_id = SWI_internationale
+	x = 4
+	y = 7
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 多米诺效应
-shared_focus = {
+
+### domino_effect
+joint_focus = {
 	id = SWI_domino_effect
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_crisis
 	cost = 2
 	prerequisite = { focus = SWI_support_mafiao_archipelago_encirclement }
 	prerequisite = { focus = SWI_intervene_in_burma_cambodia }
-	x = 34
-	y = 20
+	relative_position_id = SWI_internationale
+	x = 9
+	y = 7
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 接纳美洲流亡者
-shared_focus = {
+
+### accept_americas_exiles
+joint_focus = {
 	id = SWI_accept_americas_exiles
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_refugee_management
 	cost = 2
 	prerequisite = { focus = SWI_handle_uruguayan_split }
-	x = 36
-	y = 20
+	relative_position_id = SWI_internationale
+	x = 11
+	y = 7
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 加深与巴西的情报合作
-shared_focus = {
+
+### deepen_us_brazil_intelligence_cooperation
+joint_focus = {
 	id = SWI_deepen_us_brazil_intelligence_cooperation
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_espionage
 	cost = 2
 	prerequisite = { focus = SWI_handle_uruguayan_split }
-	x = 38
-	y = 20
+	relative_position_id = SWI_internationale
+	x = 13
+	y = 7
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }
-### 截断安第斯山战略
-shared_focus = {
+
+### cut_andean_strategy
+joint_focus = {
 	id = SWI_cut_andean_strategy
+	joint_trigger = {
+		SWI_basic_joint_trigger = yes
+	}
 	icon = GFX_goal_generic_develop_provinces
 	cost = 2
 	prerequisite = { focus = SWI_handle_uruguayan_split }
-	x = 37
-	y = 21
+	relative_position_id = SWI_internationale
+	x = 12
+	y = 8
+	completion_reward_joint_originator = {
+	}
+	completion_reward_joint_member = {
+	}
 }

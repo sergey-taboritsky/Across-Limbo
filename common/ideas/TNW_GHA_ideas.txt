@@ -1,0 +1,39 @@
+ideas = {
+	country = {
+		# 临时革命政权
+		GHA_provisional_revolution_government = {
+			allowed = { always = yes }
+			removal_cost = -1
+			picture = GFX_idea_generic_political_support
+			modifier = {
+				political_power_factor = 0.10
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				democratic_drift = 0.02
+			}
+		}
+		# 沿海飞地状态
+		GHA_coastal_enclave = {
+			allowed = { always = yes }
+			removal_cost = -1
+			picture = GFX_idea_generic_army_war_college
+			modifier = {
+				industrial_capacity_factory = -0.10
+				production_speed_dockyard_factor = -0.05
+				army_org_factor = -0.05
+				improve_relations_maintain_cost_factor = -0.10
+			}
+		}
+		# 未清算的可可结汇
+		GHA_unliquidated_cocoa_revenue = {
+			allowed = { always = yes }
+			removal_cost = -1
+			picture = GFX_idea_generic_production_bonus
+			modifier = {
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = -0.05
+				stability_factor = -0.05
+			}
+		}
+	}
+}

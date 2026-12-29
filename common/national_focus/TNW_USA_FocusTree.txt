@@ -1,6 +1,7 @@
+# R157 第三国际共享国策入口 shared_focus = SWI_internationale（30 个 joint_focus 见 TNW_SWI_shared_focus.txt）
 # USA 国策树 · 第三国际联合国策（英法美共享预留）
-# R148 生成：仅挂载 TNW_SWI_shared_focus.txt 中的 31 个共享焦点，其余专属内容待补。
 focus_tree = {
+	shared_focus = SWI_internationale
 	id = USA_initial
 	country = {
 		factor = 0
@@ -10,37 +11,6 @@ focus_tree = {
 		}
 	}
 	default = yes
-	### ===== 第三国际联合国策：英法美共享（31 个）=====
-	shared_focus = SWI_internationale
-	shared_focus = SWI_revolutionary_struggle_iron_curtain_era
-	shared_focus = SWI_socialist_international_outpost
-	shared_focus = SWI_suppress_svoboda_in_asia_africa_latin_america
-	shared_focus = SWI_southeast_asia_arbitration_action
-	shared_focus = SWI_expand_pan_european_garrisons
-	shared_focus = SWI_pursue_former_regime_remnants
-	shared_focus = SWI_party_relations_support_foreign_strategy
-	shared_focus = SWI_from_world_periphery_to_revolutionary_center
-	shared_focus = SWI_build_regional_revolutionary_radiation_center
-	shared_focus = SWI_target_imperial_colonial_remnants
-	shared_focus = SWI_target_independent_anti_socialist_regimes
-	shared_focus = SWI_sanction_plata_alliance
-	shared_focus = SWI_oppose_new_reactionary_nationalism_in_sea
-	shared_focus = SWI_dakar_strategy
-	shared_focus = SWI_canberra_strategy
-	shared_focus = SWI_konya_strategy
-	shared_focus = SWI_build_west_african_encirclement
-	shared_focus = SWI_support_socialist_workers_international_initiative
-	shared_focus = SWI_weak_overpowering_strong_gamble
-	shared_focus = SWI_rio_strategy
-	shared_focus = SWI_monitor_syria_iraq_changes
-	shared_focus = SWI_destabilize_central_african_regimes
-	shared_focus = SWI_support_mafiao_archipelago_encirclement
-	shared_focus = SWI_intervene_in_burma_cambodia
-	shared_focus = SWI_handle_uruguayan_split
-	shared_focus = SWI_consolidate_tripoli_revolutionary_subcenter
-	shared_focus = SWI_domino_effect
-	shared_focus = SWI_accept_americas_exiles
-	shared_focus = SWI_deepen_us_brazil_intelligence_cooperation
-	shared_focus = SWI_cut_andean_strategy
+
 	continuous_focus_position = { x = 100 y = 2000 }
 }

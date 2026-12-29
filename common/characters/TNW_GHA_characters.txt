@@ -7,10 +7,319 @@ characters = {
 			}
 		}
 		country_leader={
+			desc = GHA_Thomas_Hutton_Mills_desc
 			ideology= Popular_Front
 			expire = "1999.1.1.1"
 			id = -1
 		}
 		
+	}
+	GHA_Ebenezer_Ako_Adjei = {
+		name = GHA_Ebenezer_Ako_Adjei
+		country_leader = {
+			desc = GHA_Ebenezer_Ako_Adjei_desc
+			ideology = Popular_Front
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Imoru_Egala = {
+		name = GHA_Imoru_Egala
+		country_leader = {
+			desc = GHA_Imoru_Egala_desc
+			ideology = reformism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Kofi_Baako = {
+		name = GHA_Kofi_Baako
+		country_leader = {
+			desc = GHA_Kofi_Baako_desc
+			ideology = Left_wing_populism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Hannah_Kudjoe = {
+		name = GHA_Hannah_Kudjoe
+		country_leader = {
+			desc = GHA_Hannah_Kudjoe_desc
+			ideology = Left_wing_populism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Sophia_Doku = {
+		name = GHA_Sophia_Doku
+		country_leader = {
+			desc = GHA_Sophia_Doku_desc
+			ideology = Left_wing_populism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Miss_Clarke = {
+		name = GHA_Miss_Clarke
+		country_leader = {
+			desc = GHA_Miss_Clarke_desc
+			ideology = Left_wing_populism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Agnes_Tagoe_Quarcoopome = {
+		name = GHA_Agnes_Tagoe_Quarcoopome
+		country_leader = {
+			desc = GHA_Agnes_Tagoe_Quarcoopome_desc
+			ideology = Left_wing_populism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Osei_Kufuor = {
+		name = GHA_Osei_Kufuor
+		country_leader = {
+			desc = GHA_Osei_Kufuor_desc
+			ideology = Left_wing_populism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_B_A_Adeler = {
+		name = GHA_B_A_Adeler
+		country_leader = {
+			desc = GHA_B_A_Adeler_desc
+			ideology = Left_wing_populism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Kwame_Nkrumah = {
+		name = GHA_Kwame_Nkrumah
+		country_leader = {
+			desc = GHA_Kwame_Nkrumah_desc
+			ideology = socialist_nationalism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Komla_Gbedemah = {
+		name = GHA_Komla_Gbedemah
+		country_leader = {
+			desc = GHA_Komla_Gbedemah_desc
+			ideology = structural_reformism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Kojo_Botsio = {
+		name = GHA_Kojo_Botsio
+		country_leader = {
+			desc = GHA_Kojo_Botsio_desc
+			ideology = structural_reformism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Krobo_Edusei = {
+		name = GHA_Krobo_Edusei
+		country_leader = {
+			desc = GHA_Krobo_Edusei_desc
+			ideology = socialist_nationalism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_George_Padmore = {
+		name = GHA_George_Padmore
+		country_leader = {
+			desc = GHA_George_Padmore_desc
+			ideology = structural_reformism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Bankole_Awoonor_Renner = {
+		name = GHA_Bankole_Awoonor_Renner
+		country_leader = {
+			desc = GHA_Bankole_Awoonor_Renner_desc
+			ideology = Left_wing_communism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Wallace_Johnson = {
+		name = GHA_Wallace_Johnson
+		country_leader = {
+			desc = GHA_Wallace_Johnson_desc
+			ideology = Marxism_Leninism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Anthony_Woode = {
+		name = GHA_Anthony_Woode
+		country_leader = {
+			desc = GHA_Anthony_Woode_desc
+			ideology = Classical_Syndicalism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Pobee_Biney = {
+		name = GHA_Pobee_Biney
+		country_leader = {
+			desc = GHA_Pobee_Biney_desc
+			ideology = Classical_Syndicalism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Techie_Menson = {
+		name = GHA_Techie_Menson
+		country_leader = {
+			desc = GHA_Techie_Menson_desc
+			ideology = Classical_Syndicalism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Manfred_Gaisie = {
+		name = GHA_Manfred_Gaisie
+		country_leader = {
+			desc = GHA_Manfred_Gaisie_desc
+			ideology = Classical_Syndicalism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Joe_Annan = {
+		name = GHA_Joe_Annan
+		country_leader = {
+			desc = GHA_Joe_Annan_desc
+			ideology = Classical_Syndicalism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_J_B_Danquah = {
+		name = GHA_J_B_Danquah
+		country_leader = {
+			desc = GHA_J_B_Danquah_desc
+			ideology = National_liberalism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Edward_Akufo_Addo = {
+		name = GHA_Edward_Akufo_Addo
+		country_leader = {
+			desc = GHA_Edward_Akufo_Addo_desc
+			ideology = Social_Liberalism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_William_Ofori_Atta = {
+		name = GHA_William_Ofori_Atta
+		country_leader = {
+			desc = GHA_William_Ofori_Atta_desc
+			ideology = National_liberalism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_K_A_Busia = {
+		name = GHA_K_A_Busia
+		country_leader = {
+			desc = GHA_K_A_Busia_desc
+			ideology = National_liberalism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Nii_Kwabena_Bonne_III = {
+		name = GHA_Nii_Kwabena_Bonne_III
+		country_leader = {
+			desc = GHA_Nii_Kwabena_Bonne_III_desc
+			ideology = Social_Conservatism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Simon_Diedong_Dombo = {
+		name = GHA_Simon_Diedong_Dombo
+		country_leader = {
+			desc = GHA_Simon_Diedong_Dombo_desc
+			ideology = National_Conservatism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
+	}
+	GHA_Obetsebi_Lamptey = {
+		name = GHA_Obetsebi_Lamptey
+		country_leader = {
+			desc = GHA_Obetsebi_Lamptey_desc
+			ideology = National_populism
+			traits = {
+			}
+			expire = "1999.1.1.1"
+			id = -1
+		}
 	}
 }

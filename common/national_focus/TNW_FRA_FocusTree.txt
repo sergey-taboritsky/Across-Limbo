@@ -1,12 +1,12 @@
+# R157 第三国际共享国策入口 shared_focus = SWI_internationale（30 个 joint_focus 见 TNW_SWI_shared_focus.txt）
 # FRA 法兰西公社联邦国策全图（由 AL法国.drawio 1:1 转写）
-# R100 生成，R102/R105/R112 迭代；R147 全量装填 drawio；R148 将第三国际右半 31 个升级为 shared_focus
 # 其中 177 个既有国策保留原 id / cost / icon / completion_reward，同步 drawio 坐标与前置；
 # 46 个新国策仅含 id / cost / icon / prerequisite / x / y，不安排任何效果。
 # 最下方第三国际联合国策：开头「英特纳雄耐尔」与右半「铁幕时代的革命斗争」分支为英法美共享，
-# 已升级为顶层 shared_focus 并挂载于 FRA / ENG / USA 三树（见 TNW_SWI_shared_focus.txt）；
 # 左半「马克思的法兰西化身」分支为法国专属，保留在本文件普通 focus 中。
 # 横向 120=1、纵向 100=1。
 focus_tree = {
+	shared_focus = SWI_internationale
 	continuous_focus_position = { x = 100 y = 2000 }
 	id = FRA_initial
 	country = {
@@ -17,38 +17,7 @@ focus_tree = {
 		}
 	}
 	default = yes
-	### ===== 第三国际联合国策：英法美共享（31 个，定义见 TNW_SWI_shared_focus.txt）=====
-	shared_focus = SWI_internationale
-	shared_focus = SWI_revolutionary_struggle_iron_curtain_era
-	shared_focus = SWI_socialist_international_outpost
-	shared_focus = SWI_suppress_svoboda_in_asia_africa_latin_america
-	shared_focus = SWI_southeast_asia_arbitration_action
-	shared_focus = SWI_expand_pan_european_garrisons
-	shared_focus = SWI_pursue_former_regime_remnants
-	shared_focus = SWI_party_relations_support_foreign_strategy
-	shared_focus = SWI_from_world_periphery_to_revolutionary_center
-	shared_focus = SWI_build_regional_revolutionary_radiation_center
-	shared_focus = SWI_target_imperial_colonial_remnants
-	shared_focus = SWI_target_independent_anti_socialist_regimes
-	shared_focus = SWI_sanction_plata_alliance
-	shared_focus = SWI_oppose_new_reactionary_nationalism_in_sea
-	shared_focus = SWI_dakar_strategy
-	shared_focus = SWI_canberra_strategy
-	shared_focus = SWI_konya_strategy
-	shared_focus = SWI_build_west_african_encirclement
-	shared_focus = SWI_support_socialist_workers_international_initiative
-	shared_focus = SWI_weak_overpowering_strong_gamble
-	shared_focus = SWI_rio_strategy
-	shared_focus = SWI_monitor_syria_iraq_changes
-	shared_focus = SWI_destabilize_central_african_regimes
-	shared_focus = SWI_support_mafiao_archipelago_encirclement
-	shared_focus = SWI_intervene_in_burma_cambodia
-	shared_focus = SWI_handle_uruguayan_split
-	shared_focus = SWI_consolidate_tripoli_revolutionary_subcenter
-	shared_focus = SWI_domino_effect
-	shared_focus = SWI_accept_americas_exiles
-	shared_focus = SWI_deepen_us_brazil_intelligence_cooperation
-	shared_focus = SWI_cut_andean_strategy
+
 
 	### 加香主席的巴西之旅
 	focus = {

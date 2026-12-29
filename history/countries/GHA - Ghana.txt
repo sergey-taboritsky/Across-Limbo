@@ -3,6 +3,34 @@
 set_convoys = 15
 
 recruit_character = GHA_Thomas_Hutton_Mills
+recruit_character = GHA_Ebenezer_Ako_Adjei
+recruit_character = GHA_Imoru_Egala
+recruit_character = GHA_Kofi_Baako
+recruit_character = GHA_Hannah_Kudjoe
+recruit_character = GHA_Sophia_Doku
+recruit_character = GHA_Miss_Clarke
+recruit_character = GHA_Agnes_Tagoe_Quarcoopome
+recruit_character = GHA_Osei_Kufuor
+recruit_character = GHA_B_A_Adeler
+recruit_character = GHA_Kwame_Nkrumah
+recruit_character = GHA_Komla_Gbedemah
+recruit_character = GHA_Kojo_Botsio
+recruit_character = GHA_Krobo_Edusei
+recruit_character = GHA_George_Padmore
+recruit_character = GHA_Bankole_Awoonor_Renner
+recruit_character = GHA_Wallace_Johnson
+recruit_character = GHA_Anthony_Woode
+recruit_character = GHA_Pobee_Biney
+recruit_character = GHA_Techie_Menson
+recruit_character = GHA_Manfred_Gaisie
+recruit_character = GHA_Joe_Annan
+recruit_character = GHA_J_B_Danquah
+recruit_character = GHA_Edward_Akufo_Addo
+recruit_character = GHA_William_Ofori_Atta
+recruit_character = GHA_K_A_Busia
+recruit_character = GHA_Nii_Kwabena_Bonne_III
+recruit_character = GHA_Simon_Diedong_Dombo
+recruit_character = GHA_Obetsebi_Lamptey
 
 set_politics = {
 	ruling_party = Social_democracy
@@ -11,13 +39,41 @@ set_politics = {
 	elections_allowed = no
 }
 set_popularities = {
-	Liberalism = 25
-	Nationalism = 20
-	communist = 5
-	Social_democracy = 50
+	Social_democracy = 30
+	socialism = 22
+	syndicalism = 14
+	Liberalism = 12
+	Conservatism = 10
+	communist = 6
+	Absolutism = 3
+	Nationalism = 2
+	Authoritarianism = 1
 }
 
 # R29 势力范围：法伦斯泰尔国际
 add_ideas = {
 	phalanstere_aligned_nation
 }
+
+# R161: 开局三项民族精神与两个常驻动态修正变量
+add_ideas = {
+	GHA_provisional_revolution_government
+	GHA_coastal_enclave
+	GHA_unliquidated_cocoa_revenue
+}
+set_variable = { GHA_pdf_org_var = 0 }
+set_variable = { GHA_pdf_attack_var = 0 }
+set_variable = { GHA_pdf_defence_var = 0 }
+set_variable = { GHA_pdf_training_var = 0 }
+set_variable = { GHA_pdf_conscription_var = 0 }
+set_variable = { GHA_pdf_supply_var = 0 }
+set_variable = { GHA_rdf_pp_var = 0 }
+set_variable = { GHA_rdf_stability_var = 0 }
+set_variable = { GHA_rdf_war_support_var = 0 }
+set_variable = { GHA_rdf_drift_var = 0 }
+set_variable = { GHA_rdf_resistance_var = 0 }
+set_variable = { GHA_rdf_consumer_goods_var = 0 }
+set_variable = { GHA_rdf_opinion_var = 0 }
+set_variable = { GHA_cocoa_sovereignty_var = 0 }
+set_variable = { GHA_front_cohesion_var = 0 }
+set_variable = { GHA_pdf_readiness_var = 0 }
