@@ -1,5 +1,4 @@
-# R157 第三国际共享国策入口 shared_focus = SWI_internationale（30 个 joint_focus 见 TNW_SWI_shared_focus.txt）
-# ENG 国策树 · 第三国际联合国策（英法美共享预留）
+# R163 第三国际 joint_focus 共享入口（30 个 joint_focus 见 TNW_SWI_shared_focus.txt；零 FRA 专属内容）
 focus_tree = {
 	shared_focus = SWI_internationale
 	id = ENG_initial
@@ -11,6 +10,5 @@ focus_tree = {
 		}
 	}
 	default = yes
-
-	continuous_focus_position = { x = 100 y = 2000 }
+	continuous_focus_position = { x = 0 y = 12 }
 }

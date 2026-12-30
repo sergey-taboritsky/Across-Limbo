@@ -1,9 +1,16 @@
-# 第三国际联合国策 · 英法美共享焦点（原版北欧理事会 joint_focus 机制）
-# 结构：shared_focus = SWI_internationale 为唯一入口（各国树各挂一行），
-# 其余 30 个顶层 joint_focus 以 relative_position_id 相对入口定位，
-# 由 joint_trigger = { SWI_basic_joint_trigger = yes } 判定参与国（FRA/ENG/USA），
-# 配 completion_reward_joint_originator / _member 双段奖励；
-# 法国专属「马克思的法兰西化身」左半分支始终只在 TNW_FRA_FocusTree.txt 普通 focus 中。
+# 第三国际联合国策 · 英法美 joint_focus 共享分支（原版北欧理事会 nordic_shared.txt 同构）
+# 入口 shared_focus = SWI_internationale 由各国树各挂 1 行；按 has_focus_tree 以 offset 定位，
+# ENG/USA 树入口独立置于 (0,0)，与法国专属 20 焦点（仅存 TNW_FRA_FocusTree.txt）零重叠。
+# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
+# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
+# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
+# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
+# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
+# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
+# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
+# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
+# 右半 30 节点全部为 joint_focus：SWI_basic_joint_trigger 判定参与资格，
+# completion_reward / completion_reward_joint_originator / completion_reward_joint_member 三段齐备。
 
 ### internationale (shared_focus entry)
 shared_focus = {
@@ -13,6 +20,22 @@ shared_focus = {
 	cost = 2
 	x = 25
 	y = 13
+
+	offset = {
+		x = 0
+		y = 0
+		trigger = { has_focus_tree = FRA_initial }
+	}
+	offset = {
+		x = -25
+		y = -13
+		trigger = { has_focus_tree = ENG_initial }
+	}
+	offset = {
+		x = -25
+		y = -13
+		trigger = { has_focus_tree = USA_initial }
+	}
 }
 
 ### revolutionary_struggle_iron_curtain_era
@@ -21,15 +44,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+		has_completed_focus = SWI_internationale
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_revolutionary_struggle_iron_curtain_era_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_revolution
 	cost = 2
-	prerequisite = { focus = SWI_internationale }
 	relative_position_id = SWI_internationale
 	x = 5
 	y = 1
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		add_war_support = 0.02
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		add_stability = 0.01
 	}
 }
 
@@ -39,15 +81,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_socialist_international_outpost_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_democratic_socialism
 	cost = 2
 	prerequisite = { focus = SWI_revolutionary_struggle_iron_curtain_era }
 	relative_position_id = SWI_internationale
 	x = 2
 	y = 2
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		army_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		army_experience = 5
 	}
 }
 
@@ -57,15 +118,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_suppress_svoboda_in_asia_africa_latin_america_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_secret_police
 	cost = 2
 	prerequisite = { focus = SWI_revolutionary_struggle_iron_curtain_era }
 	relative_position_id = SWI_internationale
 	x = 8
 	y = 2
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		add_war_support = 0.03
+		air_experience = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		air_experience = 5
 	}
 }
 
@@ -75,15 +155,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_southeast_asia_arbitration_action_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_constitutional_guarantees
 	cost = 2
 	prerequisite = { focus = SWI_socialist_international_outpost }
 	relative_position_id = SWI_internationale
 	x = 1
 	y = 3
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		navy_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		navy_experience = 5
 	}
 }
 
@@ -93,15 +192,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_expand_pan_european_garrisons_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_police_state
 	cost = 2
 	prerequisite = { focus = SWI_socialist_international_outpost }
 	relative_position_id = SWI_internationale
 	x = 3
 	y = 3
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		add_war_support = 0.02
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		add_stability = 0.01
 	}
 }
 
@@ -111,15 +229,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_pursue_former_regime_remnants_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_stable_government
 	cost = 2
 	prerequisite = { focus = SWI_suppress_svoboda_in_asia_africa_latin_america }
 	relative_position_id = SWI_internationale
 	x = 6
 	y = 3
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		army_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		army_experience = 5
 	}
 }
 
@@ -129,15 +266,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_party_relations_support_foreign_strategy_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_army_cooperation
 	cost = 2
 	prerequisite = { focus = SWI_suppress_svoboda_in_asia_africa_latin_america }
 	relative_position_id = SWI_internationale
 	x = 8
 	y = 3
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		add_war_support = 0.03
+		air_experience = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		air_experience = 5
 	}
 }
 
@@ -147,15 +303,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_from_world_periphery_to_revolutionary_center_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_revolutionary_government
 	cost = 2
 	prerequisite = { focus = SWI_suppress_svoboda_in_asia_africa_latin_america }
 	relative_position_id = SWI_internationale
 	x = 10
 	y = 3
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		navy_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		navy_experience = 5
 	}
 }
 
@@ -165,6 +340,16 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_build_regional_revolutionary_radiation_center_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_revolutionary_government
 	cost = 2
 	prerequisite = { focus = SWI_southeast_asia_arbitration_action }
@@ -172,9 +357,18 @@ joint_focus = {
 	relative_position_id = SWI_internationale
 	x = 2
 	y = 4
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		add_war_support = 0.02
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		add_stability = 0.01
 	}
 }
 
@@ -184,6 +378,16 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_target_imperial_colonial_remnants_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_crush_natpops
 	cost = 2
 	prerequisite = { focus = SWI_pursue_former_regime_remnants }
@@ -191,9 +395,18 @@ joint_focus = {
 	relative_position_id = SWI_internationale
 	x = 5
 	y = 4
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		army_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		army_experience = 5
 	}
 }
 
@@ -203,6 +416,16 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_target_independent_anti_socialist_regimes_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_stable_government
 	cost = 2
 	prerequisite = { focus = SWI_party_relations_support_foreign_strategy }
@@ -211,9 +434,18 @@ joint_focus = {
 	relative_position_id = SWI_internationale
 	x = 7
 	y = 4
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		add_war_support = 0.03
+		air_experience = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		air_experience = 5
 	}
 }
 
@@ -223,15 +455,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_sanction_plata_alliance_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_trade_interdiction
 	cost = 2
 	prerequisite = { focus = SWI_from_world_periphery_to_revolutionary_center }
 	relative_position_id = SWI_internationale
 	x = 9
 	y = 4
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		navy_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		navy_experience = 5
 	}
 }
 
@@ -241,15 +492,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_oppose_new_reactionary_nationalism_in_sea_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_national_populism
 	cost = 2
 	prerequisite = { focus = SWI_from_world_periphery_to_revolutionary_center }
 	relative_position_id = SWI_internationale
 	x = 11
 	y = 4
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		add_war_support = 0.02
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		add_stability = 0.01
 	}
 }
 
@@ -259,15 +529,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_dakar_strategy_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_bluewater_navy
 	cost = 2
 	prerequisite = { focus = SWI_build_regional_revolutionary_radiation_center }
 	relative_position_id = SWI_internationale
 	x = 0
 	y = 5
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		army_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		army_experience = 5
 	}
 }
 
@@ -277,15 +566,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_canberra_strategy_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_offensive_army
 	cost = 2
 	prerequisite = { focus = SWI_build_regional_revolutionary_radiation_center }
 	relative_position_id = SWI_internationale
 	x = 2
 	y = 5
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		add_war_support = 0.03
+		air_experience = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		air_experience = 5
 	}
 }
 
@@ -295,15 +603,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_konya_strategy_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_offensive_army
 	cost = 2
 	prerequisite = { focus = SWI_build_regional_revolutionary_radiation_center }
 	relative_position_id = SWI_internationale
 	x = 4
 	y = 5
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		navy_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		navy_experience = 5
 	}
 }
 
@@ -313,6 +640,16 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_build_west_african_encirclement_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_spreading_the_revolution
 	cost = 2
 	prerequisite = { focus = SWI_target_imperial_colonial_remnants }
@@ -320,9 +657,18 @@ joint_focus = {
 	relative_position_id = SWI_internationale
 	x = 6
 	y = 5
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		add_war_support = 0.02
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		add_stability = 0.01
 	}
 }
 
@@ -332,15 +678,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_support_socialist_workers_international_initiative_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_globe
 	cost = 2
 	prerequisite = { focus = SWI_party_relations_support_foreign_strategy }
 	relative_position_id = SWI_internationale
 	x = 8
 	y = 5
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		army_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		army_experience = 5
 	}
 }
 
@@ -350,6 +715,16 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_weak_overpowering_strong_gamble_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_checkmate
 	cost = 2
 	prerequisite = { focus = SWI_sanction_plata_alliance }
@@ -357,9 +732,18 @@ joint_focus = {
 	relative_position_id = SWI_internationale
 	x = 10
 	y = 5
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		add_war_support = 0.03
+		air_experience = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		air_experience = 5
 	}
 }
 
@@ -369,15 +753,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_rio_strategy_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_bluewater_navy
 	cost = 2
 	prerequisite = { focus = SWI_build_regional_revolutionary_radiation_center }
 	relative_position_id = SWI_internationale
 	x = 1
 	y = 6
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		navy_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		navy_experience = 5
 	}
 }
 
@@ -387,15 +790,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_monitor_syria_iraq_changes_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_secret_agents
 	cost = 2
 	prerequisite = { focus = SWI_konya_strategy }
 	relative_position_id = SWI_internationale
 	x = 3
 	y = 6
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		add_war_support = 0.02
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		add_stability = 0.01
 	}
 }
 
@@ -405,15 +827,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_destabilize_central_african_regimes_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_stable_government
 	cost = 2
 	prerequisite = { focus = SWI_build_west_african_encirclement }
 	relative_position_id = SWI_internationale
 	x = 6
 	y = 6
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		army_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		army_experience = 5
 	}
 }
 
@@ -423,15 +864,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_support_mafiao_archipelago_encirclement_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_spreading_the_revolution
 	cost = 2
 	prerequisite = { focus = SWI_weak_overpowering_strong_gamble }
 	relative_position_id = SWI_internationale
 	x = 8
 	y = 6
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		add_war_support = 0.03
+		air_experience = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		air_experience = 5
 	}
 }
 
@@ -441,15 +901,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_intervene_in_burma_cambodia_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_revolution_arms
 	cost = 2
 	prerequisite = { focus = SWI_weak_overpowering_strong_gamble }
 	relative_position_id = SWI_internationale
 	x = 10
 	y = 6
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		navy_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		navy_experience = 5
 	}
 }
 
@@ -459,15 +938,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_handle_uruguayan_split_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_uruguayan_cooperation
 	cost = 2
 	prerequisite = { focus = SWI_weak_overpowering_strong_gamble }
 	relative_position_id = SWI_internationale
 	x = 12
 	y = 6
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		add_war_support = 0.02
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		add_stability = 0.01
 	}
 }
 
@@ -477,15 +975,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_consolidate_tripoli_revolutionary_subcenter_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_revolutionary_government
 	cost = 2
 	prerequisite = { focus = SWI_konya_strategy }
 	relative_position_id = SWI_internationale
 	x = 4
 	y = 7
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		army_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		army_experience = 5
 	}
 }
 
@@ -495,6 +1012,16 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_domino_effect_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_crisis
 	cost = 2
 	prerequisite = { focus = SWI_support_mafiao_archipelago_encirclement }
@@ -502,9 +1029,18 @@ joint_focus = {
 	relative_position_id = SWI_internationale
 	x = 9
 	y = 7
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		add_war_support = 0.03
+		air_experience = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		air_experience = 5
 	}
 }
 
@@ -514,15 +1050,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_accept_americas_exiles_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_refugee_management
 	cost = 2
 	prerequisite = { focus = SWI_handle_uruguayan_split }
 	relative_position_id = SWI_internationale
 	x = 11
 	y = 7
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		navy_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		navy_experience = 5
 	}
 }
 
@@ -532,15 +1087,34 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_deepen_us_brazil_intelligence_cooperation_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_espionage
 	cost = 2
 	prerequisite = { focus = SWI_handle_uruguayan_split }
 	relative_position_id = SWI_internationale
 	x = 13
 	y = 7
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.03
+		add_war_support = 0.02
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		add_stability = 0.01
 	}
 }
 
@@ -550,14 +1124,33 @@ joint_focus = {
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
+	available = {
+		SWI_basic_joint_available = yes
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	complete_tooltip = SWI_cut_andean_strategy_joint_tt
+	ai_will_do = {
+		factor = 1
+	}
 	icon = GFX_goal_generic_develop_provinces
 	cost = 2
 	prerequisite = { focus = SWI_handle_uruguayan_split }
 	relative_position_id = SWI_internationale
 	x = 12
 	y = 8
+	completion_reward = {
+		add_political_power = 10
+	}
 	completion_reward_joint_originator = {
+		add_political_power = 30
+		add_stability = 0.02
+		army_experience = 10
+		add_command_power = 10
 	}
 	completion_reward_joint_member = {
+		add_political_power = 10
+		army_experience = 5
 	}
 }

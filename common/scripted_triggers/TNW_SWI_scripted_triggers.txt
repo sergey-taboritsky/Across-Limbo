@@ -1,5 +1,15 @@
-# 第三国际联合国策 joint_focus 成员资格（北欧理事会 NORDIC_basic_joint_trigger 同构）
+# 第三国际联合国策 joint_focus 成员资格（原版北欧理事会 NORDIC_basic_joint_trigger 同构）
 SWI_basic_joint_trigger = {
+	is_subject = no
+	OR = {
+		tag = FRA
+		tag = ENG
+		tag = USA
+	}
+}
+
+SWI_basic_joint_available = {
+	is_subject = no
 	OR = {
 		tag = FRA
 		tag = ENG

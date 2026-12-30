@@ -1,4 +1,4 @@
-# R157 第三国际共享国策入口 shared_focus = SWI_internationale（30 个 joint_focus 见 TNW_SWI_shared_focus.txt）
+# R163 第三国际共享国策入口 shared_focus = SWI_internationale；法国专属起点以 available/has_completed_focus 解耦（30 个 joint_focus 见 TNW_SWI_shared_focus.txt）
 # FRA 法兰西公社联邦国策全图（由 AL法国.drawio 1:1 转写）
 # 其中 177 个既有国策保留原 id / cost / icon / completion_reward，同步 drawio 坐标与前置；
 # 46 个新国策仅含 id / cost / icon / prerequisite / x / y，不安排任何效果。
@@ -363,7 +363,6 @@ focus_tree = {
 		}
 		mutually_exclusive = { focus = FRA_reorganize_algiers_pcf_group }
 		prerequisite = { focus = FRA_migrant_overseas_workers_committee }
-		prerequisite = { focus = FRA_reorganize_algiers_pcf_group }
 		x = 32
 		y = 2
 	}
@@ -557,8 +556,10 @@ focus_tree = {
 				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
 			}
 		}
-		prerequisite = { focus = FRA_reorganize_algiers_pcf_group }
-		prerequisite = { focus = FRA_formalize_overseas_territory_office }
+		prerequisite = {
+			focus = FRA_reorganize_algiers_pcf_group
+			focus = FRA_formalize_overseas_territory_office
+		}
 		x = 31
 		y = 3
 	}
@@ -605,7 +606,6 @@ focus_tree = {
 		icon = GFX_goal_generic_revolutionary_government
 		mutually_exclusive = { focus = FRA_manage_central_european_powder_keg }
 		prerequisite = { focus = FRA_anti_imperialist_former_allies }
-		prerequisite = { focus = FRA_manage_central_european_powder_keg }
 		x = 41
 		y = 3
 	}
@@ -749,7 +749,6 @@ focus_tree = {
 		}
 		mutually_exclusive = { focus = FRA_unify_commune_coops_reports }
 		prerequisite = { focus = FRA_second_five_year_plan }
-		prerequisite = { focus = FRA_unify_commune_coops_reports }
 		x = 23
 		y = 4
 	}
@@ -890,8 +889,10 @@ focus_tree = {
 			add_to_variable = { var = TNW_Affluence_value value = 8 }
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
 		}
-		prerequisite = { focus = FRA_unify_commune_coops_reports }
-		prerequisite = { focus = FRA_parallel_accounting_body }
+		prerequisite = {
+			focus = FRA_unify_commune_coops_reports
+			focus = FRA_parallel_accounting_body
+		}
 		x = 22
 		y = 5
 	}
@@ -944,8 +945,10 @@ focus_tree = {
 				clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
 			}
 		}
-		prerequisite = { focus = FRA_expand_arab_national_guard }
-		prerequisite = { focus = FRA_reorganize_algiers_legion }
+		prerequisite = {
+			focus = FRA_expand_arab_national_guard
+			focus = FRA_reorganize_algiers_legion
+		}
 		x = 31
 		y = 5
 	}
@@ -963,8 +966,10 @@ focus_tree = {
 		id = FRA_support_balkan_allies
 		cost = 2
 		icon = GFX_goal_generic_balkan_fist
-		prerequisite = { focus = FRA_maintain_german_demilitarization_consensus }
-		prerequisite = { focus = FRA_accelerate_red_germany_rearmament }
+		prerequisite = {
+			focus = FRA_maintain_german_demilitarization_consensus
+			focus = FRA_accelerate_red_germany_rearmament
+		}
 		x = 40
 		y = 5
 	}
@@ -1155,7 +1160,6 @@ focus_tree = {
 		}
 		mutually_exclusive = { focus = FRA_worker_reps_in_accounting }
 		prerequisite = { focus = FRA_material_supply_balance }
-		prerequisite = { focus = FRA_worker_reps_in_accounting }
 		x = 21
 		y = 7
 	}
@@ -1246,6 +1250,7 @@ focus_tree = {
 		icon = GFX_goal_generic_democratic_socialism
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = -16 }
+			FRA_shift_third_international_effect = yes
 			unlock_decision_tooltip = FRA_influence_third_international_decision
 		}
 		mutually_exclusive = { focus = FRA_socialist_international_emphasize_institutional_reform }
@@ -1260,11 +1265,11 @@ focus_tree = {
 		icon = GFX_goal_generic_democratic_socialism
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = 16 }
+			FRA_shift_third_international_effect = yes
 			unlock_decision_tooltip = FRA_influence_third_international_decision
 		}
 		mutually_exclusive = { focus = FRA_socialist_international_tighten_membership_review }
 		prerequisite = { focus = FRA_first_secretary_souvarine }
-		prerequisite = { focus = FRA_socialist_international_tighten_membership_review }
 		x = -19
 		y = 8
 	}
@@ -1518,6 +1523,7 @@ focus_tree = {
 		id = FRA_continue_norwegian_labour_friendship
 		cost = 2
 		icon = GFX_goal_generic_foreign_diplomacy
+		mutually_exclusive = { focus = FRA_support_norwegian_communist_party }
 		prerequisite = { focus = FRA_bear_central_europe_revolutionary_duty }
 		x = 38
 		y = 8
@@ -1527,8 +1533,8 @@ focus_tree = {
 		id = FRA_support_norwegian_communist_party
 		cost = 2
 		icon = GFX_goal_generic_solidarity
+		mutually_exclusive = { focus = FRA_continue_norwegian_labour_friendship }
 		prerequisite = { focus = FRA_bear_central_europe_revolutionary_duty }
-		prerequisite = { focus = FRA_continue_norwegian_labour_friendship }
 		x = 40
 		y = 8
 	}
@@ -1537,6 +1543,7 @@ focus_tree = {
 		id = FRA_radicalize_austrian_social_democracy
 		cost = 2
 		icon = GFX_goal_generic_ideology_radical_socialist
+		mutually_exclusive = { focus = FRA_seat_for_pan_german_left }
 		prerequisite = { focus = FRA_bear_central_europe_revolutionary_duty }
 		x = 42
 		y = 8
@@ -1546,8 +1553,8 @@ focus_tree = {
 		id = FRA_seat_for_pan_german_left
 		cost = 2
 		icon = GFX_goal_generic_GBR_labour_party
+		mutually_exclusive = { focus = FRA_radicalize_austrian_social_democracy }
 		prerequisite = { focus = FRA_bear_central_europe_revolutionary_duty }
-		prerequisite = { focus = FRA_radicalize_austrian_social_democracy }
 		x = 44
 		y = 8
 	}
@@ -1558,11 +1565,14 @@ focus_tree = {
 		icon = GFX_goal_generic_paramilitary
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = -16 }
+			FRA_shift_red_army_high_command_effect = yes
 			unlock_decision_tooltip = FRA_influence_red_army_high_command_decision
 		}
 		mutually_exclusive = { focus = FRA_dual_army_upgrade_national_guard_equipment }
-		prerequisite = { focus = FRA_socialist_international_tighten_membership_review }
-		prerequisite = { focus = FRA_socialist_international_emphasize_institutional_reform }
+		prerequisite = {
+			focus = FRA_socialist_international_tighten_membership_review
+			focus = FRA_socialist_international_emphasize_institutional_reform
+		}
 		x = -21
 		y = 9
 	}
@@ -1573,12 +1583,14 @@ focus_tree = {
 		icon = GFX_goal_generic_military_equipment
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = 16 }
+			FRA_shift_red_army_high_command_effect = yes
 			unlock_decision_tooltip = FRA_influence_red_army_high_command_decision
 		}
 		mutually_exclusive = { focus = FRA_dual_army_strengthen_peoples_army_germany }
-		prerequisite = { focus = FRA_socialist_international_tighten_membership_review }
-		prerequisite = { focus = FRA_socialist_international_emphasize_institutional_reform }
-		prerequisite = { focus = FRA_dual_army_strengthen_peoples_army_germany }
+		prerequisite = {
+			focus = FRA_socialist_international_tighten_membership_review
+			focus = FRA_socialist_international_emphasize_institutional_reform
+		}
 		x = -19
 		y = 9
 	}
@@ -1754,8 +1766,10 @@ focus_tree = {
 		id = FRA_ease_swedish_relations
 		cost = 2
 		icon = GFX_goal_generic_champagne_diplomacy
-		prerequisite = { focus = FRA_support_norwegian_communist_party }
-		prerequisite = { focus = FRA_continue_norwegian_labour_friendship }
+		prerequisite = {
+			focus = FRA_support_norwegian_communist_party
+			focus = FRA_continue_norwegian_labour_friendship
+		}
 		x = 39
 		y = 9
 	}
@@ -1773,8 +1787,10 @@ focus_tree = {
 		id = FRA_anchluss
 		cost = 2
 		icon = GFX_goal_generic_flag_austria
-		prerequisite = { focus = FRA_radicalize_austrian_social_democracy }
-		prerequisite = { focus = FRA_seat_for_pan_german_left }
+		prerequisite = {
+			focus = FRA_radicalize_austrian_social_democracy
+			focus = FRA_seat_for_pan_german_left
+		}
 		x = 43
 		y = 9
 	}
@@ -1785,11 +1801,14 @@ focus_tree = {
 		icon = GFX_goal_generic_revolutionary_government
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = -16 }
+			FRA_shift_commune_council_effect = yes
 			unlock_decision_tooltip = FRA_influence_commune_council_decision
 		}
 		mutually_exclusive = { focus = FRA_commune_system_split_oversized_communes }
-		prerequisite = { focus = FRA_dual_army_strengthen_peoples_army_germany }
-		prerequisite = { focus = FRA_dual_army_upgrade_national_guard_equipment }
+		prerequisite = {
+			focus = FRA_dual_army_strengthen_peoples_army_germany
+			focus = FRA_dual_army_upgrade_national_guard_equipment
+		}
 		x = -21
 		y = 10
 	}
@@ -1800,12 +1819,14 @@ focus_tree = {
 		icon = GFX_goal_generic_revolutionary_government
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = 16 }
+			FRA_shift_commune_council_effect = yes
 			unlock_decision_tooltip = FRA_influence_commune_council_decision
 		}
 		mutually_exclusive = { focus = FRA_commune_system_merge_redundant_micro_communes }
-		prerequisite = { focus = FRA_dual_army_strengthen_peoples_army_germany }
-		prerequisite = { focus = FRA_dual_army_upgrade_national_guard_equipment }
-		prerequisite = { focus = FRA_commune_system_merge_redundant_micro_communes }
+		prerequisite = {
+			focus = FRA_dual_army_strengthen_peoples_army_germany
+			focus = FRA_dual_army_upgrade_national_guard_equipment
+		}
 		x = -19
 		y = 10
 	}
@@ -1828,7 +1849,6 @@ focus_tree = {
 		mutually_exclusive = { focus = FRA_invest_gas_diffusion focus = FRA_invest_heavy_water }
 		prerequisite = { focus = FRA_atomic_theory_group }
 		prerequisite = { focus = FRA_isotope_separation_pilot }
-		prerequisite = { focus = FRA_invest_gas_diffusion }
 		x = -6
 		y = 10
 	}
@@ -1840,8 +1860,6 @@ focus_tree = {
 		mutually_exclusive = { focus = FRA_invest_gas_diffusion focus = FRA_invest_centrifuge }
 		prerequisite = { focus = FRA_atomic_theory_group }
 		prerequisite = { focus = FRA_isotope_separation_pilot }
-		prerequisite = { focus = FRA_invest_gas_diffusion }
-		prerequisite = { focus = FRA_invest_centrifuge }
 		x = -4
 		y = 10
 	}
@@ -2054,12 +2072,15 @@ focus_tree = {
 		icon = GFX_goal_generic_council
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = -16 }
+			FRA_shift_party_central_effect = yes
 			unlock_decision_tooltip = FRA_influence_party_central_decision
 			unlock_decision_tooltip = FRA_influence_party_central_rally_decision
 		}
 		mutually_exclusive = { focus = FRA_municipal_committee_strengthen_executive }
-		prerequisite = { focus = FRA_commune_system_merge_redundant_micro_communes }
-		prerequisite = { focus = FRA_commune_system_split_oversized_communes }
+		prerequisite = {
+			focus = FRA_commune_system_merge_redundant_micro_communes
+			focus = FRA_commune_system_split_oversized_communes
+		}
 		x = -21
 		y = 11
 	}
@@ -2070,12 +2091,14 @@ focus_tree = {
 		icon = GFX_goal_generic_council
 		completion_reward = {
 			set_temp_variable = { FRA_leaning_shift_var = 16 }
+			FRA_shift_party_central_effect = yes
 			unlock_decision_tooltip = FRA_influence_party_central_decision
 		}
 		mutually_exclusive = { focus = FRA_municipal_committee_curtail_autonomy }
-		prerequisite = { focus = FRA_commune_system_merge_redundant_micro_communes }
-		prerequisite = { focus = FRA_commune_system_split_oversized_communes }
-		prerequisite = { focus = FRA_municipal_committee_curtail_autonomy }
+		prerequisite = {
+			focus = FRA_commune_system_merge_redundant_micro_communes
+			focus = FRA_commune_system_split_oversized_communes
+		}
 		x = -19
 		y = 11
 	}
@@ -2084,9 +2107,11 @@ focus_tree = {
 		id = FRA_first_plutonium_reactor
 		cost = 2
 		icon = GFX_goal_generic_nuclear
-		prerequisite = { focus = FRA_invest_centrifuge }
-		prerequisite = { focus = FRA_invest_gas_diffusion }
-		prerequisite = { focus = FRA_invest_heavy_water }
+		prerequisite = {
+			focus = FRA_invest_centrifuge
+			focus = FRA_invest_gas_diffusion
+			focus = FRA_invest_heavy_water
+		}
 		x = -6
 		y = 11
 	}
@@ -2279,7 +2304,6 @@ focus_tree = {
 		available = { always = no }
 		mutually_exclusive = { focus = FRA_pcf_central_committee_special_session }
 		prerequisite = { focus = FRA_first_secretary_souvarine }
-		prerequisite = { focus = FRA_pcf_central_committee_special_session }
 		x = -18
 		y = 12
 	}
@@ -2462,7 +2486,7 @@ focus_tree = {
 		id = FRA_marxist_incarnation_in_france
 		cost = 2
 		icon = GFX_goal_generic_Communist_Discourse
-		prerequisite = { focus = SWI_internationale }
+		available = { has_completed_focus = SWI_internationale }
 		x = 20
 		y = 14
 	}
@@ -2546,6 +2570,7 @@ focus_tree = {
 		id = FRA_establish_lafargue_academy
 		cost = 2
 		icon = GFX_goal_generic_military_academy
+		mutually_exclusive = { focus = FRA_merge_lenin_school_sorbonne }
 		prerequisite = { focus = FRA_central_role_of_the_party }
 		prerequisite = { focus = FRA_condemn_reconciliationism }
 		x = 21
@@ -2556,9 +2581,9 @@ focus_tree = {
 		id = FRA_merge_lenin_school_sorbonne
 		cost = 2
 		icon = GFX_goal_generic_double_research
+		mutually_exclusive = { focus = FRA_establish_lafargue_academy }
 		prerequisite = { focus = FRA_central_role_of_the_party }
 		prerequisite = { focus = FRA_set_example_of_socialist_unity }
-		prerequisite = { focus = FRA_establish_lafargue_academy }
 		x = 23
 		y = 17
 	}
@@ -2578,8 +2603,10 @@ focus_tree = {
 		id = FRA_formalize_soviet_russian_exile_gov
 		cost = 2
 		icon = GFX_goal_generic_flag_russia
-		prerequisite = { focus = FRA_establish_lafargue_academy }
-		prerequisite = { focus = FRA_merge_lenin_school_sorbonne }
+		prerequisite = {
+			focus = FRA_establish_lafargue_academy
+			focus = FRA_merge_lenin_school_sorbonne
+		}
 		x = 22
 		y = 18
 	}
@@ -2589,6 +2616,7 @@ focus_tree = {
 		id = FRA_spanish_american_branch
 		cost = 2
 		icon = GFX_goal_generic_flag_centroamerica
+		mutually_exclusive = { focus = FRA_latin_american_branch }
 		prerequisite = { focus = FRA_birth_of_comintern }
 		x = 17
 		y = 19
@@ -2598,8 +2626,8 @@ focus_tree = {
 		id = FRA_latin_american_branch
 		cost = 2
 		icon = GFX_goal_generic_flag_brazil
+		mutually_exclusive = { focus = FRA_spanish_american_branch }
 		prerequisite = { focus = FRA_birth_of_comintern }
-		prerequisite = { focus = FRA_spanish_american_branch }
 		x = 19
 		y = 19
 	}
@@ -2627,8 +2655,10 @@ focus_tree = {
 		id = FRA_african_democratic_union
 		cost = 2
 		icon = GFX_goal_generic_solidarity
-		prerequisite = { focus = FRA_latin_american_branch }
-		prerequisite = { focus = FRA_spanish_american_branch }
+		prerequisite = {
+			focus = FRA_latin_american_branch
+			focus = FRA_spanish_american_branch
+		}
 		x = 16
 		y = 20
 	}
@@ -2637,8 +2667,10 @@ focus_tree = {
 		id = FRA_japanese_branch_unification
 		cost = 2
 		icon = GFX_goal_generic_flag_japan
-		prerequisite = { focus = FRA_latin_american_branch }
-		prerequisite = { focus = FRA_spanish_american_branch }
+		prerequisite = {
+			focus = FRA_latin_american_branch
+			focus = FRA_spanish_american_branch
+		}
 		x = 18
 		y = 20
 	}
@@ -2647,8 +2679,10 @@ focus_tree = {
 		id = FRA_promote_transnational_party_building
 		cost = 2
 		icon = GFX_goal_generic_foreign_diplomacy
-		prerequisite = { focus = FRA_latin_american_branch }
-		prerequisite = { focus = FRA_spanish_american_branch }
+		prerequisite = {
+			focus = FRA_latin_american_branch
+			focus = FRA_spanish_american_branch
+		}
 		x = 20
 		y = 20
 	}

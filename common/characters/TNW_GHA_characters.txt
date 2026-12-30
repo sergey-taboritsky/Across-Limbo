@@ -13,6 +13,18 @@ characters = {
 			id = -1
 		}
 		
+
+		advisor = {
+			slot = head_of_government
+			idea_token = GHA_Thomas_Hutton_Mills_hog
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_mills_vested_power_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
 	}
 	GHA_Ebenezer_Ako_Adjei = {
 		name = GHA_Ebenezer_Ako_Adjei
@@ -23,6 +35,18 @@ characters = {
 			}
 			expire = "1999.1.1.1"
 			id = -1
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Ebenezer_Ako_Adjei_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_mills_vested_power_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
 		}
 	}
 	GHA_Imoru_Egala = {
@@ -35,6 +59,18 @@ characters = {
 			expire = "1999.1.1.1"
 			id = -1
 		}
+
+		advisor = {
+			slot = head_of_government
+			idea_token = GHA_Imoru_Egala_hog
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_caretaker_cabinet_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
 	}
 	GHA_Kofi_Baako = {
 		name = GHA_Kofi_Baako
@@ -45,6 +81,18 @@ characters = {
 			}
 			expire = "1999.1.1.1"
 			id = -1
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Kofi_Baako_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_mills_vested_power_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
 		}
 	}
 	GHA_Hannah_Kudjoe = {
@@ -57,6 +105,18 @@ characters = {
 			expire = "1999.1.1.1"
 			id = -1
 		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Hannah_Kudjoe_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_mills_vested_power_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
 	}
 	GHA_Sophia_Doku = {
 		name = GHA_Sophia_Doku
@@ -67,6 +127,18 @@ characters = {
 			}
 			expire = "1999.1.1.1"
 			id = -1
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Sophia_Doku_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_caretaker_cabinet_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
 		}
 	}
 	GHA_Miss_Clarke = {
@@ -79,6 +151,18 @@ characters = {
 			expire = "1999.1.1.1"
 			id = -1
 		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Miss_Clarke_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_caretaker_cabinet_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
 	}
 	GHA_Agnes_Tagoe_Quarcoopome = {
 		name = GHA_Agnes_Tagoe_Quarcoopome
@@ -89,6 +173,18 @@ characters = {
 			}
 			expire = "1999.1.1.1"
 			id = -1
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Agnes_Tagoe_Quarcoopome_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_caretaker_cabinet_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
 		}
 	}
 	GHA_Osei_Kufuor = {
@@ -101,6 +197,18 @@ characters = {
 			expire = "1999.1.1.1"
 			id = -1
 		}
+
+		advisor = {
+			slot = theorist
+			idea_token = GHA_Osei_Kufuor_theorist
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_danquah_cabinet_flag }
+			traits = { military_theorist }
+			ledger = army
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
 	}
 	GHA_B_A_Adeler = {
 		name = GHA_B_A_Adeler
@@ -111,6 +219,18 @@ characters = {
 			}
 			expire = "1999.1.1.1"
 			id = -1
+		}
+
+		advisor = {
+			slot = theorist
+			idea_token = GHA_B_A_Adeler_theorist
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_caretaker_cabinet_flag }
+			traits = { military_theorist }
+			ledger = army
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
 		}
 	}
 	GHA_Kwame_Nkrumah = {
@@ -134,6 +254,18 @@ characters = {
 			expire = "1999.1.1.1"
 			id = -1
 		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Komla_Gbedemah_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_padmore_premiership_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
 	}
 	GHA_Kojo_Botsio = {
 		name = GHA_Kojo_Botsio
@@ -144,6 +276,18 @@ characters = {
 			}
 			expire = "1999.1.1.1"
 			id = -1
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Kojo_Botsio_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_padmore_premiership_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
 		}
 	}
 	GHA_Krobo_Edusei = {
@@ -156,6 +300,18 @@ characters = {
 			expire = "1999.1.1.1"
 			id = -1
 		}
+
+		advisor = {
+			slot = theorist
+			idea_token = GHA_Krobo_Edusei_theorist
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_padmore_premiership_flag }
+			traits = { military_theorist }
+			ledger = army
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
 	}
 	GHA_George_Padmore = {
 		name = GHA_George_Padmore
@@ -167,6 +323,18 @@ characters = {
 			expire = "1999.1.1.1"
 			id = -1
 		}
+
+		advisor = {
+			slot = head_of_government
+			idea_token = GHA_George_Padmore_hog
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_padmore_premiership_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
 	}
 	GHA_Bankole_Awoonor_Renner = {
 		name = GHA_Bankole_Awoonor_Renner
@@ -177,6 +345,18 @@ characters = {
 			}
 			expire = "1999.1.1.1"
 			id = -1
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Bankole_Awoonor_Renner_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_padmore_premiership_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
 		}
 	}
 	GHA_Wallace_Johnson = {
@@ -200,6 +380,18 @@ characters = {
 			expire = "1999.1.1.1"
 			id = -1
 		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Anthony_Woode_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_padmore_premiership_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
 	}
 	GHA_Pobee_Biney = {
 		name = GHA_Pobee_Biney
@@ -210,6 +402,18 @@ characters = {
 			}
 			expire = "1999.1.1.1"
 			id = -1
+		}
+
+		advisor = {
+			slot = theorist
+			idea_token = GHA_Pobee_Biney_theorist
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_mills_vested_power_flag }
+			traits = { military_theorist }
+			ledger = army
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
 		}
 	}
 	GHA_Techie_Menson = {
@@ -222,6 +426,18 @@ characters = {
 			expire = "1999.1.1.1"
 			id = -1
 		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Techie_Menson_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_mills_vested_power_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
 	}
 	GHA_Manfred_Gaisie = {
 		name = GHA_Manfred_Gaisie
@@ -232,6 +448,18 @@ characters = {
 			}
 			expire = "1999.1.1.1"
 			id = -1
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Manfred_Gaisie_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_caretaker_cabinet_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
 		}
 	}
 	GHA_Joe_Annan = {
@@ -255,6 +483,18 @@ characters = {
 			expire = "1999.1.1.1"
 			id = -1
 		}
+
+		advisor = {
+			slot = head_of_government
+			idea_token = GHA_J_B_Danquah_hog
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_danquah_cabinet_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
 	}
 	GHA_Edward_Akufo_Addo = {
 		name = GHA_Edward_Akufo_Addo
@@ -266,6 +506,18 @@ characters = {
 			expire = "1999.1.1.1"
 			id = -1
 		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Edward_Akufo_Addo_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_danquah_cabinet_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
 	}
 	GHA_William_Ofori_Atta = {
 		name = GHA_William_Ofori_Atta
@@ -276,6 +528,18 @@ characters = {
 			}
 			expire = "1999.1.1.1"
 			id = -1
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_William_Ofori_Atta_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_danquah_cabinet_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
 		}
 	}
 	GHA_K_A_Busia = {
@@ -299,6 +563,18 @@ characters = {
 			expire = "1999.1.1.1"
 			id = -1
 		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Nii_Kwabena_Bonne_III_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_danquah_cabinet_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
 	}
 	GHA_Simon_Diedong_Dombo = {
 		name = GHA_Simon_Diedong_Dombo
@@ -320,6 +596,18 @@ characters = {
 			}
 			expire = "1999.1.1.1"
 			id = -1
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = GHA_Obetsebi_Lamptey_advisor
+			allowed = { original_tag = GHA }
+			visible = { has_country_flag = GHA_danquah_cabinet_flag }
+			traits = {  }
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
 		}
 	}
 }

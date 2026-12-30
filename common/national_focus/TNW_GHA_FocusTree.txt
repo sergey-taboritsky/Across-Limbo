@@ -1,4 +1,5 @@
 # R161: 加纳国策树（AL加纳.drawio 76 节点 / 110 连线 1:1 实装；6 条双向箭头=互斥）
+# R163 政治转线（set_country_leader / set_politics / 路线 flag）与宣战（ASH / TOG / DGB）已闭环，汇合前置 OR 修正
 # 效果按本仓法国国策标准：cost / icon / completion_reward(log + custom_effect_tooltip + 变量与flag) / prerequisite / mutually_exclusive / x / y
 # 地域口径仅含「下沃尔特统一」（阿肯族领地／洛美方向／达戈姆巴），不涉及上沃尔特或 VOL。
 focus_tree = {
@@ -48,8 +49,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_expand_executive_council }
-		x = -2
-		y = 2
+		x = -1
+		y = 1
 	}
 
 	### 清算西非商人联盟的账务
@@ -67,8 +68,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_expand_executive_council }
-		x = 2
-		y = 2
+		x = 1
+		y = 1
 	}
 
 	### 转正罢工委员会
@@ -91,7 +92,7 @@ focus_tree = {
 		prerequisite = { focus = GHA_revise_cocoa_revenue_act }
 		prerequisite = { focus = GHA_liquidate_awam_accounts }
 		x = 0
-		y = 4
+		y = 2
 	}
 
 	### 安置革命老兵
@@ -109,8 +110,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_turn_strike_committee_legal }
-		x = -4
-		y = 6
+		x = -2
+		y = 3
 	}
 
 	### 留任英裔事务官
@@ -131,7 +132,7 @@ focus_tree = {
 		prerequisite = { focus = GHA_turn_strike_committee_legal }
 		mutually_exclusive = { focus = GHA_purge_civil_service }
 		x = 0
-		y = 6
+		y = 3
 	}
 
 	### 清洗公务员系统
@@ -151,8 +152,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_turn_strike_committee_legal }
 		mutually_exclusive = { focus = GHA_retain_british_officials }
-		x = 4
-		y = 6
+		x = 2
+		y = 3
 	}
 
 	### 国家化革命军队纠察队
@@ -174,10 +175,12 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_settle_revolution_veterans }
-		prerequisite = { focus = GHA_retain_british_officials }
-		prerequisite = { focus = GHA_purge_civil_service }
+		prerequisite = {
+			focus = GHA_retain_british_officials
+			focus = GHA_purge_civil_service
+		}
 		x = 0
-		y = 8
+		y = 4
 	}
 
 	### 召开特别党代会
@@ -188,6 +191,8 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_extraordinary_party_congress"
 			custom_effect_tooltip = GHA_extraordinary_party_congress_tt
+			set_politics = { ruling_party = socialism elections_allowed = no }
+			set_country_flag = GHA_left_coup_route_flag
 			add_political_power = 25
 			add_stability = -5
 			add_to_variable = { var = GHA_rdf_pp_var value = 0.05 }
@@ -196,8 +201,8 @@ focus_tree = {
 		prerequisite = { focus = GHA_nationalize_revolutionary_pickets }
 		mutually_exclusive = { focus = GHA_parliamentary_elections }
 		mutually_exclusive = { focus = GHA_third_constitutionalist_campaign }
-		x = -16
-		y = 10
+		x = -7
+		y = 5
 	}
 
 	### 落实议会选举
@@ -219,7 +224,7 @@ focus_tree = {
 		mutually_exclusive = { focus = GHA_extraordinary_party_congress }
 		mutually_exclusive = { focus = GHA_third_constitutionalist_campaign }
 		x = 0
-		y = 10
+		y = 5
 	}
 
 	### 第三次护宪运动
@@ -230,6 +235,8 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_third_constitutionalist_campaign"
 			custom_effect_tooltip = GHA_third_constitutionalist_campaign_tt
+			set_politics = { ruling_party = Social_democracy elections_allowed = no }
+			set_country_flag = GHA_caretaker_route_flag
 			add_stability = 8
 			add_political_power = 10
 			add_to_variable = { var = GHA_pdf_org_var value = 0.03 }
@@ -240,8 +247,8 @@ focus_tree = {
 		prerequisite = { focus = GHA_nationalize_revolutionary_pickets }
 		mutually_exclusive = { focus = GHA_extraordinary_party_congress }
 		mutually_exclusive = { focus = GHA_parliamentary_elections }
-		x = 16
-		y = 10
+		x = 7
+		y = 5
 	}
 
 	### 总统恩克鲁玛
@@ -252,6 +259,8 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_president_nkrumah"
 			custom_effect_tooltip = GHA_president_nkrumah_tt
+			set_country_leader = GHA_Kwame_Nkrumah
+			set_country_flag = GHA_left_coup_route_flag
 			set_country_flag = GHA_nkrumah_presidency_flag
 			remove_ideas = GHA_provisional_revolution_government
 			add_to_variable = { var = GHA_rdf_pp_var value = 0.05 }
@@ -260,8 +269,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_extraordinary_party_congress }
-		x = -18
-		y = 12
+		x = -6
+		y = 6
 	}
 
 	### 总理帕德莫尔
@@ -281,8 +290,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_extraordinary_party_congress }
-		x = -14
-		y = 12
+		x = -8
+		y = 6
 	}
 
 	### 实权归于总统
@@ -293,6 +302,10 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_presidential_power_vested"
 			custom_effect_tooltip = GHA_presidential_power_vested_tt
+			set_country_leader = GHA_Thomas_Hutton_Mills
+			set_politics = { ruling_party = Social_democracy elections_allowed = yes }
+			remove_ideas = GHA_provisional_revolution_government
+			set_country_flag = GHA_mills_route_flag
 			set_country_flag = GHA_mills_vested_power_flag
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.05 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
@@ -302,7 +315,7 @@ focus_tree = {
 		prerequisite = { focus = GHA_parliamentary_elections }
 		mutually_exclusive = { focus = GHA_first_danquah_cabinet }
 		x = -2
-		y = 12
+		y = 6
 	}
 
 	### 第一届丹夸内阁
@@ -313,6 +326,10 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_first_danquah_cabinet"
 			custom_effect_tooltip = GHA_first_danquah_cabinet_tt
+			set_country_leader = GHA_J_B_Danquah
+			set_politics = { ruling_party = Liberalism elections_allowed = yes }
+			remove_ideas = GHA_provisional_revolution_government
+			set_country_flag = GHA_danquah_route_flag
 			set_country_flag = GHA_danquah_cabinet_flag
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
@@ -322,7 +339,7 @@ focus_tree = {
 		prerequisite = { focus = GHA_parliamentary_elections }
 		mutually_exclusive = { focus = GHA_presidential_power_vested }
 		x = 2
-		y = 12
+		y = 6
 	}
 
 	### 组建看守内阁
@@ -333,6 +350,8 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_caretaker_cabinet"
 			custom_effect_tooltip = GHA_caretaker_cabinet_tt
+			set_country_leader = GHA_Imoru_Egala
+			set_country_flag = GHA_caretaker_route_flag
 			set_country_flag = GHA_caretaker_cabinet_flag
 			remove_ideas = GHA_provisional_revolution_government
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.05 }
@@ -341,8 +360,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_third_constitutionalist_campaign }
-		x = 16
-		y = 12
+		x = 7
+		y = 6
 	}
 
 	### 接入国际非洲事务局
@@ -361,8 +380,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_president_nkrumah }
 		prerequisite = { focus = GHA_prime_minister_padmore }
-		x = -16
-		y = 14
+		x = -7
+		y = 7
 	}
 
 	### 反对新托管
@@ -382,8 +401,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_prime_minister_padmore }
-		x = -20
-		y = 14
+		x = -9
+		y = 7
 	}
 
 	### 没收亲德商盟资产
@@ -402,8 +421,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_president_nkrumah }
-		x = -12
-		y = 14
+		x = -5
+		y = 7
 	}
 
 	### 港口工人监督委员会
@@ -423,8 +442,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
 		}
 		prerequisite = { focus = GHA_oppose_new_trusteeship }
-		x = -20
-		y = 16
+		x = -10
+		y = 8
 	}
 
 	### 武装人民纠察护产队
@@ -443,8 +462,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_oppose_new_trusteeship }
-		x = -18
-		y = 16
+		x = -8
+		y = 8
 	}
 
 	### 建立可可出口国家垄断
@@ -464,8 +483,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_confiscate_pro_german_assets }
-		x = -14
-		y = 16
+		x = -6
+		y = 8
 	}
 
 	### 推广《阿克拉晚报》
@@ -483,8 +502,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_confiscate_pro_german_assets }
-		x = -12
-		y = 16
+		x = -4
+		y = 8
 	}
 
 	### 全面清退殖民官僚
@@ -503,8 +522,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_join_iasb }
-		x = -16
-		y = 18
+		x = -7
+		y = 9
 	}
 
 	### 建立党的青年组织
@@ -523,8 +542,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_port_workers_control_committee }
 		prerequisite = { focus = GHA_arm_peoples_pickets }
-		x = -19
-		y = 18
+		x = -9
+		y = 9
 	}
 
 	### 成立老兵近卫队
@@ -544,8 +563,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_cocoa_export_state_monopoly }
 		prerequisite = { focus = GHA_spread_accra_evening_news }
-		x = -13
-		y = 18
+		x = -5
+		y = 9
 	}
 
 	### 社会主义修宪运动
@@ -565,8 +584,8 @@ focus_tree = {
 		prerequisite = { focus = GHA_expel_colonial_bureaucrats }
 		prerequisite = { focus = GHA_build_party_youth_league }
 		prerequisite = { focus = GHA_form_veteran_guard }
-		x = -16
-		y = 20
+		x = -7
+		y = 10
 	}
 
 	### 启动革命法庭
@@ -585,8 +604,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_resistance_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_socialist_constitutional_reform }
-		x = -18
-		y = 22
+		x = -8
+		y = 11
 	}
 
 	### 申请正式成员地位
@@ -604,8 +623,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_socialist_constitutional_reform }
-		x = -14
-		y = 22
+		x = -6
+		y = 11
 	}
 
 	### 闪耀的西非红星
@@ -625,8 +644,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_launch_revolutionary_tribunal }
 		prerequisite = { focus = GHA_apply_full_swi_membership }
-		x = -16
-		y = 24
+		x = -7
+		y = 12
 	}
 
 	### 建立可可价格稳定基金
@@ -643,10 +662,12 @@ focus_tree = {
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 		}
-		prerequisite = { focus = GHA_presidential_power_vested }
-		prerequisite = { focus = GHA_first_danquah_cabinet }
-		x = -4
-		y = 14
+		prerequisite = {
+			focus = GHA_presidential_power_vested
+			focus = GHA_first_danquah_cabinet
+		}
+		x = 0
+		y = 8
 	}
 
 	### 三方定价委员会
@@ -665,8 +686,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_presidential_power_vested }
-		x = -2
-		y = 14
+		x = -3
+		y = 7
 	}
 
 	### 殖民资产清算与补偿
@@ -684,8 +705,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_presidential_power_vested }
-		x = 0
-		y = 14
+		x = -1
+		y = 7
 	}
 
 	### 普及基础教育
@@ -703,8 +724,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_first_danquah_cabinet }
-		x = 3
-		y = 14
+		x = 1
+		y = 7
 	}
 
 	### 联合省议会改革
@@ -722,8 +743,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
 		}
 		prerequisite = { focus = GHA_first_danquah_cabinet }
-		x = 5
-		y = 14
+		x = 3
+		y = 7
 	}
 
 	### 结汇审计委员会
@@ -742,8 +763,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_tripartite_pricing_board }
 		prerequisite = { focus = GHA_colonial_asset_compensation }
-		x = -1
-		y = 16
+		x = -2
+		y = 8
 	}
 
 	### 重订酋长的议会席位
@@ -762,8 +783,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_universal_primary_education }
 		prerequisite = { focus = GHA_provincial_council_reform }
-		x = 4
-		y = 16
+		x = 2
+		y = 8
 	}
 
 	### 将罢工委员会转向法律主体
@@ -782,11 +803,13 @@ focus_tree = {
 			add_to_variable = { var = GHA_rdf_pp_var value = -0.02 }
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
 		}
-		prerequisite = { focus = GHA_cocoa_price_stabilisation_fund }
-		prerequisite = { focus = GHA_cocoa_exchange_audit_committee }
-		prerequisite = { focus = GHA_revise_chiefs_seats }
-		x = 1
-		y = 18
+		prerequisite = {
+			focus = GHA_cocoa_price_stabilisation_fund
+			focus = GHA_cocoa_exchange_audit_committee
+			focus = GHA_revise_chiefs_seats
+		}
+		x = 0
+		y = 9
 	}
 
 	### 放眼北方
@@ -802,8 +825,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_strike_committee_legal_entity }
-		x = -1
-		y = 20
+		x = -2
+		y = 10
 	}
 
 	### 改编纠察队为国家宪兵
@@ -822,8 +845,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_strike_committee_legal_entity }
 		mutually_exclusive = { focus = GHA_veterans_pensions_first }
-		x = 1
-		y = 20
+		x = 0
+		y = 10
 	}
 
 	### 优先抚恤退伍军人
@@ -843,8 +866,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_strike_committee_legal_entity }
 		mutually_exclusive = { focus = GHA_convert_pickets_to_gendarmerie }
-		x = 3
-		y = 20
+		x = 2
+		y = 10
 	}
 
 	### 筹备联邦化整合
@@ -862,8 +885,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_look_north }
-		x = 0
-		y = 22
+		x = -1
+		y = 11
 	}
 
 	### 完成军队国家化
@@ -882,10 +905,12 @@ focus_tree = {
 			add_to_variable = { var = GHA_pdf_readiness_var value = 1 }
 			clamp_variable = { var = GHA_pdf_readiness_var max = 5 min = 0 }
 		}
-		prerequisite = { focus = GHA_convert_pickets_to_gendarmerie }
-		prerequisite = { focus = GHA_veterans_pensions_first }
-		x = 2
-		y = 22
+		prerequisite = {
+			focus = GHA_convert_pickets_to_gendarmerie
+			focus = GHA_veterans_pensions_first
+		}
+		x = 1
+		y = 11
 	}
 
 	### 阿肯民族的心脏
@@ -904,8 +929,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_prepare_federal_integration }
 		prerequisite = { focus = GHA_complete_army_nationalisation }
-		x = 1
-		y = 24
+		x = 0
+		y = 12
 	}
 
 	### 重组财政委员会
@@ -922,8 +947,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_caretaker_cabinet }
-		x = 16
-		y = 14
+		x = 5
+		y = 7
 	}
 
 	### 驱散政客对港口的占领
@@ -942,8 +967,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_caretaker_cabinet }
-		x = 18
-		y = 14
+		x = 7
+		y = 7
 	}
 
 	### 清偿老兵欠饷
@@ -962,8 +987,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_caretaker_cabinet }
-		x = 20
-		y = 14
+		x = 9
+		y = 7
 	}
 
 	### 重建商盟互市
@@ -981,8 +1006,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_reorganize_finance_committee }
-		x = 16
-		y = 16
+		x = 4
+		y = 8
 	}
 
 	### 恢复海关与可可结汇
@@ -1002,8 +1027,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_reorganize_finance_committee }
 		prerequisite = { focus = GHA_dispel_politician_port_occupation }
-		x = 18
-		y = 16
+		x = 6
+		y = 8
 	}
 
 	### 解除准军事部队武装
@@ -1024,8 +1049,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_dispel_politician_port_occupation }
 		prerequisite = { focus = GHA_pay_veteran_arrears }
-		x = 19
-		y = 16
+		x = 8
+		y = 8
 	}
 
 	### 挑选宪兵队伍
@@ -1043,8 +1068,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_pdf_training_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_pay_veteran_arrears }
-		x = 21
-		y = 16
+		x = 10
+		y = 8
 	}
 
 	### 重新启动出口信贷
@@ -1063,8 +1088,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_rebuild_merchant_exchange }
 		prerequisite = { focus = GHA_restore_customs_cocoa_remittance }
-		x = 18
-		y = 18
+		x = 5
+		y = 9
 	}
 
 	### 成立国民联盟
@@ -1083,8 +1108,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_disarm_paramilitaries }
 		prerequisite = { focus = GHA_select_gendarmerie_cadres }
-		x = 20
-		y = 18
+		x = 9
+		y = 9
 	}
 
 	### 整合左翼温和派
@@ -1102,8 +1127,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_form_national_union }
-		x = 22
-		y = 18
+		x = 10
+		y = 10
 	}
 
 	### 紧急票证条例
@@ -1120,8 +1145,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_restart_export_credit }
-		x = 18
-		y = 20
+		x = 4
+		y = 10
 	}
 
 	### 吸引船运回归
@@ -1139,8 +1164,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_restart_export_credit }
-		x = 19
-		y = 20
+		x = 6
+		y = 10
 	}
 
 	### 新基础设施建设项目
@@ -1157,8 +1182,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_form_national_union }
-		x = 21
-		y = 20
+		x = 8
+		y = 10
 	}
 
 	### 技术与发展委员会
@@ -1174,8 +1199,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_emergency_ration_ordinance }
-		x = 18
-		y = 22
+		x = 4
+		y = 11
 	}
 
 	### 实现预算平衡
@@ -1195,8 +1220,8 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_attract_shipping_return }
 		prerequisite = { focus = GHA_new_infrastructure_programme }
-		x = 19
-		y = 22
+		x = 7
+		y = 11
 	}
 
 	### 吸收抵制联盟的酋长势力
@@ -1214,8 +1239,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
 		}
 		prerequisite = { focus = GHA_integrate_moderate_left }
-		x = 22
-		y = 22
+		x = 10
+		y = 11
 	}
 
 	### 敲定过渡期限
@@ -1236,8 +1261,8 @@ focus_tree = {
 		prerequisite = { focus = GHA_balance_budget }
 		prerequisite = { focus = GHA_technical_development_council }
 		prerequisite = { focus = GHA_absorb_boycott_chiefs }
-		x = 20
-		y = 24
+		x = 7
+		y = 12
 	}
 
 	### 整军备战
@@ -1257,11 +1282,13 @@ focus_tree = {
 			add_to_variable = { var = GHA_pdf_readiness_var value = 1 }
 			clamp_variable = { var = GHA_pdf_readiness_var max = 5 min = 0 }
 		}
-		prerequisite = { focus = GHA_red_star_of_west_africa }
-		prerequisite = { focus = GHA_heart_of_akan_nation }
-		prerequisite = { focus = GHA_set_transition_timetable }
-		x = 1
-		y = 26
+		prerequisite = {
+			focus = GHA_red_star_of_west_africa
+			focus = GHA_heart_of_akan_nation
+			focus = GHA_set_transition_timetable
+		}
+		x = 0
+		y = 13
 	}
 
 	### 统一阿肯族领地
@@ -1279,8 +1306,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_military_preparedness }
-		x = -4
-		y = 28
+		x = -3
+		y = 14
 	}
 
 	### 德属多哥崩溃的余波
@@ -1296,8 +1323,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_military_preparedness }
-		x = 4
-		y = 28
+		x = 0
+		y = 14
 	}
 
 	### 看向北方
@@ -1313,8 +1340,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_pdf_conscription_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_military_preparedness }
-		x = 8
-		y = 28
+		x = 3
+		y = 14
 	}
 
 	### 获取农民联盟的跨境情报
@@ -1330,8 +1357,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_unify_akan_territories }
-		x = -6
-		y = 30
+		x = -4
+		y = 15
 	}
 
 	### 解放宣传
@@ -1350,7 +1377,7 @@ focus_tree = {
 		}
 		prerequisite = { focus = GHA_unify_akan_territories }
 		x = -2
-		y = 30
+		y = 15
 	}
 
 	### 巩固西境防卫
@@ -1366,8 +1393,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_pdf_defence_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_aftermath_of_german_togo_collapse }
-		x = 4
-		y = 30
+		x = 0
+		y = 15
 	}
 
 	### 旧殖民政权的宣称
@@ -1383,8 +1410,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_look_to_the_north }
-		x = 7
-		y = 30
+		x = 2
+		y = 15
 	}
 
 	### 浮桥与后勤准备
@@ -1400,8 +1427,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_look_to_the_north }
-		x = 9
-		y = 30
+		x = 4
+		y = 15
 	}
 
 	### 推翻复辟王国
@@ -1412,6 +1439,14 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_overthrow_restored_kingdom"
 			custom_effect_tooltip = GHA_overthrow_restored_kingdom_tt
+			declare_war_on = { target = ASH }
+			declare_war_on = { target = ASH }
+			declare_war_on = { target = ASH }
+			declare_war_on = { target = ASH }
+			declare_war_on = { target = ASH }
+			declare_war_on = { target = ASH }
+			declare_war_on = { target = ASH }
+			declare_war_on = { target = ASH }
 			army_experience = 15
 			add_to_variable = { var = GHA_pdf_attack_var value = 0.04 }
 			clamp_variable = { var = GHA_pdf_attack_var max = 0.5 min = -0.5 }
@@ -1420,10 +1455,58 @@ focus_tree = {
 			add_to_variable = { var = GHA_rdf_resistance_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_resistance_var max = 0.5 min = -0.5 }
 		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = ASH }
+				has_war_with = ASH
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = ASH }
+				has_war_with = ASH
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = ASH }
+				has_war_with = ASH
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = ASH }
+				has_war_with = ASH
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = ASH }
+				has_war_with = ASH
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = ASH }
+				has_war_with = ASH
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = ASH }
+				has_war_with = ASH
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = ASH }
+				has_war_with = ASH
+			}
+		}
 		prerequisite = { focus = GHA_gather_farmers_union_intelligence }
 		prerequisite = { focus = GHA_liberation_propaganda }
-		x = -4
-		y = 32
+		x = -3
+		y = 16
 	}
 
 	### 向洛美进军
@@ -1434,15 +1517,71 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_march_on_lome"
 			custom_effect_tooltip = GHA_march_on_lome_tt
+			declare_war_on = { target = TOG }
+			declare_war_on = { target = TOG }
+			declare_war_on = { target = TOG }
+			declare_war_on = { target = TOG }
+			declare_war_on = { target = TOG }
+			declare_war_on = { target = TOG }
+			declare_war_on = { target = TOG }
+			declare_war_on = { target = TOG }
 			army_experience = 10
 			add_to_variable = { var = GHA_pdf_attack_var value = 0.03 }
 			clamp_variable = { var = GHA_pdf_attack_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_pdf_supply_var value = 0.02 }
 			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
 		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = TOG }
+				has_war_with = TOG
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = TOG }
+				has_war_with = TOG
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = TOG }
+				has_war_with = TOG
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = TOG }
+				has_war_with = TOG
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = TOG }
+				has_war_with = TOG
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = TOG }
+				has_war_with = TOG
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = TOG }
+				has_war_with = TOG
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = TOG }
+				has_war_with = TOG
+			}
+		}
 		prerequisite = { focus = GHA_consolidate_western_defence }
-		x = 4
-		y = 32
+		x = 0
+		y = 16
 	}
 
 	### 突袭达戈姆巴
@@ -1453,16 +1592,72 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_raid_dagbon"
 			custom_effect_tooltip = GHA_raid_dagbon_tt
+			declare_war_on = { target = DGB }
+			declare_war_on = { target = DGB }
+			declare_war_on = { target = DGB }
+			declare_war_on = { target = DGB }
+			declare_war_on = { target = DGB }
+			declare_war_on = { target = DGB }
+			declare_war_on = { target = DGB }
+			declare_war_on = { target = DGB }
 			army_experience = 15
 			add_to_variable = { var = GHA_pdf_attack_var value = 0.04 }
 			clamp_variable = { var = GHA_pdf_attack_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_pdf_conscription_var value = 0.03 }
 			clamp_variable = { var = GHA_pdf_conscription_var max = 0.5 min = -0.5 }
 		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = DGB }
+				has_war_with = DGB
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = DGB }
+				has_war_with = DGB
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = DGB }
+				has_war_with = DGB
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = DGB }
+				has_war_with = DGB
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = DGB }
+				has_war_with = DGB
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = DGB }
+				has_war_with = DGB
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = DGB }
+				has_war_with = DGB
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = DGB }
+				has_war_with = DGB
+			}
+		}
 		prerequisite = { focus = GHA_old_colonial_regime_claim }
 		prerequisite = { focus = GHA_pontoon_and_logistics_preparation }
-		x = 8
-		y = 32
+		x = 3
+		y = 16
 	}
 
 	### 下沃尔特的统一
@@ -1486,8 +1681,8 @@ focus_tree = {
 		prerequisite = { focus = GHA_overthrow_restored_kingdom }
 		prerequisite = { focus = GHA_march_on_lome }
 		prerequisite = { focus = GHA_raid_dagbon }
-		x = 2
-		y = 34
+		x = 0
+		y = 17
 	}
 
 	### 整合跨国政党
@@ -1505,8 +1700,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_lower_volta_unification }
-		x = 0
-		y = 36
+		x = -1
+		y = 18
 	}
 
 	### 选举省议会和立法委员
@@ -1524,8 +1719,8 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
 		}
 		prerequisite = { focus = GHA_lower_volta_unification }
-		x = 4
-		y = 36
+		x = 1
+		y = 18
 	}
 
 }
