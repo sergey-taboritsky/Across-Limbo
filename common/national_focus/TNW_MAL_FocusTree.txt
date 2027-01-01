@@ -24,7 +24,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 		}
 	}
@@ -49,7 +49,7 @@ focus_tree = {
 			add_to_variable = { var = TNW_Bureaucracy_monthly_value value = 1 }
 			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
 			add_to_variable = { var = TNW_Literacy_level_value value = 5 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 			custom_effect_tooltip = MAL_leg_focus_citizenship_tt
 			add_to_variable = { var = MAL_leg_kmt_whip value = 5 }
@@ -116,7 +116,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_wel_prog_fall_tt
 			add_to_variable = { var = TNW_Affluence_value value = -5 }
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -156,7 +156,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 10 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_4_tt
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = MAL_leg_focus_republic_tt
 			add_to_variable = { var = MAL_leg_mu_loyalty value = -6 }
@@ -189,7 +189,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 4 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 		}
 	}
@@ -209,7 +209,7 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed MAL_Purge_Malacca_Royals"
 			custom_effect_tooltip = MAL_penang_unrest_rise_tt
 			add_to_variable = { var = TNW_penang_unrest value = 10 }
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_8_tt
 			add_to_variable = { var = capital_reserves value = 8 }
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 5 }
@@ -291,7 +291,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 3 }
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 		}
 	}
@@ -314,7 +314,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 5 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 		}
 	}
@@ -334,7 +334,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 5 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 		}
 	}
@@ -393,7 +393,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 		}
 	}
@@ -459,7 +459,7 @@ focus_tree = {
 				ideology = Authoritarianism
 				popularity = -0.02
 			}
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_6_tt
 			add_to_variable = { var = capital_reserves value = 6 }
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 5 }
@@ -503,7 +503,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 3 }
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 		}
 	}
@@ -546,7 +546,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 5 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 		}
 	}
@@ -569,7 +569,7 @@ focus_tree = {
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
 			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
 			add_to_variable = { var = TNW_Literacy_level_value value = 5 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 		}
 	}
@@ -593,7 +593,7 @@ focus_tree = {
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
 			custom_effect_tooltip = TNW_dev_ind_month_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_monthly_value value = 1 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 		}
 	}
@@ -614,7 +614,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 5 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 		}
 	}
@@ -639,7 +639,7 @@ focus_tree = {
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
 			custom_effect_tooltip = TNW_dev_edu_month_rise_tt
 			add_to_variable = { var = TNW_Literacy_level_monthly_value value = 1 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 			custom_effect_tooltip = MAL_kmt_focus_press_tt
 			add_to_variable = { var = MAL_kmt_lodge_str value = 5 }
@@ -668,7 +668,7 @@ focus_tree = {
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
 			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
 			add_to_variable = { var = TNW_Literacy_level_value value = 6 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 		}
 	}
@@ -708,7 +708,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 3 }
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 		}
 	}
@@ -746,7 +746,7 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed MAL_Sweep_Gangs"
 			custom_effect_tooltip = MAL_penang_unrest_rise_tt
 			add_to_variable = { var = TNW_penang_unrest value = 5 }
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_6_tt
 			add_to_variable = { var = capital_reserves value = 6 }
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
@@ -1418,7 +1418,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 4 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_6_tt
 			add_to_variable = { var = capital_reserves value = 6 }
 		}
 	}
@@ -1440,7 +1440,7 @@ focus_tree = {
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
 			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
 			add_to_variable = { var = TNW_Literacy_level_value value = 4 }
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_3_tt
 			add_to_variable = { var = capital_reserves value = 3 }
 		}
 	}
@@ -1457,7 +1457,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Share_Nanjing_Aid"
 			army_experience = 15
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_8_tt
 			add_to_variable = { var = capital_reserves value = 8 }
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_value value = 5 }
@@ -1488,7 +1488,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 3 }
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 		}
 	}
@@ -1514,7 +1514,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_agr_prog_rise_tt
 			add_to_variable = { var = TNW_Agriculture_value value = 3 }
 			clamp_variable = { var = TNW_Agriculture_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 		}
 	}
@@ -1537,7 +1537,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 5 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_4_tt
 			add_to_variable = { var = capital_reserves value = -4 }
 		}
 	}
@@ -1562,7 +1562,7 @@ focus_tree = {
 			add_to_variable = { var = TNW_Literacy_level_value value = 6 }
 			custom_effect_tooltip = TNW_dev_bur_month_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_monthly_value value = 1 }
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_3_tt
 			add_to_variable = { var = capital_reserves value = 3 }
 		}
 	}
@@ -1584,7 +1584,7 @@ focus_tree = {
 			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
 			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
 			add_to_variable = { var = TNW_Literacy_level_value value = 4 }
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_3_tt
 			add_to_variable = { var = capital_reserves value = 3 }
 		}
 	}
@@ -1606,7 +1606,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 5 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 		}
 	}
@@ -1632,7 +1632,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 5 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_5_tt
 			add_to_variable = { var = capital_reserves value = -5 }
 		}
 	}
@@ -1653,7 +1653,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -1679,7 +1679,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 3 }
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 		}
 	}
@@ -1705,7 +1705,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 3 }
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -1728,7 +1728,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 3 }
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 		}
 	}
@@ -1751,7 +1751,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_5_tt
 			add_to_variable = { var = capital_reserves value = -5 }
 		}
 	}
@@ -1806,7 +1806,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 6 }
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -1829,7 +1829,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 3 }
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -1855,7 +1855,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_agr_prog_rise_tt
 			add_to_variable = { var = TNW_Agriculture_value value = 4 }
 			clamp_variable = { var = TNW_Agriculture_value max = 100 min = 0 }
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_3_tt
 			add_to_variable = { var = capital_reserves value = 3 }
 		}
 	}
@@ -1885,7 +1885,7 @@ focus_tree = {
 			clamp_variable = { var = TNW_Bureaucracy_value max = 100 min = 0 }
 			custom_effect_tooltip = TNW_dev_ind_month_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_monthly_value value = 1 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_5_tt
 			add_to_variable = { var = capital_reserves value = -5 }
 			# 星洲联邦防卫军：变量全部归零，动态修正初始不提供任何效果
 			set_variable = { MAL_sfdf_arms_factory_build = 0 }
@@ -2120,7 +2120,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Islands_Encirclement"
 			navy_experience = 20
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_10_tt
 			add_to_variable = { var = capital_reserves value = -10 }
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
@@ -2145,7 +2145,7 @@ focus_tree = {
 			add_opinion_modifier = { target = PHI modifier = econo_trade_success }
 			add_opinion_modifier = { target = VIN modifier = econo_trade_success }
 			army_experience = 10
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_5_tt
 			add_to_variable = { var = capital_reserves value = -5 }
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 8 }
@@ -2191,7 +2191,7 @@ focus = {
 			log = "[GetLogRoot]: Focus Completed MAL_Strengthen_Archipelago_Cordon"
 			army_experience = 15
 			navy_experience = 15
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_15_tt
 			add_to_variable = { var = capital_reserves value = -15 }
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_value value = 10 }
@@ -2235,7 +2235,7 @@ focus = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Indo_Star_Confrontation_Front"
 			army_experience = 30
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_20_tt
 			add_to_variable = { var = capital_reserves value = -20 }
 			custom_effect_tooltip = TNW_arch_influence_up_tt
 			add_to_variable = { var = TNW_nanyang_influence value = 8 }
@@ -2278,7 +2278,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Secure_KL_Control"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
@@ -2325,7 +2325,7 @@ focus = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Tighten_Strait_Rights"
 			custom_effect_tooltip = TNW_arch_strait_toll_tt
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_5_tt
 			add_to_variable = { var = capital_reserves value = 5 }
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 8 }
@@ -2395,7 +2395,7 @@ focus = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Supplement_Naval_Vessels"
 			navy_experience = 25
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_4_tt
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_value value = 6 }
@@ -2419,7 +2419,7 @@ focus = {
 			log = "[GetLogRoot]: Focus Completed MAL_Jungle_Warfare_Training"
 			army_experience = 25
 			custom_effect_tooltip = TNW_arch_jungle_tt
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
 			add_to_variable = { var = TNW_Literacy_level_value value = 5 }
@@ -2468,7 +2468,7 @@ focus = {
 			log = "[GetLogRoot]: Focus Completed MAL_Militarize_Malacca"
 			army_experience = 15
 			navy_experience = 15
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_4_tt
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
@@ -2495,7 +2495,7 @@ focus = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Support_Minahasa_Federalists"
 			add_popularity = { ideology = Nationalism popularity = -0.02 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 			if = {
 				limit = { has_idea = phalanstere_aligned_nation }
@@ -2539,7 +2539,7 @@ focus = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Support_Gowa_Royalists"
 			add_popularity = { ideology = Conservatism popularity = 0.02 }
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 5 }
@@ -2585,7 +2585,7 @@ focus = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Contact_Nusa_Tenggara"
 			army_experience = 10
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 5 }
@@ -2652,7 +2652,7 @@ focus = {
 			log = "[GetLogRoot]: Focus Completed MAL_Philippines_Transit"
 			add_opinion_modifier = { target = PHI modifier = econo_trade_success }
 			custom_effect_tooltip = TNW_arch_transit_tt
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_5_tt
 			add_to_variable = { var = capital_reserves value = 5 }
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 6 }
@@ -2680,7 +2680,7 @@ focus = {
 			log = "[GetLogRoot]: Focus Completed MAL_Reach_Australia"
 			add_opinion_modifier = { target = AST modifier = econo_trade_success }
 			army_experience = 10
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_5_tt
 			add_to_variable = { var = capital_reserves value = 5 }
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 6 }
@@ -2827,7 +2827,7 @@ focus = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Disassemble_Indo_Indonesian_Union"
 			army_experience = 15
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_4_tt
 			add_to_variable = { var = capital_reserves value = -4 }
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_value value = 6 }
@@ -2867,7 +2867,7 @@ focus = {
 			set_country_flag = MAL_confrontation_phase_2
 			unlock_decision_tooltip = TNW_archipelago_proclaim_victory
 			army_experience = 15
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_10_tt
 			add_to_variable = { var = capital_reserves value = 10 }
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			add_to_variable = { var = TNW_Bureaucracy_value value = 8 }
@@ -3152,7 +3152,7 @@ focus = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Establish_Singapore_Admiralty"
 			navy_experience = 25
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 			add_to_variable = { MAL_sfdf_dockyard_output = 0.05 }
 			add_to_variable = { MAL_sfdf_navy_xp = 0.05 }
@@ -3180,7 +3180,7 @@ focus = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Homeland_Air_Defense_Conference"
 			air_experience = 25
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 			add_to_variable = { MAL_sfdf_air_attack = 0.03 }
 			add_to_variable = { MAL_sfdf_air_doctrine = -0.05 }
@@ -3205,7 +3205,7 @@ focus = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Claim_Japanese_Warship_Reparations"
 			navy_experience = 10
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_6_tt
 			add_to_variable = { var = capital_reserves value = 6 }
 			add_to_variable = { MAL_sfdf_dockyard_build = 0.05 }
 			effect_tooltip = {
@@ -3228,7 +3228,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Restore_German_East_Asia_Arsenal"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_4_tt
 			add_to_variable = { var = capital_reserves value = -4 }
 			random_owned_state = {
 				add_extra_state_shared_building_slots = 2
@@ -3264,7 +3264,7 @@ focus = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Recruit_Former_Singapore_Generals"
 			army_experience = 25
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 			add_to_variable = { MAL_sfdf_army_org = 0.03 }
 			add_to_variable = { MAL_sfdf_max_planning = 0.05 }
@@ -3289,7 +3289,7 @@ focus = {
 		mutually_exclusive = { focus = MAL_Consolidate_Radar_And_AA }
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Build_Hidden_Airfields"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 			random_owned_state = {
 				add_extra_state_shared_building_slots = 1
@@ -3322,7 +3322,7 @@ focus = {
 		mutually_exclusive = { focus = MAL_Build_Hidden_Airfields }
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Consolidate_Radar_And_AA"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 			random_owned_state = {
 				add_extra_state_shared_building_slots = 1
@@ -3357,7 +3357,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Purchase_Retired_US_Warships"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_5_tt
 			add_to_variable = { var = capital_reserves value = -5 }
 			navy_experience = 20
 			add_equipment_to_stockpile = {
@@ -3387,7 +3387,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Domestic_Armored_Cars_And_Artillery"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 			add_equipment_to_stockpile = {
 				type = artillery_equipment
@@ -3425,7 +3425,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Secure_Troop_Supplies"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 4 }
@@ -3455,7 +3455,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Invite_New_Chinese_Cadets"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 			army_experience = 20
 			custom_effect_tooltip = TNW_dev_edu_prog_rise_tt
@@ -3484,7 +3484,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Purchase_US_Aircraft"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_6_tt
 			add_to_variable = { var = capital_reserves value = -6 }
 			add_equipment_to_stockpile = {
 				type = fighter_equipment_2
@@ -3514,7 +3514,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Recruit_Civilian_Pilots"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 			air_experience = 20
 			add_to_variable = { MAL_sfdf_air_untrained = -0.05 }
@@ -3539,7 +3539,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Pahang_Naval_Training_Base"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 			navy_experience = 20
 			add_to_variable = { MAL_sfdf_navy_xp = 0.05 }
@@ -3564,7 +3564,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Militarize_Penang_Harbor"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 			random_owned_state = {
 				add_extra_state_shared_building_slots = 1
@@ -3602,7 +3602,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Philippine_Naval_Exercise"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 			navy_experience = 25
 			add_equipment_to_stockpile = {
@@ -3631,7 +3631,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Beginning_Of_Centennial_Navy"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_4_tt
 			add_to_variable = { var = capital_reserves value = -4 }
 			navy_experience = 35
 			custom_effect_tooltip = TNW_dev_ind_month_rise_tt
@@ -3691,7 +3691,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Advanced_Jungle_Warfare_Training"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 			army_experience = 25
 			add_equipment_to_stockpile = {
@@ -3756,7 +3756,7 @@ focus = {
 		mutually_exclusive = { focus = MAL_Build_Peninsula_Defense_System }
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Prioritize_Overseas_Intervention_Force"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_4_tt
 			add_to_variable = { var = capital_reserves value = -4 }
 			army_experience = 30
 			add_equipment_to_stockpile = {
@@ -3790,7 +3790,7 @@ focus = {
 		mutually_exclusive = { focus = MAL_Prioritize_Overseas_Intervention_Force }
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Build_Peninsula_Defense_System"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_4_tt
 			add_to_variable = { var = capital_reserves value = -4 }
 			add_stability = 0.02
 			random_owned_state = {
@@ -3831,7 +3831,7 @@ focus = {
 		mutually_exclusive = { focus = MAL_Prioritize_Overseas_Intervention_Force }
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_NRA_Southern_Extension"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 			army_experience = 25
 			add_equipment_to_stockpile = {
@@ -3861,7 +3861,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Establish_Civilian_Flying_Clubs"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_2_tt
 			add_to_variable = { var = capital_reserves value = -2 }
 			air_experience = 20
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
@@ -3889,7 +3889,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Recruit_Flying_Tigers_Instructors"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 			air_experience = 30
 			add_to_variable = { MAL_sfdf_air_attack = 0.05 }
@@ -3917,7 +3917,7 @@ focus = {
 		}
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed MAL_Command_Peninsula_Airspace"
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			add_to_variable = { var = capital_reserves value = -3 }
 			air_experience = 35
 			custom_effect_tooltip = TNW_dev_bur_month_rise_tt

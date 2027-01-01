@@ -428,7 +428,6 @@
  AST_party_check_cpa_tt: "执政党为澳共（选举结果）"
  AST_party_check_radical_tt: "执政党为工党激进派或工会派（选举结果）"
  AST_party_check_union_tt: "执政党为工会派（选举结果）"
- AST_trade_income_tt: "对外贸易带来国库收入"
  #R25 派别专属补链国策
  AST_pol_socialisation_decree: "工党激进派：社会化法令"
  AST_pol_socialisation_decree_desc: "把国有化判决争议转为一纸社会化法令，明确移交工场管理权的范围与程序。"

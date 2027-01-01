@@ -1,0 +1,201 @@
+add_namespace = GHA_event
+
+# R174: 加纳四线进线事件链（前置国策 GHA_nationalize_revolutionary_pickets 触发）
+# 三个议题按选项累积四条路线支持率，再由严格最高判定事件 complete_focus 自动进线
+
+country_event = {
+	id = GHA_event.516
+	title = GHA_event.516.t
+	desc = GHA_event.516.d
+	picture = GFX_news_event_generic_panzer_attack
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = GHA_event.516.a
+		add_popularity = { ideology = socialism popularity = 0.1 }
+		country_event = { id = GHA_event.517 days = 7 }
+	}
+	option = {
+		name = GHA_event.516.b
+		add_popularity = { ideology = Social_democracy popularity = 0.1 }
+		country_event = { id = GHA_event.517 days = 7 }
+	}
+	option = {
+		name = GHA_event.516.c
+		add_popularity = { ideology = Liberalism popularity = 0.1 }
+		country_event = { id = GHA_event.517 days = 7 }
+	}
+	option = {
+		name = GHA_event.516.d
+		add_popularity = { ideology = Authoritarianism popularity = 0.1 }
+		country_event = { id = GHA_event.517 days = 7 }
+	}
+}
+
+country_event = {
+	id = GHA_event.517
+	title = GHA_event.517.t
+	desc = GHA_event.517.d
+	picture = GFX_news_event_generic_panzer_attack
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = GHA_event.517.a
+		add_popularity = { ideology = socialism popularity = 0.1 }
+		country_event = { id = GHA_event.518 days = 7 }
+	}
+	option = {
+		name = GHA_event.517.b
+		add_popularity = { ideology = Social_democracy popularity = 0.1 }
+		country_event = { id = GHA_event.518 days = 7 }
+	}
+	option = {
+		name = GHA_event.517.c
+		add_popularity = { ideology = Liberalism popularity = 0.1 }
+		country_event = { id = GHA_event.518 days = 7 }
+	}
+	option = {
+		name = GHA_event.517.d
+		add_popularity = { ideology = Authoritarianism popularity = 0.1 }
+		country_event = { id = GHA_event.518 days = 7 }
+	}
+}
+
+country_event = {
+	id = GHA_event.518
+	title = GHA_event.518.t
+	desc = GHA_event.518.d
+	picture = GFX_news_event_generic_panzer_attack
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = GHA_event.518.a
+		add_popularity = { ideology = socialism popularity = 0.1 }
+		country_event = { id = GHA_event.520 days = 1 }
+	}
+	option = {
+		name = GHA_event.518.b
+		add_popularity = { ideology = Social_democracy popularity = 0.1 }
+		country_event = { id = GHA_event.520 days = 1 }
+	}
+	option = {
+		name = GHA_event.518.c
+		add_popularity = { ideology = Liberalism popularity = 0.1 }
+		country_event = { id = GHA_event.520 days = 1 }
+	}
+	option = {
+		name = GHA_event.518.d
+		add_popularity = { ideology = Authoritarianism popularity = 0.1 }
+		country_event = { id = GHA_event.520 days = 1 }
+	}
+}
+
+# R177: 按本地 KR VIN indochina_events.6 口径——原生 popularity 阈值解锁选项，事件内 complete_national_focus 自动进线
+country_event = {
+	id = GHA_event.520
+	title = GHA_event.520.t
+	desc = GHA_event.520.desc
+	picture = GFX_news_event_generic_panzer_attack
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = GHA_event.520.a
+		trigger = {
+			socialism > 0.3
+		}
+		set_country_flag = GHA_route_decided_flag
+		set_politics = { ruling_party = socialism }
+		add_popularity = { ideology = socialism popularity = 0.05 }
+		complete_national_focus = GHA_extraordinary_party_congress
+		ai_chance = {
+			base = 30
+			modifier = {
+				factor = 3
+				socialism > 0.4
+			}
+		}
+	}
+	option = {
+		name = GHA_event.520.b
+		trigger = {
+			Social_democracy >= 0.3
+		}
+		set_country_flag = GHA_route_decided_flag
+		set_politics = { ruling_party = Social_democracy }
+		add_popularity = { ideology = Social_democracy popularity = 0.05 }
+		complete_national_focus = GHA_parliamentary_elections
+		country_event = { id = GHA_event.525 days = 1 }
+		ai_chance = {
+			base = 30
+			modifier = {
+				factor = 3
+				Social_democracy > 0.4
+			}
+		}
+	}
+	option = {
+		name = GHA_event.520.c
+		trigger = {
+			Liberalism > 0.3
+		}
+		set_country_flag = GHA_route_decided_flag
+		set_politics = { ruling_party = Liberalism }
+		add_popularity = { ideology = Liberalism popularity = 0.05 }
+		complete_national_focus = GHA_parliamentary_elections
+		country_event = { id = GHA_event.526 days = 1 }
+		ai_chance = {
+			base = 30
+			modifier = {
+				factor = 3
+				Liberalism > 0.4
+			}
+		}
+	}
+	option = {
+		name = GHA_event.520.d
+		trigger = {
+			Authoritarianism > 0.3
+		}
+		set_country_flag = GHA_route_decided_flag
+		set_politics = { ruling_party = Authoritarianism }
+		add_popularity = { ideology = Authoritarianism popularity = 0.05 }
+		complete_national_focus = GHA_third_constitutionalist_campaign
+		ai_chance = {
+			base = 30
+			modifier = {
+				factor = 3
+				Authoritarianism > 0.4
+			}
+		}
+	}
+}
+
+country_event = {
+	id = GHA_event.525
+	title = GHA_event.525.t
+	desc = GHA_event.525.desc
+	picture = GFX_news_event_generic_panzer_attack
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = GHA_event.525.a
+		complete_national_focus = GHA_presidential_power_vested
+	}
+}
+
+country_event = {
+	id = GHA_event.526
+	title = GHA_event.526.t
+	desc = GHA_event.526.desc
+	picture = GFX_news_event_generic_panzer_attack
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = GHA_event.526.a
+		complete_national_focus = GHA_first_danquah_cabinet
+	}
+}

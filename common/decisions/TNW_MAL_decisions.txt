@@ -589,7 +589,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_treasury_audit_tt
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_1_tt
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			custom_effect_tooltip = TNW_dev_bur_month_rise_tt
 			hidden_effect = {
@@ -617,7 +617,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_penang_relief_tt
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_4_tt
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			custom_effect_tooltip = MAL_penang_unrest_fall_tt
 			hidden_effect = {
@@ -645,7 +645,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_rubber_tin_quota_tt
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_6_tt
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			hidden_effect = {
 				add_to_variable = { var = capital_reserves value = -6 }
@@ -669,7 +669,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_free_port_dues_tt
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_5_tt
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			custom_effect_tooltip = TNW_dev_wel_month_rise_tt
 			custom_effect_tooltip = MAL_penang_unrest_fall_tt
@@ -705,7 +705,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_transit_levy_tt
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_7_tt
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			hidden_effect = {
 				add_to_variable = { var = capital_reserves value = 7 }
@@ -731,7 +731,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_sin_tax_rebate_tt
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_6_tt
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			hidden_effect = {
 				add_to_variable = { var = capital_reserves value = -6 }
@@ -755,7 +755,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_bank_consortium_tt
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_5_tt
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			hidden_effect = {
 				add_to_variable = { var = capital_reserves value = 5 }
@@ -778,7 +778,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_central_bank_reserve_tt
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_8_tt
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			custom_effect_tooltip = TNW_dev_bur_month_rise_tt
 			hidden_effect = {
@@ -806,7 +806,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_pioneer_subsidy_tt
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_6_tt
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			hidden_effect = {
 				add_to_variable = { var = capital_reserves value = -6 }
@@ -842,7 +842,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_land_redemption_fund_tt
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_10_tt
 			custom_effect_tooltip = TNW_dev_agr_prog_rise_tt
 			custom_effect_tooltip = TNW_dev_wel_prog_fall_tt
 			hidden_effect = {
@@ -883,7 +883,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_plantation_wage_board_tt
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_5_tt
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			hidden_effect = {
 				add_to_variable = { var = capital_reserves value = -5 }
@@ -907,7 +907,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_fiscal_autonomy_settlement_tt
-			custom_effect_tooltip = TNW_arch_treasury_up_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_10_tt
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			hidden_effect = {
 				add_to_variable = { var = capital_reserves value = 10 }
@@ -933,7 +933,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_land_privilege_compensation_tt
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_6_tt
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			hidden_effect = {
 				add_to_variable = { var = capital_reserves value = -6 }
@@ -979,7 +979,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_malay_reserve_survey_tt
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_3_tt
 			custom_effect_tooltip = TNW_dev_agr_prog_rise_tt
 			custom_effect_tooltip = TNW_dev_bur_prog_rise_tt
 			hidden_effect = {
@@ -1008,7 +1008,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_pioneer_selangor_tt
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_6_tt
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			hidden_effect = {
 				add_to_variable = { var = capital_reserves value = -6 }
@@ -1044,7 +1044,7 @@ MAL_Kuomintang_Governance_category = {
 		}
 		complete_effect = {
 			custom_effect_tooltip = MAL_econ_pioneer_penang_tt
-			custom_effect_tooltip = TNW_arch_treasury_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_6_tt
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			hidden_effect = {
 				add_to_variable = { var = capital_reserves value = -6 }

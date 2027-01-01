@@ -359,10 +359,12 @@ characters = {
 	#平泽荣一（产别派）
 	JAP_Hirasawa_Eiichi = {
 		name = JAP_Hirasawa_Eiichi
+		desc = JAP_Hirasawa_Eiichi_desc
 	}
 	#鹿岛宗二郎（军事局派）
 	JAP_Kashima_Sojiro = {
 		name = JAP_Kashima_Sojiro
+		desc = JAP_Kashima_Sojiro_desc
 	}
 	#长谷川浩（军事局派）
 	JAP_Hasegawa_Hiroshi = {
@@ -376,10 +378,12 @@ characters = {
 	#今泉善一（军事局派）
 	JAP_Iizumi_Zenichi = {
 		name = JAP_Iizumi_Zenichi
+		desc = JAP_Iizumi_Zenichi_desc
 	}
 	#久善胜一（军事局派）
 	JAP_Kuzen_Shokichi = {
 		name = JAP_Kuzen_Shokichi
+		desc = JAP_Kuzen_Shokichi_desc
 	}
 	#林敬三（起义军官）
 	JAP_Hayashi_Keizo = {
@@ -431,6 +435,7 @@ characters = {
 	#内山光雄（桅杆派）
 	JAP_Uchiyama_Mitsuo = {
 		name = JAP_Uchiyama_Mitsuo
+		desc = JAP_Uchiyama_Mitsuo_desc
 	}
 	#木村壮重（桅杆派）
 	JAP_Kimura_Sosei = {
@@ -440,6 +445,7 @@ characters = {
 	#宮内謙吉（桅杆派）
 	JAP_Miyauchi_Kenkichi = {
 		name = JAP_Miyauchi_Kenkichi
+		desc = JAP_Miyauchi_Kenkichi_desc
 		portraits = {
 			civilian = {
 				large = GFX_portrait_large_JAP_Miyauchi_Kenkichi
@@ -738,4 +744,14 @@ characters = {
 			}
 		}
 	}
+	
+	#木元伝一（美式军事指导，补卡）
+	JAP_Kimoto_Denichi = {
+		name = JAP_Kimoto_Denichi
+		desc = JAP_Kimoto_Denichi_desc
 	}
+	#有吉浩二（美式军事指导，补卡）
+	JAP_Ariyoshi_Koji = {
+		name = JAP_Ariyoshi_Koji
+	}
+}

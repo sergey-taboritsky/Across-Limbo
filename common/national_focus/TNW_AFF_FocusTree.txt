@@ -189,7 +189,7 @@ focus_tree = {
 			# R24 实体效果
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 400 }
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -783,7 +783,7 @@ focus_tree = {
 			# R24 实体效果
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 500 }
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -1052,7 +1052,7 @@ focus_tree = {
 			# R24 实体效果
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 500 }
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -1587,7 +1587,7 @@ focus_tree = {
 			# R24 实体效果
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 600 }
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -1839,7 +1839,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -2099,7 +2099,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -2414,7 +2414,7 @@ focus_tree = {
 			# R25 派别民族精神（国家党·团结的澳大利亚·第一层）
 			add_ideas = TNW_AFF_united_australia_1
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -2751,7 +2751,7 @@ focus_tree = {
 			# R24 实体效果
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 1050 }
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -3041,7 +3041,7 @@ focus_tree = {
 			# R24 实体效果
 			add_equipment_to_stockpile = { type = convoy_1 amount = 56 }
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -3329,7 +3329,7 @@ focus_tree = {
 			# R24 实体效果
 			add_equipment_to_stockpile = { type = convoy_1 amount = 58 }
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -3632,7 +3632,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -3912,7 +3912,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -4171,7 +4171,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -4837,7 +4837,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -5140,7 +5140,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}

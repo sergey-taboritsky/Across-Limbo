@@ -78,6 +78,8 @@ recruit_character = JAP_Ichikawa_Makoto
 recruit_character = JAP_Masuyama_Taisuke
 recruit_character = JAP_Sakaguchi_Kiichiro
 recruit_character = JAP_Shiino_Etsuro
+recruit_character = JAP_Kimoto_Denichi
+recruit_character = JAP_Ariyoshi_Koji
 
 set_variable = { var = JAP_JCLP value = 50 } 
 set_variable = { var = JAP_JCP value = 25 } 

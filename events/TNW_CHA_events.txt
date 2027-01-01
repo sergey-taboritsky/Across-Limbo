@@ -16,7 +16,6 @@ country_event = {
 	mean_time_to_happen = { days = 1 }
 	option = {
 		name = CHA_event.1.o
-		recruit_character = CHA_Gabriel_Lisette
 		set_country_leader = CHA_Gabriel_Lisette
 		set_ruling_party = social_democracy
 		set_popularities = {

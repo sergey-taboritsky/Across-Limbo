@@ -25,7 +25,6 @@ country_event = {
 		}
 		option = {
 			name = TNW_KNR.1.c
-			KNR = { recruit_character = KOR_Ji_Cheong_Cheon }
 			set_country_leader = KOR_Ji_Cheong_Cheon
 			set_politics = { ruling_party = Conservatism elections_allowed = no }
 			set_popularities = { Conservatism = 100 }

@@ -714,7 +714,6 @@
  FRA_capital_cost_3_tt: "国库资金 -3 B"
  FRA_capital_cost_4_tt: "国库资金 -4 B"
  FRA_capital_cost_5_tt: "国库资金 -5 B"
- FRA_capital_reserves_gain_tt: "国库储备将§G增加§!"
 # R130 君士坦丁计划·阿尔及利亚建设决议组
  FRA_constantine_alg_decision_category: "阿尔及利亚建设"
  FRA_constantine_alg_arms: "援建阿尔及利亚军工厂"

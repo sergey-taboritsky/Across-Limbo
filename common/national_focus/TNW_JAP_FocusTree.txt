@@ -150,7 +150,7 @@ focus_tree = {
 				popularity = 0.05
 			}
 			# 赎买要真金白银
-			custom_effect_tooltip = JAP_capital_reserves_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_15_tt
 			add_to_variable = { var = capital_reserves value = -15 }
 			add_ideas = JAP_land_reform_compensated
 			set_country_flag = JAP_moderate_land_reform_flag
@@ -177,7 +177,7 @@ focus_tree = {
 			add_to_variable = { var = JAP_socialist_reform_enthusiasm_var value = 2 }
 			clamp_variable = { var = JAP_socialist_reform_enthusiasm_var max = JAP_socialist_reform_enthusiasm_cap_var min = 0 }
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_replanting_review）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Evaluate_Planting_Season_sr } }
 			add_to_variable = { var = JAP_sr_consumer_goods value = -0.02 }
 			custom_effect_tooltip = TNW_dev_agr_prog_rise_tt
 			add_to_variable = { var = TNW_Agriculture_value value = 30 }
@@ -195,10 +195,10 @@ focus_tree = {
 		y = 5
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Agriculture_Central_Bank"
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_10_tt
 			add_to_variable = { var = capital_reserves value = 10 }
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_agricultural_bank）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Agriculture_Central_Bank_sr } }
 			add_to_variable = { var = JAP_sr_buildings value = 0.03 }
 			custom_effect_tooltip = TNW_dev_agr_month_rise_tt
 			add_to_variable = { var = TNW_Agriculture_monthly_value value = 5 }
@@ -311,7 +311,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Agricoop_Formation_Law"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_agricoop_law）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Agricoop_Formation_Law_sr } }
 			add_to_variable = { var = JAP_sr_consumer_goods value = -0.03 }
 			add_to_variable = { var = JAP_sr_stability value = 0.03 }
 			custom_effect_tooltip = TNW_dev_agr_month_rise_tt
@@ -333,7 +333,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Women_in_Workforce"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_women_suffrage）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Women_in_Workforce_sr } }
 			add_to_variable = { var = JAP_sr_manpower value = 0.03 }
 			add_to_variable = { var = JAP_sr_political_power value = 0.05 }
 			# 性别平等票仓
@@ -362,7 +362,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Electronics_Labor_Law"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_electronics_labor_law）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Electronics_Labor_Law_sr } }
 			add_to_variable = { var = JAP_sr_factory_output value = 0.03 }
 			# 电产=产别王票
 			custom_effect_tooltip = JAP_congress_seat_shift_tt
@@ -387,7 +387,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Pullback_Opressive_Policies"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_public_security_repeal）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Pullback_Opressive_Policies_sr } }
 			add_to_variable = { var = JAP_sr_stability value = 0.05 }
 			add_to_variable = { var = JAP_sr_drift_defence value = -0.05 }
 			custom_effect_tooltip = JAP_socialist_reform_enthusiasm_mid_rise_tt
@@ -408,7 +408,7 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed JAP_Socialist_Education_Law"
 			# 教育等级：识字率条接入
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_socialist_education）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Socialist_Education_Law_sr } }
 			add_to_variable = { var = JAP_sr_research value = 0.02 }
 			custom_effect_tooltip = TNW_dev_edu_month_rise_tt
 			add_to_variable = { var = TNW_Literacy_level_monthly_value value = 5 }
@@ -470,7 +470,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Reward_Progressive_Unions"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_labor_management_coop）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Reward_Progressive_Unions_sr } }
 			add_to_variable = { var = JAP_sr_factory_output value = 0.03 }
 			custom_effect_tooltip = JAP_socialist_reform_enthusiasm_small_rise_tt
 			add_to_variable = { var = JAP_socialist_reform_enthusiasm_var value = 2 }
@@ -492,7 +492,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Promote_Union_Autonomy"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_union_autonomy）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Promote_Union_Autonomy_sr } }
 			add_to_variable = { var = JAP_sr_stability value = 0.05 }
 			add_to_variable = { var = JAP_sr_factory_output value = 0.02 }
 			set_country_flag = JAP_union_autonomy_route_flag
@@ -513,7 +513,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Promote_Production_Democracy"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_production_democracy）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Promote_Production_Democracy_sr } }
 			add_to_variable = { var = JAP_sr_factory_output value = 0.05 }
 			set_country_flag = JAP_production_democracy_route_flag
 			custom_effect_tooltip = JAP_production_ratio_rise_tt
@@ -540,7 +540,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_AJTFU_Formation"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_ajtfu）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_AJTFU_Formation_sr } }
 			add_to_variable = { var = JAP_sr_factory_output value = 0.05 }
 			add_to_variable = { var = JAP_sr_stability value = 0.05 }
 			custom_effect_tooltip = JAP_socialist_reform_enthusiasm_mid_rise_tt
@@ -688,7 +688,7 @@ focus_tree = {
 				popularity = 0.08
 			}
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_yamakawa_linearity）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Accept_Social_Revolution_Linearity_sr } }
 			add_to_variable = { var = JAP_sr_stability value = 0.05 }
 			add_to_variable = { var = JAP_sr_communist_drift value = 0.01 }
 			set_country_flag = JAP_yamakawa_econ_flag
@@ -712,7 +712,7 @@ focus_tree = {
 		y = 10
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Farmer_Comrade_Organization"
-			custom_effect_tooltip = JAP_noro_hegemony_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_noro add_idea = JAP_dummy_JAP_Farmer_Comrade_Organization_noro } }
 			add_to_variable = { var = JAP_noro_dm_factory value = 0.05 }
 			random_owned_state = {
 				limit = { state = 531 }
@@ -722,7 +722,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_agr_month_rise_tt
 			add_to_variable = { var = TNW_Agriculture_monthly_value value = 3 }
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_farmer_comrade）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Farmer_Comrade_Organization_sr } }
 			add_to_variable = { var = JAP_sr_consumer_goods value = -0.02 }
 			set_country_flag = JAP_farmer_comrade_route_flag
 		}
@@ -761,7 +761,7 @@ focus_tree = {
 		y = 10
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Life_Sustaining_First"
-			custom_effect_tooltip = JAP_noro_hegemony_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_noro add_idea = JAP_dummy_JAP_Life_Sustaining_First_noro } }
 			add_to_variable = { var = JAP_noro_dm_consumer value = -0.05 }
 			add_to_variable = { var = JAP_noro_dm_stability value = 0.05 }
 			custom_effect_tooltip = TNW_dev_wel_month_rise_tt
@@ -770,7 +770,7 @@ focus_tree = {
 			subtract_from_variable = { var = JAP_ruins_level_var value = 1 }
 			clamp_variable = { var = JAP_ruins_level_var min = 0 max = 8 }
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_life_security）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Life_Sustaining_First_sr } }
 			add_to_variable = { var = JAP_sr_consumer_goods value = -0.05 }
 			add_to_variable = { var = JAP_sr_stability value = 0.03 }
 			# 富裕等级推升
@@ -789,7 +789,7 @@ focus_tree = {
 		y = 10
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Labor_Reliance_System"
-			custom_effect_tooltip = JAP_noro_hegemony_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_noro add_idea = JAP_dummy_JAP_Labor_Reliance_System_noro } }
 			add_to_variable = { var = JAP_noro_dm_factory value = 0.05 }
 			random_owned_state = {
 				limit = { state = 282 }
@@ -801,7 +801,7 @@ focus_tree = {
 			subtract_from_variable = { var = JAP_ruins_level_var value = 1 }
 			clamp_variable = { var = JAP_ruins_level_var min = 0 max = 8 }
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_union_state）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Labor_Reliance_System_sr } }
 			add_to_variable = { var = JAP_sr_factory_output value = 0.05 }
 			custom_effect_tooltip = JAP_congress_seat_shift_tt
 			hidden_effect = { JAP_ui_seat_shift_IndUn_GTU_3 = yes }
@@ -823,7 +823,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Combat_Aethiests_Union"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_militant_atheism）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_Combat_Aethiests_Union_sr } }
 			add_to_variable = { var = JAP_sr_drift_defence value = 0.05 }
 			add_to_variable = { var = JAP_sr_stability value = 0.03 }
 		}
@@ -864,7 +864,7 @@ focus_tree = {
 		y = 11
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Production_Management_Model"
-			custom_effect_tooltip = JAP_noro_hegemony_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_noro add_idea = JAP_dummy_JAP_Production_Management_Model_noro } }
 			add_to_variable = { var = JAP_noro_dm_build value = 0.05 }
 			add_to_variable = { var = JAP_noro_dm_research value = 0.02 }
 			# R62: 每完成一个重建国策消一层废墟debuff
@@ -901,7 +901,7 @@ focus_tree = {
 		y = 12
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_Support_China_Revolution"
-			custom_effect_tooltip = JAP_noro_hegemony_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_noro add_idea = JAP_dummy_JAP_Support_China_Revolution_noro } }
 			add_to_variable = { var = JAP_noro_dm_stability value = 0.03 }
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 200 }
 			# R62: 每完成一个重建国策消一层废墟debuff
@@ -925,7 +925,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_physics_chemistry_lab"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_riken_lab）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_physics_chemistry_lab_sr } }
 			add_to_variable = { var = JAP_sr_research value = 0.02 }
 			army_experience = 10
 			set_country_flag = JAP_nuclear_research_flag
@@ -947,7 +947,7 @@ focus_tree = {
 		y = 13
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_economic_independence"
-			custom_effect_tooltip = JAP_noro_hegemony_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_noro add_idea = JAP_dummy_JAP_economic_independence_noro } }
 			add_to_variable = { var = JAP_noro_dm_factory value = 0.05 }
 			custom_effect_tooltip = TNW_dev_ind_month_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_monthly_value value = 3 }
@@ -955,7 +955,7 @@ focus_tree = {
 			subtract_from_variable = { var = JAP_ruins_level_var value = 1 }
 			clamp_variable = { var = JAP_ruins_level_var min = 0 max = 8 }
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_econ_independence）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_economic_independence_sr } }
 			add_to_variable = { var = JAP_sr_consumer_goods value = -0.03 }
 		}
 	}
@@ -973,7 +973,7 @@ focus_tree = {
 		y = 14
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_metropolitan_renovation"
-			custom_effect_tooltip = JAP_noro_hegemony_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_noro add_idea = JAP_dummy_JAP_metropolitan_renovation_noro } }
 			add_to_variable = { var = JAP_noro_dm_build value = 0.10 }
 			custom_effect_tooltip = TNW_dev_wel_month_rise_tt
 			add_to_variable = { var = TNW_Affluence_monthly_value value = 5 }
@@ -1035,7 +1035,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_leaned_production"
 			# R62: 倾斜生产精神效果融入劳农派政治霸权动态修正
-			custom_effect_tooltip = JAP_noro_hegemony_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_noro add_idea = JAP_dummy_JAP_leaned_production_noro } }
 			add_to_variable = { var = JAP_noro_dm_arms value = 0.15 }
 			add_to_variable = { var = JAP_noro_dm_ic value = -0.10 }
 			# 直接加煤/钢资源（九州煤田）
@@ -1064,7 +1064,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_manufacturing_economy"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_manufacturing_econ）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_manufacturing_economy_sr } }
 			add_to_variable = { var = JAP_sr_factory_output value = 0.05 }
 			random_owned_state = {
 				limit = { state = 282 }
@@ -1111,7 +1111,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_electroproduction_salary_mode"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_electroproduction_salary）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_electroproduction_salary_mode_sr } }
 			add_to_variable = { var = JAP_sr_factory_output value = 0.05 }
 			add_to_variable = { var = JAP_sr_stability value = 0.03 }
 			custom_effect_tooltip = JAP_production_ratio_rise_tt
@@ -1132,10 +1132,10 @@ focus_tree = {
 		y = 10
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_world_best_taxation"
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_15_tt
 			add_to_variable = { var = capital_reserves value = 15 }
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_best_taxation）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_world_best_taxation_sr } }
 			add_to_variable = { var = JAP_sr_political_power value = 0.10 }
 			add_to_variable = { var = JAP_sr_consumer_goods value = -0.02 }
 			# 税制建设也是行政工程
@@ -1305,7 +1305,7 @@ focus_tree = {
 				popularity = 0.05
 			}
 			set_country_flag = JAP_econ_route_right_flag
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_10_tt
 			add_to_variable = { var = capital_reserves value = 10 }
 			add_ideas = JAP_market_socialism
 		}
@@ -1337,10 +1337,10 @@ focus_tree = {
 		y = 13
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_japan_america_econ_integration"
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_20_tt
 			add_to_variable = { var = capital_reserves value = 20 }
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_jap_us_communion）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_japan_america_econ_integration_sr } }
 			add_to_variable = { var = JAP_sr_factory_output value = 0.05 }
 		}
 	}
@@ -1446,7 +1446,7 @@ focus_tree = {
 		y = 10
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_combined_manufacturing"
-			custom_effect_tooltip = JAP_deleonism_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_deleon add_idea = JAP_dummy_JAP_combined_manufacturing_deleon } }
 			add_to_variable = { var = JAP_deleon_dm_factory value = 0.06 }
 			random_owned_state = {
 				limit = { state = 528 }
@@ -1459,7 +1459,7 @@ focus_tree = {
 			subtract_from_variable = { var = JAP_ruins_level_var value = 1 }
 			clamp_variable = { var = JAP_ruins_level_var min = 0 max = 8 }
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_combined_production）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_combined_manufacturing_sr } }
 			add_to_variable = { var = JAP_sr_factory_output value = 0.06 }
 		}
 	}
@@ -1474,14 +1474,14 @@ focus_tree = {
 		y = 10
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_labour_rights_law"
-			custom_effect_tooltip = JAP_deleonism_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_deleon add_idea = JAP_dummy_JAP_labour_rights_law_deleon } }
 			add_to_variable = { var = JAP_deleon_dm_stability value = 0.05 }
 			add_to_variable = { var = JAP_deleon_dm_pp value = 0.05 }
 			# R62: 右线每完成一个重建国策消一层废墟debuff
 			subtract_from_variable = { var = JAP_ruins_level_var value = 1 }
 			clamp_variable = { var = JAP_ruins_level_var min = 0 max = 8 }
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_labour_rights）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_labour_rights_law_sr } }
 			add_to_variable = { var = JAP_sr_stability value = 0.05 }
 			add_to_variable = { var = JAP_sr_consumer_goods value = -0.02 }
 			custom_effect_tooltip = JAP_socialist_reform_enthusiasm_mid_rise_tt
@@ -1500,17 +1500,17 @@ focus_tree = {
 		y = 10
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_american_economic_assistance"
-			custom_effect_tooltip = JAP_deleonism_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_deleon add_idea = JAP_dummy_JAP_american_economic_assistance_deleon } }
 			add_to_variable = { var = JAP_deleon_dm_build value = 0.05 }
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_15_tt
 			add_to_variable = { var = capital_reserves value = 15 }
 			# R62: 右线每完成一个重建国策消一层废墟debuff
 			subtract_from_variable = { var = JAP_ruins_level_var value = 1 }
 			clamp_variable = { var = JAP_ruins_level_var min = 0 max = 8 }
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_25_tt
 			add_to_variable = { var = capital_reserves value = 25 }
 			# R33 效果工具包（原限时精神 JAP_american_aid）
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_15_tt
 			add_to_variable = { var = capital_reserves value = 15 }
 		}
 	}
@@ -1525,14 +1525,14 @@ focus_tree = {
 		y = 10
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_japanese_deleonism"
-			custom_effect_tooltip = JAP_deleonism_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_deleon add_idea = JAP_dummy_JAP_japanese_deleonism_deleon } }
 			add_to_variable = { var = JAP_deleon_dm_research value = 0.05 }
 			add_resource = { resource = steel amount = 15 state = 535 }
 			# R62: 右线每完成一个重建国策消一层废墟debuff
 			subtract_from_variable = { var = JAP_ruins_level_var value = 1 }
 			clamp_variable = { var = JAP_ruins_level_var min = 0 max = 8 }
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_deleonism_japan）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_japanese_deleonism_sr } }
 			add_to_variable = { var = JAP_sr_factory_output value = 0.05 }
 			set_country_flag = JAP_deleonism_flag
 		}
@@ -1548,7 +1548,7 @@ focus_tree = {
 		y = 10
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_unite_farmer_association"
-			custom_effect_tooltip = JAP_deleonism_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_deleon add_idea = JAP_dummy_JAP_unite_farmer_association_deleon } }
 			add_to_variable = { var = JAP_deleon_dm_consumer value = -0.03 }
 			custom_effect_tooltip = TNW_dev_agr_month_rise_tt
 			add_to_variable = { var = TNW_Agriculture_monthly_value value = 5 }
@@ -1556,7 +1556,7 @@ focus_tree = {
 			subtract_from_variable = { var = JAP_ruins_level_var value = 1 }
 			clamp_variable = { var = JAP_ruins_level_var min = 0 max = 8 }
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_unified_agricoop）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_unite_farmer_association_sr } }
 			add_to_variable = { var = JAP_sr_consumer_goods value = -0.03 }
 			set_country_flag = JAP_agricoop_unified_flag
 			custom_effect_tooltip = TNW_dev_agr_month_rise_tt
@@ -1577,7 +1577,7 @@ focus_tree = {
 		y = 11
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_american_experts"
-			custom_effect_tooltip = JAP_deleonism_dm_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_deleon add_idea = JAP_dummy_JAP_american_experts_deleon } }
 			add_to_variable = { var = JAP_deleon_dm_research value = 0.03 }
 			navy_experience = 10
 			# R62: 右线每完成一个重建国策消一层废墟debuff
@@ -1604,7 +1604,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_force_farmer_membership"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_forced_membership）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_force_farmer_membership_sr } }
 			add_to_variable = { var = JAP_sr_consumer_goods value = -0.04 }
 			add_to_variable = { var = JAP_sr_stability value = -0.05 }
 			set_country_flag = JAP_rural_resentment_flag
@@ -1630,7 +1630,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_allow_farmer_autonomy"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_agricoop_autonomy）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_allow_farmer_autonomy_sr } }
 			add_to_variable = { var = JAP_sr_consumer_goods value = -0.01 }
 			add_to_variable = { var = JAP_sr_stability value = 0.03 }
 			custom_effect_tooltip = JAP_socialist_reform_enthusiasm_small_rise_tt
@@ -1652,7 +1652,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_make_every_worker_equal"
 			# R33 融合：日本列岛社会主义改造计划（原 JAP_equal_distribution）
-			custom_effect_tooltip = JAP_sr_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_sr add_idea = JAP_dummy_JAP_make_every_worker_equal_sr } }
 			add_to_variable = { var = JAP_sr_factory_output value = 0.05 }
 			add_to_variable = { var = JAP_sr_political_power value = 0.05 }
 		}
@@ -1735,7 +1735,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_republic_security_council"
 			# R33 融合：日本劳动自卫队（原 JAP_security_council）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_republic_security_council_ldf } }
 			add_to_variable = { var = JAP_ldf_drift_defence value = 0.10 }
 			add_to_variable = { var = JAP_ldf_stability value = 0.03 }
 			set_country_flag = JAP_security_council_flag
@@ -1780,7 +1780,7 @@ focus_tree = {
 			add_political_power = 50
 			add_stability = 0.05
 			# R33 融合：日本劳动自卫队（原 JAP_hardline_chief）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_council_president_right_ldf } }
 			add_to_variable = { var = JAP_ldf_drift_defence value = 0.10 }
 			set_country_flag = JAP_council_chief_right_flag
 		}
@@ -1797,7 +1797,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_survey_non_union_worker"
 			# R33 融合：日本劳动自卫队（原 JAP_surveillance_net）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_survey_non_union_worker_ldf } }
 			add_to_variable = { var = JAP_ldf_drift_defence value = 0.10 }
 			# 监控反噬
 			custom_effect_tooltip = JAP_socialist_reform_enthusiasm_mid_fall_tt
@@ -1882,7 +1882,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_cite_oppression_abolishment_code"
 			# R33 融合：日本劳动自卫队（原 JAP_legalism）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_cite_oppression_abolishment_code_ldf } }
 			add_to_variable = { var = JAP_ldf_stability value = 0.05 }
 			custom_effect_tooltip = JAP_socialist_reform_enthusiasm_small_rise_tt
 			add_to_variable = { var = JAP_socialist_reform_enthusiasm_var value = 2 }
@@ -1908,7 +1908,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_national_security_act"
 			# R33 融合：日本劳动自卫队（原 JAP_national_security）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_national_security_act_ldf } }
 			add_to_variable = { var = JAP_ldf_drift_defence value = 0.15 }
 			add_to_variable = { var = JAP_ldf_political_power value = 0.10 }
 			custom_effect_tooltip = JAP_socialist_reform_enthusiasm_mid_fall_tt
@@ -2056,7 +2056,7 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed JAP_hundred_thousand_recruitment"
 			add_manpower = 25000
 			# R33 融合：日本劳动自卫队（原 JAP_expansion_plan）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_hundred_thousand_recruitment_ldf } }
 			add_to_variable = { var = JAP_ldf_conscription value = 0.01 }
 		}
 	}
@@ -2220,7 +2220,7 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed JAP_reinvite_imperial_officers"
 			army_experience = 25
 			# R33 融合：日本劳动自卫队（原 JAP_old_officers）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_reinvite_imperial_officers_ldf } }
 			add_to_variable = { var = JAP_ldf_army_attack value = 0.05 }
 			add_to_variable = { var = JAP_ldf_stability value = -0.03 }
 		}
@@ -2237,7 +2237,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_old_training_policy"
 			# R33 融合：日本劳动自卫队（原 JAP_old_training）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_old_training_policy_ldf } }
 			add_to_variable = { var = JAP_ldf_training_time value = -0.10 }
 			add_to_variable = { var = JAP_ldf_max_org value = 5 }
 		}
@@ -2263,7 +2263,7 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed JAP_trust_military_bureau"
 			army_experience = 15
 			# R33 融合：日本劳动自卫队（原 JAP_military_bureau_route）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_trust_military_bureau_ldf } }
 			add_to_variable = { var = JAP_ldf_planning value = 0.10 }
 			add_to_variable = { var = JAP_ldf_stability value = 0.03 }
 		}
@@ -2287,7 +2287,7 @@ focus_tree = {
 			JAP_Hirasawa_Eiichi = { add_unit_leader_trait = JAP_decryption }
 			log = "[GetLogRoot]: Focus Completed JAP_military_revolution_fervor"
 			# R33 融合：日本劳动自卫队（原 JAP_revolution_fervor）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_military_revolution_fervor_ldf } }
 			add_to_variable = { var = JAP_ldf_army_attack value = 0.05 }
 			add_to_variable = { var = JAP_ldf_army_defence value = -0.05 }
 		}
@@ -2305,7 +2305,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_soldier_comradeship"
 			# R33 融合：日本劳动自卫队（原 JAP_comradeship）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_soldier_comradeship_ldf } }
 			add_to_variable = { var = JAP_ldf_max_org value = 5 }
 			add_to_variable = { var = JAP_ldf_stability value = 0.03 }
 		}
@@ -2377,7 +2377,7 @@ focus_tree = {
 			log = "[GetLogRoot]: Focus Completed JAP_land_defense_forces"
 			army_experience = 50
 			# R33 融合：日本劳动自卫队（原 JAP_land_defense）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_land_defense_forces_ldf } }
 			add_to_variable = { var = JAP_ldf_training_time value = -0.10 }
 		}
 	}
@@ -2396,7 +2396,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_defense_initiative_whitebook"
 			# R33 融合：日本劳动自卫队（原 JAP_defense_whitebook）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_defense_initiative_whitebook_ldf } }
 			add_to_variable = { var = JAP_ldf_army_defence value = 0.10 }
 		}
 	}
@@ -2415,7 +2415,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed JAP_slanted_reform_direction"
 			# R33 融合：日本劳动自卫队（原 JAP_kashima_slant）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_slanted_reform_direction_ldf } }
 			add_to_variable = { var = JAP_ldf_army_attack value = 0.10 }
 			add_to_variable = { var = JAP_ldf_war_support value = 0.05 }
 		}
@@ -2437,7 +2437,7 @@ focus_tree = {
 			navy_experience = 50
 			add_timed_idea = { idea = JAP_naval_doctrine_push days = 365 }
 			# R33 融合：日本劳动自卫队（原 JAP_naval_construction）
-			custom_effect_tooltip = JAP_ldf_progress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = JAP_dummy_0_ldf add_idea = JAP_dummy_JAP_naval_polls_high_ldf } }
 			add_to_variable = { var = JAP_ldf_dockyard value = 0.10 }
 			random_owned_state = {
 				limit = { state = 528 }
@@ -3455,7 +3455,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_wel_month_fall_tt
 			add_to_variable = { var = TNW_Affluence_monthly_value value = -2 }
 			# 从国库扣除资金
-			custom_effect_tooltip = JAP_capital_reserves_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_15_tt
 			add_to_variable = { var = capital_reserves value = -15 }
 		}
 	}
@@ -3930,7 +3930,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_ind_month_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_monthly_value value = 3 }
 			# 从国库扣除资金
-			custom_effect_tooltip = JAP_capital_reserves_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_15_tt
 			add_to_variable = { var = capital_reserves value = -15 }
 		}
 	}
@@ -4106,7 +4106,7 @@ focus_tree = {
 			# 增加工业水平发展度 + 扣除国库资金
 			custom_effect_tooltip = TNW_dev_ind_month_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_monthly_value value = 5 }
-			custom_effect_tooltip = JAP_capital_reserves_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_15_tt
 			add_to_variable = { var = capital_reserves value = -15 }
 		}
 	}
@@ -4305,7 +4305,7 @@ focus_tree = {
 			add_to_variable = { var = TNW_Literacy_level_monthly_value value = 5 }
 			custom_effect_tooltip = TNW_dev_ind_month_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_monthly_value value = 3 }
-			custom_effect_tooltip = JAP_capital_reserves_fall_tt
+			custom_effect_tooltip = TNW_capital_reserves_cost_15_tt
 			add_to_variable = { var = capital_reserves value = -15 }
 		}
 	}
@@ -4880,6 +4880,507 @@ focus_tree = {
 			add_to_variable = { var = JAP_Uno_as_dm_total value = 1 }
 			add_to_variable = { var = JAP_Uno_as_dm_research value = 0.02 }
 			add_ideas = JAP_Uno_as_spirit
+		}
+	}
+
+	# ================= R175: 浅沼稻次郎革新统一路线（AL浅沼稻次郎.drawio / x=drawio/120+14, y=drawio/100+23）=================
+	# 常规永久锁住：开头两个根焦点由 allow_branch 隐藏，仅 debug 事件 JAP_event.416 设置 JAP_asanuma_route_flag 后才显示整条分支；待河上丈太郎路线完工后接正式接口
+	focus = {
+		id = JAP_asanuma_hour_of_peril
+		icon = GFX_goal_generic_conspiracy
+		cost = 5.00
+		x = 14
+		y = 23
+		allow_branch = {
+			has_country_flag = JAP_asanuma_route_flag
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_hour_of_peril"
+			add_political_power = 75
+			add_stability = 0.05
+			set_country_flag = JAP_asanuma_crisis_flag
+		}
+	}
+	focus = {
+		id = JAP_asanuma_dispatch_delegation
+		icon = GFX_goal_generic_globe
+		cost = 5.00
+		x = 21
+		y = 23
+		allow_branch = {
+			has_country_flag = JAP_asanuma_route_flag
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_dispatch_delegation"
+			add_political_power = 75
+			add_stability = 0.03
+			set_country_flag = JAP_asanuma_delegation_flag
+		}
+	}
+	focus = {
+		id = JAP_asanuma_appointed_in_crisis
+		icon = GFX_goal_generic_revolutionary_government
+		cost = 4.00
+		x = 12
+		y = 24
+		prerequisite = {
+			focus = JAP_asanuma_hour_of_peril
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_appointed_in_crisis"
+			add_political_power = 80
+			add_stability = 0.05
+			set_country_flag = JAP_asanuma_leadership_flag
+		}
+	}
+	focus = {
+		id = JAP_asanuma_reorganize_self_defense_force
+		icon = GFX_goal_generic_army_high_command
+		cost = 4.00
+		x = 17
+		y = 24
+		prerequisite = {
+			focus = JAP_asanuma_hour_of_peril
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_reorganize_self_defense_force"
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 120 }
+			army_experience = 10
+			add_war_support = 0.03
+		}
+	}
+	focus = {
+		id = JAP_asanuma_continue_japan_us_friendship
+		icon = GFX_goal_generic_government_deals
+		cost = 4.00
+		x = 19
+		y = 24
+		prerequisite = {
+			focus = JAP_asanuma_dispatch_delegation
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_continue_japan_us_friendship"
+			add_political_power = 60
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 100 }
+		}
+	}
+	focus = {
+		id = JAP_asanuma_tokyo_nanjing
+		icon = GFX_goal_generic_foreign_investments
+		cost = 4.00
+		x = 23
+		y = 24
+		prerequisite = {
+			focus = JAP_asanuma_dispatch_delegation
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_tokyo_nanjing"
+			add_political_power = 60
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = JAP_asanuma_innovative_unity_movement
+		icon = GFX_goal_generic_revolution
+		cost = 4.00
+		x = 9
+		y = 25
+		prerequisite = {
+			focus = JAP_asanuma_appointed_in_crisis
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_innovative_unity_movement"
+			add_political_power = 90
+			add_stability = 0.08
+			set_country_flag = JAP_asanuma_unity_movement_flag
+		}
+	}
+	focus = {
+		id = JAP_asanuma_peoples_police_intelligence
+		icon = GFX_goal_generic_investigation
+		cost = 4.00
+		x = 12
+		y = 25
+		prerequisite = {
+			focus = JAP_asanuma_appointed_in_crisis
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_peoples_police_intelligence"
+			add_political_power = 50
+			add_stability = 0.05
+			set_country_flag = JAP_asanuma_police_intelligence_flag
+		}
+	}
+	focus = {
+		id = JAP_asanuma_labor_union_joint_conference
+		icon = GFX_goal_generic_union_agreement
+		cost = 4.00
+		x = 14
+		y = 25
+		prerequisite = {
+			focus = JAP_asanuma_appointed_in_crisis
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_labor_union_joint_conference"
+			add_political_power = 70
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = JAP_asanuma_japanese_peoples_army
+		icon = GFX_goal_generic_paramilitary
+		cost = 4.00
+		x = 17
+		y = 25
+		prerequisite = {
+			focus = JAP_asanuma_reorganize_self_defense_force
+		}
+		prerequisite = {
+			focus = JAP_asanuma_continue_japan_us_friendship
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_japanese_peoples_army"
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 200 }
+			army_experience = 15
+			add_unit_leader_role = { character = JAP_Konno_Yojuro role = general skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 }
+		}
+	}
+	focus = {
+		id = JAP_asanuma_fortify_yokohama
+		icon = GFX_goal_generic_police_state
+		cost = 4.00
+		x = 19
+		y = 25
+		prerequisite = {
+			focus = JAP_asanuma_continue_japan_us_friendship
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_fortify_yokohama"
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 40 }
+			add_war_support = 0.03
+			add_unit_leader_role = { character = JAP_Masuyama_Taisuke role = general skill = 3 attack_skill = 2 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
+		}
+	}
+	focus = {
+		id = JAP_asanuma_reconcile_with_comintern
+		icon = GFX_goal_generic_solidarity
+		cost = 4.00
+		x = 21
+		y = 25
+		prerequisite = {
+			focus = JAP_asanuma_continue_japan_us_friendship
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_reconcile_with_comintern"
+			add_political_power = 60
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 80 }
+		}
+	}
+	focus = {
+		id = JAP_asanuma_sign_japan_korea_alliance
+		icon = GFX_goal_generic_government_deals
+		cost = 4.00
+		x = 23
+		y = 25
+		prerequisite = {
+			focus = JAP_asanuma_continue_japan_us_friendship
+		}
+		prerequisite = {
+			focus = JAP_asanuma_tokyo_nanjing
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_sign_japan_korea_alliance"
+			add_political_power = 50
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = JAP_asanuma_exile_fukumoto
+		icon = GFX_goal_generic_trial
+		cost = 4.00
+		x = 7
+		y = 26
+		prerequisite = {
+			focus = JAP_asanuma_innovative_unity_movement
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_exile_fukumoto"
+			add_political_power = 60
+			add_stability = 0.05
+			set_country_flag = JAP_asanuma_fukumoto_exiled_flag
+		}
+	}
+	focus = {
+		id = JAP_asanuma_bridge_socialist_communist_split
+		icon = GFX_goal_generic_solidarity
+		cost = 4.00
+		x = 9
+		y = 26
+		prerequisite = {
+			focus = JAP_asanuma_innovative_unity_movement
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_bridge_socialist_communist_split"
+			add_political_power = 70
+			add_stability = 0.06
+		}
+	}
+	focus = {
+		id = JAP_asanuma_trial_of_nishio
+		icon = GFX_goal_generic_trial
+		cost = 4.00
+		x = 11
+		y = 26
+		prerequisite = {
+			focus = JAP_asanuma_innovative_unity_movement
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_trial_of_nishio"
+			add_political_power = 60
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = JAP_asanuma_kansai_faction_dominance
+		icon = GFX_goal_generic_labour_legislation
+		cost = 4.00
+		x = 13
+		y = 26
+		prerequisite = {
+			focus = JAP_asanuma_labor_union_joint_conference
+		}
+		mutually_exclusive = {
+			focus = JAP_asanuma_reorganize_mindou
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_kansai_faction_dominance"
+			add_political_power = 70
+			add_stability = 0.04
+			set_country_flag = JAP_asanuma_kansai_dominant_flag
+		}
+	}
+	focus = {
+		id = JAP_asanuma_reorganize_mindou
+		icon = GFX_goal_generic_democratic_socialism
+		cost = 4.00
+		x = 15
+		y = 26
+		prerequisite = {
+			focus = JAP_asanuma_labor_union_joint_conference
+		}
+		mutually_exclusive = {
+			focus = JAP_asanuma_kansai_faction_dominance
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_reorganize_mindou"
+			add_political_power = 70
+			add_stability = 0.04
+			set_country_flag = JAP_asanuma_mindou_reorganized_flag
+		}
+	}
+	focus = {
+		id = JAP_asanuma_professionalize_militia
+		icon = GFX_goal_generic_officer
+		cost = 4.00
+		x = 17
+		y = 26
+		prerequisite = {
+			focus = JAP_asanuma_japanese_peoples_army
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_professionalize_militia"
+			army_experience = 20
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 100 }
+			add_unit_leader_role = { character = JAP_Hosoya_Matsuta role = general skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 2 logistics_skill = 2 }
+		}
+	}
+	focus = {
+		id = JAP_asanuma_reform_electoral_law
+		icon = GFX_goal_generic_labour_legislation
+		cost = 4.00
+		x = 9
+		y = 27
+		prerequisite = {
+			focus = JAP_asanuma_exile_fukumoto
+		}
+		prerequisite = {
+			focus = JAP_asanuma_bridge_socialist_communist_split
+		}
+		prerequisite = {
+			focus = JAP_asanuma_trial_of_nishio
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_reform_electoral_law"
+			add_political_power = 80
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = JAP_asanuma_promote_kyoto_model
+		icon = GFX_goal_generic_culture2
+		cost = 4.00
+		x = 12
+		y = 27
+		prerequisite = {
+			focus = JAP_asanuma_trial_of_nishio
+		}
+		prerequisite = {
+			focus = JAP_asanuma_kansai_faction_dominance
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_promote_kyoto_model"
+			add_political_power = 60
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = JAP_asanuma_special_control_economy
+		icon = GFX_goal_generic_economic_control
+		cost = 4.00
+		x = 16
+		y = 27
+		prerequisite = {
+			focus = JAP_asanuma_reorganize_mindou
+		}
+		prerequisite = {
+			focus = JAP_asanuma_professionalize_militia
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_special_control_economy"
+			add_political_power = 60
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = JAP_asanuma_securing_international_support
+		icon = GFX_goal_generic_globe
+		cost = 4.00
+		x = 21
+		y = 27
+		prerequisite = {
+			focus = JAP_asanuma_reconcile_with_comintern
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_securing_international_support"
+			add_political_power = 80
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 120 }
+		}
+	}
+	focus = {
+		id = JAP_asanuma_subdivide_constituencies
+		icon = GFX_goal_generic_labour_legislation
+		cost = 4.00
+		x = 9
+		y = 28
+		prerequisite = {
+			focus = JAP_asanuma_reform_electoral_law
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_subdivide_constituencies"
+			add_political_power = 70
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = JAP_asanuma_appoint_ninagawa_torazo
+		icon = GFX_goal_generic_improve_industry
+		cost = 4.00
+		x = 12
+		y = 28
+		prerequisite = {
+			focus = JAP_asanuma_promote_kyoto_model
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_appoint_ninagawa_torazo"
+			add_political_power = 75
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = JAP_asanuma_provisional_rationing_control_act
+		icon = GFX_goal_generic_state_economy
+		cost = 4.00
+		x = 14
+		y = 28
+		prerequisite = {
+			focus = JAP_asanuma_kansai_faction_dominance
+		}
+		prerequisite = {
+			focus = JAP_asanuma_reorganize_mindou
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_provisional_rationing_control_act"
+			add_stability = 0.06
+			add_political_power = 60
+		}
+	}
+	focus = {
+		id = JAP_asanuma_issue_industrial_directives
+		icon = GFX_goal_generic_economic_control
+		cost = 4.00
+		x = 16
+		y = 28
+		prerequisite = {
+			focus = JAP_asanuma_special_control_economy
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_issue_industrial_directives"
+			add_political_power = 60
+			add_equipment_to_stockpile = { type = support_equipment amount = 60 }
+		}
+	}
+	focus = {
+		id = JAP_asanuma_1955_system_hegemony
+		icon = GFX_goal_generic_workers_democracy
+		cost = 4.00
+		x = 11
+		y = 29
+		prerequisite = {
+			focus = JAP_asanuma_subdivide_constituencies
+		}
+		prerequisite = {
+			focus = JAP_asanuma_provisional_rationing_control_act
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_1955_system_hegemony"
+			add_political_power = 100
+			add_stability = 0.10
+			set_country_flag = JAP_asanuma_1955_hegemony_flag
+		}
+	}
+	focus = {
+		id = JAP_asanuma_the_only_legitimate_japan
+		icon = GFX_goal_generic_revolutionary_government
+		cost = 4.00
+		x = 21
+		y = 29
+		prerequisite = {
+			focus = JAP_asanuma_securing_international_support
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_the_only_legitimate_japan"
+			add_political_power = 80
+			add_war_support = 0.05
+			set_country_flag = JAP_asanuma_only_legitimate_japan_flag
+		}
+	}
+	focus = {
+		id = JAP_asanuma_the_surviving_revolution
+		icon = GFX_goal_generic_Workers_Paradise
+		cost = 4.00
+		x = 16
+		y = 30
+		prerequisite = {
+			focus = JAP_asanuma_1955_system_hegemony
+		}
+		prerequisite = {
+			focus = JAP_asanuma_the_only_legitimate_japan
+		}
+		completion_reward = {
+			log = "[GetLogRoot]: Focus Completed JAP_asanuma_the_surviving_revolution"
+			add_political_power = 120
+			add_stability = 0.10
+			set_country_flag = JAP_asanuma_revolution_survived_flag
 		}
 	}
 }

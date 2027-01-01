@@ -1,24 +1,5 @@
 ideas = {
 	country = {
-		#在废墟中崛起
-		JAP_rising_from_ruins = {
-			picture = JAP_rising_from_ruins
-			allowed = {
-				always = yes
-			}
-			removal_cost = -1
-			modifier = {
-				production_speed_buildings_factor = -0.80
-				production_speed_infrastructure_factor = 0.30
-				consumer_goods_factor = 0.30
-				production_speed_arms_factory_factor = -0.80
-				research_speed_factor = -0.40
-				stability_factor = -0.70
-				war_support_factor = -1.00
-				manpower_factor = -0.90
-				political_power_factor = -0.50
-			}
-		}
 		#尊皇派恐怖主义
 		JAP_emperor_terrorism = {
 			picture = JAP_emperor_terrorism
@@ -154,6 +135,463 @@ ideas = {
 				consumer_goods_factor = 0.10
 				production_speed_buildings_factor = -0.10
 				production_speed_arms_factory_factor = -0.16
+			}
+		}
+		# R169 dummy：变量型动态修正标准化提示，仅供 effect_tooltip 显示真实增量，绝不实际添加
+		JAP_dummy_0_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+			}
+		}
+		JAP_dummy_0_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+			}
+		}
+		JAP_dummy_0_noro = {
+			name = JAP_noro_hegemony_dm
+			removal_cost = -1
+			modifier = {
+			}
+		}
+		JAP_dummy_0_deleon = {
+			name = JAP_deleonism_dm
+			removal_cost = -1
+			modifier = {
+			}
+		}
+		JAP_dummy_JAP_Evaluate_Planting_Season_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.0200
+			}
+		}
+		JAP_dummy_JAP_Agriculture_Central_Bank_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.0300
+			}
+		}
+		JAP_dummy_JAP_Agricoop_Formation_Law_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.0300
+				stability_factor = 0.0300
+			}
+		}
+		JAP_dummy_JAP_Women_in_Workforce_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				non_core_manpower = 0.0300
+				political_power_factor = 0.0500
+			}
+		}
+		JAP_dummy_JAP_Electronics_Labor_Law_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0300
+			}
+		}
+		JAP_dummy_JAP_Pullback_Opressive_Policies_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.0500
+				drift_defence_factor = -0.0500
+			}
+		}
+		JAP_dummy_JAP_Socialist_Education_Law_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.0200
+			}
+		}
+		JAP_dummy_JAP_Reward_Progressive_Unions_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0300
+			}
+		}
+		JAP_dummy_JAP_Promote_Union_Autonomy_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.0500
+				industrial_capacity_factory = 0.0200
+			}
+		}
+		JAP_dummy_JAP_Promote_Production_Democracy_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0500
+			}
+		}
+		JAP_dummy_JAP_AJTFU_Formation_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0500
+				stability_factor = 0.0500
+			}
+		}
+		JAP_dummy_JAP_Accept_Social_Revolution_Linearity_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.0500
+				communist_drift = 0.0100
+			}
+		}
+		JAP_dummy_JAP_Farmer_Comrade_Organization_noro = {
+			name = JAP_noro_hegemony_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0500
+			}
+		}
+		JAP_dummy_JAP_Farmer_Comrade_Organization_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.0200
+			}
+		}
+		JAP_dummy_JAP_Life_Sustaining_First_noro = {
+			name = JAP_noro_hegemony_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.0500
+				stability_factor = 0.0500
+			}
+		}
+		JAP_dummy_JAP_Life_Sustaining_First_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.0500
+				stability_factor = 0.0300
+			}
+		}
+		JAP_dummy_JAP_Labor_Reliance_System_noro = {
+			name = JAP_noro_hegemony_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0500
+			}
+		}
+		JAP_dummy_JAP_Labor_Reliance_System_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0500
+			}
+		}
+		JAP_dummy_JAP_Combat_Aethiests_Union_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.0500
+				stability_factor = 0.0300
+			}
+		}
+		JAP_dummy_JAP_Production_Management_Model_noro = {
+			name = JAP_noro_hegemony_dm
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.0500
+				research_speed_factor = 0.0200
+			}
+		}
+		JAP_dummy_JAP_Support_China_Revolution_noro = {
+			name = JAP_noro_hegemony_dm
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.0300
+			}
+		}
+		JAP_dummy_JAP_physics_chemistry_lab_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.0200
+			}
+		}
+		JAP_dummy_JAP_economic_independence_noro = {
+			name = JAP_noro_hegemony_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0500
+			}
+		}
+		JAP_dummy_JAP_economic_independence_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.0300
+			}
+		}
+		JAP_dummy_JAP_metropolitan_renovation_noro = {
+			name = JAP_noro_hegemony_dm
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.1000
+			}
+		}
+		JAP_dummy_JAP_leaned_production_noro = {
+			name = JAP_noro_hegemony_dm
+			removal_cost = -1
+			modifier = {
+				production_speed_arms_factory_factor = 0.1500
+				production_speed_industrial_complex_factor = -0.1000
+			}
+		}
+		JAP_dummy_JAP_manufacturing_economy_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0500
+			}
+		}
+		JAP_dummy_JAP_electroproduction_salary_mode_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0500
+				stability_factor = 0.0300
+			}
+		}
+		JAP_dummy_JAP_world_best_taxation_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1000
+				consumer_goods_factor = -0.0200
+			}
+		}
+		JAP_dummy_JAP_japan_america_econ_integration_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0500
+			}
+		}
+		JAP_dummy_JAP_combined_manufacturing_deleon = {
+			name = JAP_deleonism_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0600
+			}
+		}
+		JAP_dummy_JAP_combined_manufacturing_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0600
+			}
+		}
+		JAP_dummy_JAP_labour_rights_law_deleon = {
+			name = JAP_deleonism_dm
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.0500
+				political_power_factor = 0.0500
+			}
+		}
+		JAP_dummy_JAP_labour_rights_law_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.0500
+				consumer_goods_factor = -0.0200
+			}
+		}
+		JAP_dummy_JAP_american_economic_assistance_deleon = {
+			name = JAP_deleonism_dm
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.0500
+			}
+		}
+		JAP_dummy_JAP_japanese_deleonism_deleon = {
+			name = JAP_deleonism_dm
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.0500
+			}
+		}
+		JAP_dummy_JAP_japanese_deleonism_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0500
+			}
+		}
+		JAP_dummy_JAP_unite_farmer_association_deleon = {
+			name = JAP_deleonism_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.0300
+			}
+		}
+		JAP_dummy_JAP_unite_farmer_association_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.0300
+			}
+		}
+		JAP_dummy_JAP_american_experts_deleon = {
+			name = JAP_deleonism_dm
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.0300
+			}
+		}
+		JAP_dummy_JAP_force_farmer_membership_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.0400
+				stability_factor = -0.0500
+			}
+		}
+		JAP_dummy_JAP_allow_farmer_autonomy_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.0100
+				stability_factor = 0.0300
+			}
+		}
+		JAP_dummy_JAP_make_every_worker_equal_sr = {
+			name = JAP_socialist_reconstruction_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.0500
+				political_power_factor = 0.0500
+			}
+		}
+		JAP_dummy_JAP_republic_security_council_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.1000
+				stability_factor = 0.0300
+			}
+		}
+		JAP_dummy_JAP_council_president_right_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.1000
+			}
+		}
+		JAP_dummy_JAP_survey_non_union_worker_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.1000
+			}
+		}
+		JAP_dummy_JAP_cite_oppression_abolishment_code_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.0500
+			}
+		}
+		JAP_dummy_JAP_national_security_act_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.1500
+				political_power_factor = 0.1000
+			}
+		}
+		JAP_dummy_JAP_hundred_thousand_recruitment_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.0100
+			}
+		}
+		JAP_dummy_JAP_reinvite_imperial_officers_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.0500
+				stability_factor = -0.0300
+			}
+		}
+		JAP_dummy_JAP_old_training_policy_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				training_time_army_factor = -0.1000
+				max_organization = 5.0000
+			}
+		}
+		JAP_dummy_JAP_trust_military_bureau_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				planning_speed = 0.1000
+				stability_factor = 0.0300
+			}
+		}
+		JAP_dummy_JAP_military_revolution_fervor_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.0500
+				army_defence_factor = -0.0500
+			}
+		}
+		JAP_dummy_JAP_soldier_comradeship_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				max_organization = 5.0000
+				stability_factor = 0.0300
+			}
+		}
+		JAP_dummy_JAP_land_defense_forces_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				training_time_army_factor = -0.1000
+			}
+		}
+		JAP_dummy_JAP_defense_initiative_whitebook_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.1000
+			}
+		}
+		JAP_dummy_JAP_slanted_reform_direction_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1000
+				war_support_factor = 0.0500
+			}
+		}
+		JAP_dummy_JAP_naval_polls_high_ldf = {
+			name = JAP_labor_defense_dm
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_dockyard = 0.1000
 			}
 		}
 	}

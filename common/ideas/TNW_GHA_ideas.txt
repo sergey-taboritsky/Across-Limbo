@@ -35,5 +35,467 @@ ideas = {
 				stability_factor = -0.05
 			}
 		}
+		# GHA_peoples_defence_force_dm 动态修正标准化 dummy：仅供 effect_tooltip 显示变化幅度，绝不实际添加
+		GHA_pdf_dummy_0 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+			}
+		}
+		GHA_pdf_dummy_1 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.0200
+			}
+		}
+		GHA_pdf_dummy_2 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				supply_factor = 0.0200
+			}
+		}
+		GHA_pdf_dummy_3 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.0200
+			}
+		}
+		GHA_pdf_dummy_4 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.0300
+			}
+		}
+		GHA_pdf_dummy_5 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.0200
+			}
+		}
+		GHA_pdf_dummy_6 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.0300
+			}
+		}
+		GHA_pdf_dummy_7 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				supply_factor = -0.0200
+			}
+		}
+		GHA_pdf_dummy_8 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.0400
+				army_org_factor = 0.0200
+			}
+		}
+		GHA_pdf_dummy_9 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.0400
+			}
+		}
+		GHA_pdf_dummy_10 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.0300
+			}
+		}
+		GHA_pdf_dummy_11 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.0400
+				training_time_army_factor = -0.0200
+			}
+		}
+		GHA_pdf_dummy_12 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.0300
+				training_time_army_factor = -0.0200
+			}
+		}
+		GHA_pdf_dummy_13 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				supply_factor = 0.0300
+			}
+		}
+		GHA_pdf_dummy_14 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.0300
+				army_org_factor = 0.0300
+			}
+		}
+		GHA_pdf_dummy_15 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.0300
+			}
+		}
+		GHA_pdf_dummy_16 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				supply_factor = 0.0400
+			}
+		}
+		GHA_pdf_dummy_17 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.0400
+				conscription_factor = 0.0300
+			}
+		}
+		GHA_pdf_dummy_18 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.0300
+				supply_factor = 0.0200
+			}
+		}
+		GHA_pdf_dummy_19 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				training_time_army_factor = -0.0200
+			}
+		}
+		GHA_pdf_dummy_20 = {
+			name = GHA_peoples_defence_force_dm
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.0200
+			}
+		}
+		# GHA_revolutionary_democratic_front_dm 动态修正标准化 dummy：仅供 effect_tooltip 显示变化幅度，绝不实际添加
+		GHA_rdf_dummy_0 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+			}
+		}
+		GHA_rdf_dummy_1 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.0200
+			}
+		}
+		GHA_rdf_dummy_2 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_3 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.0200
+			}
+		}
+		GHA_rdf_dummy_4 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.0300
+				stability_factor = -0.0200
+			}
+		}
+		GHA_rdf_dummy_5 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.0200
+			}
+		}
+		GHA_rdf_dummy_6 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_7 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.0400
+			}
+		}
+		GHA_rdf_dummy_8 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.0500
+			}
+		}
+		GHA_rdf_dummy_9 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.0400
+			}
+		}
+		GHA_rdf_dummy_10 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.0500
+				war_support_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_11 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.0400
+				political_power_factor = 0.0500
+				war_support_factor = 0.0400
+			}
+		}
+		GHA_rdf_dummy_12 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.0300
+				stability_factor = 0.0500
+			}
+		}
+		GHA_rdf_dummy_13 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.0200
+				stability_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_14 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.0500
+			}
+		}
+		GHA_rdf_dummy_15 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.0200
+				opinion_gain_monthly_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_16 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.0400
+				resistance_growth = -0.0300
+				war_support_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_17 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.0200
+				political_power_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_18 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.0300
+			}
+		}
+		GHA_rdf_dummy_19 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.0300
+				political_power_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_20 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.0200
+				opinion_gain_monthly_factor = 0.0400
+			}
+		}
+		GHA_rdf_dummy_21 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				opinion_gain_monthly_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_22 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.0500
+				political_power_factor = 0.0400
+			}
+		}
+		GHA_rdf_dummy_23 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				resistance_growth = -0.0400
+			}
+		}
+		GHA_rdf_dummy_24 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.0400
+				war_support_factor = 0.0500
+			}
+		}
+		GHA_rdf_dummy_25 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.0200
+				stability_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_26 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				opinion_gain_monthly_factor = 0.0200
+			}
+		}
+		GHA_rdf_dummy_27 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				opinion_gain_monthly_factor = 0.0300
+				stability_factor = 0.0200
+			}
+		}
+		GHA_rdf_dummy_28 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				opinion_gain_monthly_factor = 0.0200
+				stability_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_29 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.0200
+				stability_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_30 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_31 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.0200
+				stability_factor = 0.0400
+			}
+		}
+		GHA_rdf_dummy_32 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.0300
+				war_support_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_33 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.0300
+			}
+		}
+		GHA_rdf_dummy_34 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.0300
+			}
+		}
+		GHA_rdf_dummy_35 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				opinion_gain_monthly_factor = 0.0400
+				resistance_growth = -0.0300
+			}
+		}
+		GHA_rdf_dummy_36 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.0200
+			}
+		}
+		GHA_rdf_dummy_37 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				resistance_growth = 0.0300
+			}
+		}
+		GHA_rdf_dummy_38 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.0100
+			}
+		}
+		GHA_rdf_dummy_39 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.0200
+			}
+		}
+		GHA_rdf_dummy_40 = {
+			name = GHA_revolutionary_democratic_front_dm
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.0200
+				opinion_gain_monthly_factor = 0.0200
+			}
+		}
 	}
 }

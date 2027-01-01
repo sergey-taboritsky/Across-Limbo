@@ -1,6 +1,6 @@
 # R161: 加纳国策树（AL加纳.drawio 76 节点 / 110 连线 1:1 实装；6 条双向箭头=互斥）
 # R163 政治转线（set_country_leader / set_politics / 路线 flag）与宣战（ASH / TOG / DGB）已闭环，汇合前置 OR 修正
-# 效果按本仓法国国策标准：cost / icon / completion_reward(log + custom_effect_tooltip + 变量与flag) / prerequisite / mutually_exclusive / x / y
+# 效果按本仓法国国策标准：cost / icon / completion_reward(log + effect_tooltip(dummy) + 原生效果/变量与flag) / prerequisite / mutually_exclusive / x / y
 # 地域口径仅含「下沃尔特统一」（阿肯族领地／洛美方向／达戈姆巴），不涉及上沃尔特或 VOL。
 focus_tree = {
 	id = GHA_initial
@@ -21,9 +21,9 @@ focus_tree = {
 		icon = GFX_goal_generic_council
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_expand_executive_council"
-			custom_effect_tooltip = GHA_expand_executive_council_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_1 } }
 			add_political_power = 20
-			add_stability = 5
+			add_stability = 0.05
 			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
 			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.02 }
@@ -40,7 +40,7 @@ focus_tree = {
 		icon = GFX_goal_generic_coffee_exports
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_revise_cocoa_revenue_act"
-			custom_effect_tooltip = GHA_revise_cocoa_revenue_act_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_2 } }
 			set_country_flag = GHA_cocoa_settlement_active_flag
 			unlock_decision_category_tooltip = GHA_cocoa_settlement_decision_category
 			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
@@ -60,7 +60,7 @@ focus_tree = {
 		icon = GFX_goal_generic_banking_legislation
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_liquidate_awam_accounts"
-			custom_effect_tooltip = GHA_liquidate_awam_accounts_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_3 } }
 			set_country_flag = GHA_awam_ledger_open_flag
 			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
 			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
@@ -79,7 +79,7 @@ focus_tree = {
 		icon = GFX_goal_generic_union_agreement
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_turn_strike_committee_legal"
-			custom_effect_tooltip = GHA_turn_strike_committee_legal_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_4 } }
 			set_country_flag = GHA_rdf_active_flag
 			unlock_decision_category_tooltip = GHA_revolutionary_front_decision_category
 			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
@@ -102,8 +102,8 @@ focus_tree = {
 		icon = GFX_goal_generic_volunteer_alliance
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_settle_revolution_veterans"
-			custom_effect_tooltip = GHA_settle_revolution_veterans_tt
-			add_stability = 3
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_1 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_5 } }
 			add_to_variable = { var = GHA_pdf_conscription_var value = 0.02 }
 			clamp_variable = { var = GHA_pdf_conscription_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_war_support_var value = 0.02 }
@@ -121,9 +121,9 @@ focus_tree = {
 		icon = GFX_goal_generic_civil_service
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_retain_british_officials"
-			custom_effect_tooltip = GHA_retain_british_officials_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_2 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_6 } }
 			add_political_power = -10
-			add_stability = 5
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_pdf_supply_var value = 0.02 }
@@ -142,9 +142,9 @@ focus_tree = {
 		icon = GFX_goal_generic_purge_bureaucracy
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_purge_civil_service"
-			custom_effect_tooltip = GHA_purge_civil_service_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_3 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_7 } }
 			add_political_power = 15
-			add_stability = -5
 			add_to_variable = { var = GHA_rdf_pp_var value = 0.04 }
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_pdf_org_var value = -0.02 }
@@ -163,7 +163,9 @@ focus_tree = {
 		icon = GFX_goal_generic_reform_socialist_army
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_nationalize_revolutionary_pickets"
-			custom_effect_tooltip = GHA_nationalize_revolutionary_pickets_tt
+			country_event = { id = GHA_event.516 days = 1 }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_4 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_1 } }
 			set_country_flag = GHA_pdf_active_flag
 			unlock_decision_category_tooltip = GHA_peoples_defence_force_decision_category
 			army_experience = 5
@@ -190,13 +192,16 @@ focus_tree = {
 		icon = GFX_goal_generic_party_bottle
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_extraordinary_party_congress"
-			custom_effect_tooltip = GHA_extraordinary_party_congress_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_8 } }
 			set_politics = { ruling_party = socialism elections_allowed = no }
 			set_country_flag = GHA_left_coup_route_flag
 			add_political_power = 25
-			add_stability = -5
+			add_stability = -0.05
 			add_to_variable = { var = GHA_rdf_pp_var value = 0.05 }
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		available = {
+			has_country_flag = GHA_route_decided_flag
 		}
 		prerequisite = { focus = GHA_nationalize_revolutionary_pickets }
 		mutually_exclusive = { focus = GHA_parliamentary_elections }
@@ -212,13 +217,16 @@ focus_tree = {
 		icon = GFX_goal_generic_elections
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_parliamentary_elections"
-			custom_effect_tooltip = GHA_parliamentary_elections_tt
-			add_stability = 10
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_9 } }
+			add_stability = 0.1
 			add_political_power = 15
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.04 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
 			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
+		}
+		available = {
+			has_country_flag = GHA_route_decided_flag
 		}
 		prerequisite = { focus = GHA_nationalize_revolutionary_pickets }
 		mutually_exclusive = { focus = GHA_extraordinary_party_congress }
@@ -234,15 +242,19 @@ focus_tree = {
 		icon = GFX_goal_generic_martial_law
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_third_constitutionalist_campaign"
-			custom_effect_tooltip = GHA_third_constitutionalist_campaign_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_4 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_6 } }
 			set_politics = { ruling_party = Social_democracy elections_allowed = no }
 			set_country_flag = GHA_caretaker_route_flag
-			add_stability = 8
+			add_stability = 0.08
 			add_political_power = 10
 			add_to_variable = { var = GHA_pdf_org_var value = 0.03 }
 			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
+		}
+		available = {
+			has_country_flag = GHA_route_decided_flag
 		}
 		prerequisite = { focus = GHA_nationalize_revolutionary_pickets }
 		mutually_exclusive = { focus = GHA_extraordinary_party_congress }
@@ -258,7 +270,8 @@ focus_tree = {
 		icon = GFX_goal_generic_revolutionary_government
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_president_nkrumah"
-			custom_effect_tooltip = GHA_president_nkrumah_tt
+			set_country_flag = GHA_nc_soc_kumasi_flag
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_10 } }
 			set_country_leader = GHA_Kwame_Nkrumah
 			set_country_flag = GHA_left_coup_route_flag
 			set_country_flag = GHA_nkrumah_presidency_flag
@@ -280,7 +293,7 @@ focus_tree = {
 		icon = GFX_goal_generic_Communist_Discourse
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_prime_minister_padmore"
-			custom_effect_tooltip = GHA_prime_minister_padmore_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_11 } }
 			set_country_flag = GHA_padmore_premiership_flag
 			add_to_variable = { var = GHA_rdf_pp_var value = 0.05 }
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
@@ -301,7 +314,8 @@ focus_tree = {
 		icon = GFX_goal_generic_stable_government
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_presidential_power_vested"
-			custom_effect_tooltip = GHA_presidential_power_vested_tt
+			set_country_flag = GHA_nc_sdm_accra_flag
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_12 } }
 			set_country_leader = GHA_Thomas_Hutton_Mills
 			set_politics = { ruling_party = Social_democracy elections_allowed = yes }
 			remove_ideas = GHA_provisional_revolution_government
@@ -311,6 +325,9 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_pp_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
+		}
+		available = {
+			has_country_flag = GHA_route_decided_flag
 		}
 		prerequisite = { focus = GHA_parliamentary_elections }
 		mutually_exclusive = { focus = GHA_first_danquah_cabinet }
@@ -325,7 +342,8 @@ focus_tree = {
 		icon = GFX_goal_generic_parliament
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_first_danquah_cabinet"
-			custom_effect_tooltip = GHA_first_danquah_cabinet_tt
+			set_country_flag = GHA_nc_lib_port_flag
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_13 } }
 			set_country_leader = GHA_J_B_Danquah
 			set_politics = { ruling_party = Liberalism elections_allowed = yes }
 			remove_ideas = GHA_provisional_revolution_government
@@ -335,6 +353,9 @@ focus_tree = {
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_consumer_goods_var value = -0.02 }
 			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
+		}
+		available = {
+			has_country_flag = GHA_route_decided_flag
 		}
 		prerequisite = { focus = GHA_parliamentary_elections }
 		mutually_exclusive = { focus = GHA_presidential_power_vested }
@@ -349,7 +370,9 @@ focus_tree = {
 		icon = GFX_goal_generic_government_centralised_icon
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_caretaker_cabinet"
-			custom_effect_tooltip = GHA_caretaker_cabinet_tt
+			set_country_flag = GHA_nc_junta_accra_flag
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_5 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_14 } }
 			set_country_leader = GHA_Imoru_Egala
 			set_country_flag = GHA_caretaker_route_flag
 			set_country_flag = GHA_caretaker_cabinet_flag
@@ -371,7 +394,7 @@ focus_tree = {
 		icon = GFX_goal_generic_globe
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_join_iasb"
-			custom_effect_tooltip = GHA_join_iasb_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_15 } }
 			add_political_power = 10
 			add_to_variable = { var = GHA_rdf_opinion_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
@@ -391,7 +414,7 @@ focus_tree = {
 		icon = GFX_goal_generic_bulwark_against_colonialism
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_oppose_new_trusteeship"
-			custom_effect_tooltip = GHA_oppose_new_trusteeship_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_16 } }
 			set_country_flag = GHA_anti_new_trusteeship_flag
 			add_to_variable = { var = GHA_rdf_drift_var value = 0.04 }
 			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
@@ -412,7 +435,7 @@ focus_tree = {
 		icon = GFX_goal_generic_seize_money
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_confiscate_pro_german_assets"
-			custom_effect_tooltip = GHA_confiscate_pro_german_assets_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_7 } }
 			add_political_power = -15
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 100 }
 			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
@@ -432,8 +455,7 @@ focus_tree = {
 		icon = GFX_goal_generic_syndicalist_council
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_port_workers_control_committee"
-			custom_effect_tooltip = GHA_port_workers_control_committee_tt
-			add_stability = -3
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_17 } }
 			add_to_variable = { var = GHA_rdf_pp_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
@@ -453,7 +475,8 @@ focus_tree = {
 		icon = GFX_goal_generic_revolution_arms
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_arm_peoples_pickets"
-			custom_effect_tooltip = GHA_arm_peoples_pickets_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_6 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_18 } }
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 150 }
 			army_experience = 5
 			add_to_variable = { var = GHA_pdf_attack_var value = 0.03 }
@@ -473,7 +496,8 @@ focus_tree = {
 		icon = GFX_goal_generic_trade_interdiction
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_cocoa_export_state_monopoly"
-			custom_effect_tooltip = GHA_cocoa_export_state_monopoly_tt
+			set_country_flag = GHA_nc_soc_cocoa_flag
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_19 } }
 			add_political_power = -20
 			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 2 }
 			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
@@ -494,7 +518,7 @@ focus_tree = {
 		icon = GFX_goal_generic_big_news
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_spread_accra_evening_news"
-			custom_effect_tooltip = GHA_spread_accra_evening_news_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_20 } }
 			add_political_power = 10
 			add_to_variable = { var = GHA_rdf_opinion_var value = 0.04 }
 			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
@@ -513,9 +537,9 @@ focus_tree = {
 		icon = GFX_goal_generic_political_purge
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_expel_colonial_bureaucrats"
-			custom_effect_tooltip = GHA_expel_colonial_bureaucrats_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_7 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_8 } }
 			add_political_power = 20
-			add_stability = -8
 			add_to_variable = { var = GHA_rdf_pp_var value = 0.05 }
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_pdf_supply_var value = -0.02 }
@@ -533,7 +557,7 @@ focus_tree = {
 		icon = GFX_goal_generic_spreading_the_revolution
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_build_party_youth_league"
-			custom_effect_tooltip = GHA_build_party_youth_league_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_21 } }
 			add_political_power = 10
 			add_to_variable = { var = GHA_rdf_opinion_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
@@ -553,7 +577,7 @@ focus_tree = {
 		icon = GFX_goal_generic_paramilitary
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_form_veteran_guard"
-			custom_effect_tooltip = GHA_form_veteran_guard_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_8 } }
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 200 }
 			army_experience = 10
 			add_to_variable = { var = GHA_pdf_attack_var value = 0.04 }
@@ -574,8 +598,7 @@ focus_tree = {
 		icon = GFX_goal_generic_socialist_constitution
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_socialist_constitutional_reform"
-			custom_effect_tooltip = GHA_socialist_constitutional_reform_tt
-			add_stability = -5
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_22 } }
 			add_to_variable = { var = GHA_rdf_drift_var value = 0.05 }
 			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_pp_var value = 0.04 }
@@ -595,9 +618,8 @@ focus_tree = {
 		icon = GFX_goal_generic_oppression
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_launch_revolutionary_tribunal"
-			custom_effect_tooltip = GHA_launch_revolutionary_tribunal_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_23 } }
 			add_political_power = 15
-			add_stability = -8
 			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
 			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
 			add_to_variable = { var = GHA_rdf_resistance_var value = -0.04 }
@@ -615,7 +637,7 @@ focus_tree = {
 		icon = GFX_goal_generic_red_star_gold_wreath
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_apply_full_swi_membership"
-			custom_effect_tooltip = GHA_apply_full_swi_membership_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_20 } }
 			add_political_power = 10
 			add_to_variable = { var = GHA_rdf_opinion_var value = 0.04 }
 			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
@@ -634,8 +656,7 @@ focus_tree = {
 		icon = GFX_goal_generic_red_star
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_red_star_of_west_africa"
-			custom_effect_tooltip = GHA_red_star_of_west_africa_tt
-			add_stability = 5
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_24 } }
 			army_experience = 10
 			add_to_variable = { var = GHA_rdf_war_support_var value = 0.05 }
 			clamp_variable = { var = GHA_rdf_war_support_var max = 0.5 min = -0.5 }
@@ -655,8 +676,8 @@ focus_tree = {
 		icon = GFX_goal_generic_price_controls
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_cocoa_price_stabilisation_fund"
-			custom_effect_tooltip = GHA_cocoa_price_stabilisation_fund_tt
-			add_stability = 5
+			set_country_flag = GHA_nc_civil_factory_flag
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_6 } }
 			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
 			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
@@ -677,9 +698,8 @@ focus_tree = {
 		icon = GFX_goal_generic_council
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_tripartite_pricing_board"
-			custom_effect_tooltip = GHA_tripartite_pricing_board_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_25 } }
 			add_political_power = -10
-			add_stability = 5
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
@@ -697,7 +717,7 @@ focus_tree = {
 		icon = GFX_goal_generic_government_deals
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_colonial_asset_compensation"
-			custom_effect_tooltip = GHA_colonial_asset_compensation_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_26 } }
 			add_political_power = -15
 			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
 			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
@@ -716,7 +736,8 @@ focus_tree = {
 		icon = GFX_goal_generic_social_reforms
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_universal_primary_education"
-			custom_effect_tooltip = GHA_universal_primary_education_tt
+			set_country_flag = GHA_nc_sdm_volta_flag
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_27 } }
 			add_political_power = -10
 			add_to_variable = { var = GHA_rdf_opinion_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
@@ -735,8 +756,7 @@ focus_tree = {
 		icon = GFX_goal_generic_parliament2
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_provincial_council_reform"
-			custom_effect_tooltip = GHA_provincial_council_reform_tt
-			add_stability = 5
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_6 } }
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
@@ -754,7 +774,7 @@ focus_tree = {
 		icon = GFX_goal_generic_foreign_investments
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_cocoa_exchange_audit_committee"
-			custom_effect_tooltip = GHA_cocoa_exchange_audit_committee_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_1 } }
 			add_political_power = -10
 			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
 			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
@@ -774,8 +794,7 @@ focus_tree = {
 		icon = GFX_goal_generic_constitutional_guarantees
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_revise_chiefs_seats"
-			custom_effect_tooltip = GHA_revise_chiefs_seats_tt
-			add_stability = 5
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_28 } }
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_opinion_var value = 0.02 }
@@ -794,8 +813,7 @@ focus_tree = {
 		icon = GFX_goal_generic_GBR_fate_of_unions
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_strike_committee_legal_entity"
-			custom_effect_tooltip = GHA_strike_committee_legal_entity_tt
-			add_stability = 5
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_29 } }
 			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
 			clamp_variable = { var = GHA_front_cohesion_var max = 5 min = 0 }
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
@@ -819,7 +837,7 @@ focus_tree = {
 		icon = GFX_goal_generic_native_integration
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_look_north"
-			custom_effect_tooltip = GHA_look_north_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_26 } }
 			add_political_power = 10
 			add_to_variable = { var = GHA_rdf_opinion_var value = 0.02 }
 			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
@@ -836,7 +854,8 @@ focus_tree = {
 		icon = GFX_goal_generic_enlist_the_police
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_convert_pickets_to_gendarmerie"
-			custom_effect_tooltip = GHA_convert_pickets_to_gendarmerie_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_9 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_6 } }
 			army_experience = 5
 			add_to_variable = { var = GHA_pdf_org_var value = 0.04 }
 			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
@@ -856,8 +875,8 @@ focus_tree = {
 		icon = GFX_goal_generic_war_in_the_plate
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_veterans_pensions_first"
-			custom_effect_tooltip = GHA_veterans_pensions_first_tt
-			add_stability = 5
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_10 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_30 } }
 			add_political_power = -10
 			add_to_variable = { var = GHA_pdf_conscription_var value = 0.03 }
 			clamp_variable = { var = GHA_pdf_conscription_var max = 0.5 min = -0.5 }
@@ -877,8 +896,7 @@ focus_tree = {
 		icon = GFX_goal_generic_elections_agreement
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_prepare_federal_integration"
-			custom_effect_tooltip = GHA_prepare_federal_integration_tt
-			add_stability = 5
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_31 } }
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.04 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_drift_var value = 0.02 }
@@ -896,7 +914,7 @@ focus_tree = {
 		icon = GFX_goal_generic_drafted_army
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_complete_army_nationalisation"
-			custom_effect_tooltip = GHA_complete_army_nationalisation_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_11 } }
 			army_experience = 10
 			add_to_variable = { var = GHA_pdf_org_var value = 0.04 }
 			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
@@ -920,8 +938,7 @@ focus_tree = {
 		icon = GFX_goal_generic_africa_flames
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_heart_of_akan_nation"
-			custom_effect_tooltip = GHA_heart_of_akan_nation_tt
-			add_stability = 5
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_32 } }
 			add_to_variable = { var = GHA_rdf_pp_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_war_support_var value = 0.03 }
@@ -940,9 +957,8 @@ focus_tree = {
 		icon = GFX_goal_generic_GBR_exchequer
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_reorganize_finance_committee"
-			custom_effect_tooltip = GHA_reorganize_finance_committee_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_6 } }
 			add_political_power = 10
-			add_stability = 5
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 		}
@@ -958,8 +974,9 @@ focus_tree = {
 		icon = GFX_goal_generic_police_state
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_dispel_politician_port_occupation"
-			custom_effect_tooltip = GHA_dispel_politician_port_occupation_tt
-			add_stability = 5
+			set_country_flag = GHA_nc_junta_togo_flag
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_4 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_33 } }
 			add_political_power = -15
 			add_to_variable = { var = GHA_pdf_org_var value = 0.03 }
 			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
@@ -978,9 +995,9 @@ focus_tree = {
 		icon = GFX_goal_generic_bag_of_money
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_pay_veteran_arrears"
-			custom_effect_tooltip = GHA_pay_veteran_arrears_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_10 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_5 } }
 			add_political_power = -15
-			add_stability = 5
 			add_to_variable = { var = GHA_pdf_conscription_var value = 0.03 }
 			clamp_variable = { var = GHA_pdf_conscription_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_war_support_var value = 0.02 }
@@ -998,7 +1015,8 @@ focus_tree = {
 		icon = GFX_goal_generic_positive_trade_relations_gold
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_rebuild_merchant_exchange"
-			custom_effect_tooltip = GHA_rebuild_merchant_exchange_tt
+			set_country_flag = GHA_nc_lib_trade_flag
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_34 } }
 			add_political_power = -10
 			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
 			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
@@ -1017,7 +1035,7 @@ focus_tree = {
 		icon = GFX_goal_generic_GBR_british_money
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_restore_customs_cocoa_remittance"
-			custom_effect_tooltip = GHA_restore_customs_cocoa_remittance_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_1 } }
 			remove_ideas = GHA_unliquidated_cocoa_revenue
 			add_political_power = 20
 			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
@@ -1038,9 +1056,9 @@ focus_tree = {
 		icon = GFX_goal_generic_white_flag
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_disarm_paramilitaries"
-			custom_effect_tooltip = GHA_disarm_paramilitaries_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_9 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_9 } }
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 120 }
-			add_stability = 5
 			add_political_power = -15
 			add_to_variable = { var = GHA_pdf_org_var value = 0.04 }
 			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
@@ -1060,7 +1078,7 @@ focus_tree = {
 		icon = GFX_goal_generic_army_training
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_select_gendarmerie_cadres"
-			custom_effect_tooltip = GHA_select_gendarmerie_cadres_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_12 } }
 			army_experience = 5
 			add_to_variable = { var = GHA_pdf_org_var value = 0.03 }
 			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
@@ -1079,7 +1097,7 @@ focus_tree = {
 		icon = GFX_goal_generic_loans
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_restart_export_credit"
-			custom_effect_tooltip = GHA_restart_export_credit_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_3 } }
 			add_political_power = -10
 			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
 			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
@@ -1099,8 +1117,7 @@ focus_tree = {
 		icon = GFX_goal_generic_ideology_coalition_social_democrat_social_liberal
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_form_national_union"
-			custom_effect_tooltip = GHA_form_national_union_tt
-			add_stability = 5
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_9 } }
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.04 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
@@ -1119,7 +1136,7 @@ focus_tree = {
 		icon = GFX_goal_generic_ideology_coalition_radical_socialist_social_democrat
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_integrate_moderate_left"
-			custom_effect_tooltip = GHA_integrate_moderate_left_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_29 } }
 			add_political_power = 10
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
@@ -1138,8 +1155,7 @@ focus_tree = {
 		icon = GFX_goal_generic_price_controls
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_emergency_ration_ordinance"
-			custom_effect_tooltip = GHA_emergency_ration_ordinance_tt
-			add_stability = 5
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_3 } }
 			add_political_power = -10
 			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
 			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
@@ -1156,7 +1172,9 @@ focus_tree = {
 		icon = GFX_goal_generic_buy_ships
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_attract_shipping_return"
-			custom_effect_tooltip = GHA_attract_shipping_return_tt
+			set_country_flag = GHA_nc_dockyard_flag
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_13 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_3 } }
 			add_political_power = -10
 			add_to_variable = { var = GHA_pdf_supply_var value = 0.03 }
 			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
@@ -1175,7 +1193,8 @@ focus_tree = {
 		icon = GFX_goal_generic_railway_construction
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_new_infrastructure_programme"
-			custom_effect_tooltip = GHA_new_infrastructure_programme_tt
+			set_country_flag = GHA_nc_infrastructure_flag
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_13 } }
 			add_offsite_building = { type = infrastructure level = 1 }
 			add_political_power = -15
 			add_to_variable = { var = GHA_pdf_supply_var value = 0.03 }
@@ -1193,7 +1212,7 @@ focus_tree = {
 		icon = GFX_goal_generic_civilian_oversight
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_technical_development_council"
-			custom_effect_tooltip = GHA_technical_development_council_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_6 } }
 			add_political_power = 10
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
@@ -1210,8 +1229,7 @@ focus_tree = {
 		icon = GFX_goal_generic_austerity_measures
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_balance_budget"
-			custom_effect_tooltip = GHA_balance_budget_tt
-			add_stability = 5
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_9 } }
 			add_political_power = 15
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.04 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
@@ -1231,8 +1249,7 @@ focus_tree = {
 		icon = GFX_goal_generic_GBR_conservative_and_unionist_party
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_absorb_boycott_chiefs"
-			custom_effect_tooltip = GHA_absorb_boycott_chiefs_tt
-			add_stability = 5
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_6 } }
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_front_cohesion_var value = 1 }
@@ -1250,8 +1267,9 @@ focus_tree = {
 		icon = GFX_goal_generic_constitutional_guarantees
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_set_transition_timetable"
-			custom_effect_tooltip = GHA_set_transition_timetable_tt
-			add_stability = 8
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_5 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_9 } }
+			add_stability = 0.08
 			add_political_power = 10
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.04 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
@@ -1272,7 +1290,8 @@ focus_tree = {
 		icon = GFX_goal_generic_Military_Mobilisation
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_military_preparedness"
-			custom_effect_tooltip = GHA_military_preparedness_tt
+			set_country_flag = GHA_nc_arms_factory_flag
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_14 } }
 			army_experience = 15
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 300 }
 			add_to_variable = { var = GHA_pdf_attack_var value = 0.03 }
@@ -1298,8 +1317,8 @@ focus_tree = {
 		icon = GFX_goal_generic_africa2
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_unify_akan_territories"
-			custom_effect_tooltip = GHA_unify_akan_territories_tt
-			add_stability = 5
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_5 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_30 } }
 			add_to_variable = { var = GHA_pdf_org_var value = 0.02 }
 			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_war_support_var value = 0.03 }
@@ -1317,7 +1336,7 @@ focus_tree = {
 		icon = GFX_goal_generic_flag_mittelafrika
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_aftermath_of_german_togo_collapse"
-			custom_effect_tooltip = GHA_aftermath_of_german_togo_collapse_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_26 } }
 			add_political_power = 10
 			add_to_variable = { var = GHA_rdf_opinion_var value = 0.02 }
 			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
@@ -1334,7 +1353,7 @@ focus_tree = {
 		icon = GFX_goal_generic_agrarian_soldiers
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_look_to_the_north"
-			custom_effect_tooltip = GHA_look_to_the_north_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_1 } }
 			add_political_power = 10
 			add_to_variable = { var = GHA_pdf_conscription_var value = 0.02 }
 			clamp_variable = { var = GHA_pdf_conscription_var max = 0.5 min = -0.5 }
@@ -1351,7 +1370,7 @@ focus_tree = {
 		icon = GFX_goal_generic_spy_connections
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_gather_farmers_union_intelligence"
-			custom_effect_tooltip = GHA_gather_farmers_union_intelligence_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_5 } }
 			army_experience = 5
 			add_to_variable = { var = GHA_pdf_org_var value = 0.02 }
 			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
@@ -1368,7 +1387,7 @@ focus_tree = {
 		icon = GFX_goal_generic_spreading_the_revolution
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_liberation_propaganda"
-			custom_effect_tooltip = GHA_liberation_propaganda_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_35 } }
 			add_political_power = -10
 			add_to_variable = { var = GHA_rdf_opinion_var value = 0.04 }
 			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
@@ -1387,7 +1406,7 @@ focus_tree = {
 		icon = GFX_goal_generic_air_defense2
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_consolidate_western_defence"
-			custom_effect_tooltip = GHA_consolidate_western_defence_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_15 } }
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 100 }
 			add_to_variable = { var = GHA_pdf_defence_var value = 0.03 }
 			clamp_variable = { var = GHA_pdf_defence_var max = 0.5 min = -0.5 }
@@ -1404,7 +1423,7 @@ focus_tree = {
 		icon = GFX_goal_generic_orthodox_defense
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_old_colonial_regime_claim"
-			custom_effect_tooltip = GHA_old_colonial_regime_claim_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_36 } }
 			add_political_power = 10
 			add_to_variable = { var = GHA_rdf_drift_var value = 0.02 }
 			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
@@ -1421,7 +1440,7 @@ focus_tree = {
 		icon = GFX_goal_generic_bridge
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_pontoon_and_logistics_preparation"
-			custom_effect_tooltip = GHA_pontoon_and_logistics_preparation_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_16 } }
 			add_equipment_to_stockpile = { type = support_equipment amount = 100 }
 			add_to_variable = { var = GHA_pdf_supply_var value = 0.04 }
 			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
@@ -1438,14 +1457,8 @@ focus_tree = {
 		icon = GFX_goal_generic_revolution_arms
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_overthrow_restored_kingdom"
-			custom_effect_tooltip = GHA_overthrow_restored_kingdom_tt
-			declare_war_on = { target = ASH }
-			declare_war_on = { target = ASH }
-			declare_war_on = { target = ASH }
-			declare_war_on = { target = ASH }
-			declare_war_on = { target = ASH }
-			declare_war_on = { target = ASH }
-			declare_war_on = { target = ASH }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_17 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_37 } }
 			declare_war_on = { target = ASH }
 			army_experience = 15
 			add_to_variable = { var = GHA_pdf_attack_var value = 0.04 }
@@ -1516,14 +1529,7 @@ focus_tree = {
 		icon = GFX_goal_generic_offensive_army
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_march_on_lome"
-			custom_effect_tooltip = GHA_march_on_lome_tt
-			declare_war_on = { target = TOG }
-			declare_war_on = { target = TOG }
-			declare_war_on = { target = TOG }
-			declare_war_on = { target = TOG }
-			declare_war_on = { target = TOG }
-			declare_war_on = { target = TOG }
-			declare_war_on = { target = TOG }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_18 } }
 			declare_war_on = { target = TOG }
 			army_experience = 10
 			add_to_variable = { var = GHA_pdf_attack_var value = 0.03 }
@@ -1591,14 +1597,7 @@ focus_tree = {
 		icon = GFX_goal_generic_army_mass_assault
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_raid_dagbon"
-			custom_effect_tooltip = GHA_raid_dagbon_tt
-			declare_war_on = { target = DGB }
-			declare_war_on = { target = DGB }
-			declare_war_on = { target = DGB }
-			declare_war_on = { target = DGB }
-			declare_war_on = { target = DGB }
-			declare_war_on = { target = DGB }
-			declare_war_on = { target = DGB }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_17 } }
 			declare_war_on = { target = DGB }
 			army_experience = 15
 			add_to_variable = { var = GHA_pdf_attack_var value = 0.04 }
@@ -1667,9 +1666,10 @@ focus_tree = {
 		icon = GFX_goal_generic_revolution
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_lower_volta_unification"
-			custom_effect_tooltip = GHA_lower_volta_unification_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_9 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_14 } }
 			remove_ideas = GHA_coastal_enclave
-			add_stability = 10
+			add_stability = 0.1
 			set_country_flag = GHA_lower_volta_unified_flag
 			add_to_variable = { var = GHA_pdf_org_var value = 0.04 }
 			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
@@ -1692,7 +1692,7 @@ focus_tree = {
 		icon = GFX_goal_generic_volunteer_alliance
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_integrate_transnational_parties"
-			custom_effect_tooltip = GHA_integrate_transnational_parties_tt
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_15 } }
 			add_political_power = 15
 			add_to_variable = { var = GHA_rdf_opinion_var value = 0.03 }
 			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
@@ -1711,8 +1711,8 @@ focus_tree = {
 		icon = GFX_goal_generic_elections_agreement
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed GHA_elect_provincial_councils"
-			custom_effect_tooltip = GHA_elect_provincial_councils_tt
-			add_stability = 10
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_12 } }
+			add_stability = 0.1
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.05 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_pp_var value = 0.03 }

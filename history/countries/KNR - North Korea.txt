@@ -5,6 +5,7 @@ set_research_slots = 3
 recruit_character = KNR_Shin_Sung_Mo
 recruit_character = KNR_Lee_Beom_Seok
 recruit_character = KNR_Baek_Sun_Yup
+recruit_character = KOR_Ji_Cheong_Cheon
 
 set_politics = {
 	ruling_party = Nationalism

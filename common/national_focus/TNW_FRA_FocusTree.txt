@@ -128,7 +128,7 @@ focus_tree = {
 		icon = GFX_goal_generic_recovery
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_socialist_int_reconstruction"
-			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_5_tt
 			add_to_variable = { var = capital_reserves value = 5 }
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 6 }
@@ -444,7 +444,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
 			clamp_variable = { var = TNW_Industrial_scale_value max = 100 min = 0 }
-			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_5_tt
 			add_to_variable = { var = capital_reserves value = 5 }
 		}
 		prerequisite = { focus = FRA_restore_rhine_shipping }
@@ -494,7 +494,7 @@ focus_tree = {
 		icon = GFX_goal_generic_foreign_investments
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_request_american_investment"
-			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_10_tt
 			add_to_variable = { var = capital_reserves value = 10 }
 			custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
 			add_to_variable = { var = TNW_Industrial_scale_value value = 8 }
@@ -1047,7 +1047,7 @@ focus_tree = {
 		icon = GFX_goal_generic_banking_legislation
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_renegotiate_algiers_finances"
-			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 			ALG = {
 				custom_effect_tooltip = ALG_constantine_var_tt
@@ -1657,7 +1657,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 8 }
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_3_tt
 			add_to_variable = { var = capital_reserves value = 3 }
 		}
 		prerequisite = { focus = FRA_review_complex_labor_grade }
@@ -1719,7 +1719,7 @@ focus_tree = {
 		icon = GFX_goal_generic_naval_base
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_port_construction_urbanization"
-			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_6_tt
 			add_to_variable = { var = capital_reserves value = 6 }
 			set_country_flag = FRA_constantine_phase2_flag
 			unlock_decision_category_tooltip = FRA_constantine_alg_decision_category
@@ -1924,7 +1924,7 @@ focus_tree = {
 			custom_effect_tooltip = TNW_dev_wel_prog_rise_tt
 			add_to_variable = { var = TNW_Affluence_value value = 8 }
 			clamp_variable = { var = TNW_Affluence_value max = 100 min = 0 }
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_3_tt
 			add_to_variable = { var = capital_reserves value = 3 }
 		}
 		prerequisite = { focus = FRA_coops_independent_accounting }
@@ -1970,7 +1970,7 @@ focus_tree = {
 		icon = GFX_goal_generic_pipeline
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_survey_sahara_resources"
-			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_3_tt
 			add_to_variable = { var = capital_reserves value = 3 }
 			ALG = {
 				custom_effect_tooltip = TNW_dev_ind_prog_rise_tt
@@ -2231,7 +2231,7 @@ focus_tree = {
 		icon = GFX_goal_generic_kr_agriculture2
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_industrialize_southern_farmers"
-			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_5_tt
 			add_to_variable = { var = capital_reserves value = 5 }
 			ALG = {
 				if = { limit = { has_idea = ALG_rural_poverty_3 } swap_ideas = { remove_idea = ALG_rural_poverty_3 add_idea = ALG_rural_poverty_4 } }
@@ -2359,7 +2359,7 @@ focus_tree = {
 		icon = GFX_goal_generic_pipeline
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed FRA_develop_sahara_oil_gas"
-			custom_effect_tooltip = FRA_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_10_tt
 			add_to_variable = { var = capital_reserves value = 10 }
 			ALG = {
 				remove_ideas = ALG_industrialization_beginnings_3

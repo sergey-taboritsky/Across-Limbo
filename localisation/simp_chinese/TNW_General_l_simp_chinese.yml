@@ -197,3 +197,27 @@
  USA_special_cold_war_description: "§p全球集体联合会§!\n\n\n\n\n\n\n£USA_Cold_War_Entry_embed \n\n\n\n\n\n\n§W§!"
  TNW_Agriculture_value_text: "目前农业等级的进度为：§Y[?TNW_Agriculture_value|.0]/100§!"
  TNW_Bureaucracy_value_text: "目前行政等级的进度为：§Y[?TNW_Bureaucracy_value|.0]/100§!"
+
+# R170 全局国库增减（按印尼口径直接显示数值）
+
+# R170 全局国库增减（按印尼口径直接显示数值）
+ TNW_capital_reserves_gain_2_tt: "国库资金 +2 B"
+ TNW_capital_reserves_gain_3_tt: "国库资金 +3 B"
+ TNW_capital_reserves_gain_4_tt: "国库资金 +4 B"
+ TNW_capital_reserves_gain_5_tt: "国库资金 +5 B"
+ TNW_capital_reserves_gain_6_tt: "国库资金 +6 B"
+ TNW_capital_reserves_gain_7_tt: "国库资金 +7 B"
+ TNW_capital_reserves_gain_8_tt: "国库资金 +8 B"
+ TNW_capital_reserves_gain_10_tt: "国库资金 +10 B"
+ TNW_capital_reserves_gain_15_tt: "国库资金 +15 B"
+ TNW_capital_reserves_gain_20_tt: "国库资金 +20 B"
+ TNW_capital_reserves_gain_25_tt: "国库资金 +25 B"
+ TNW_capital_reserves_cost_1_tt: "国库资金 -1 B"
+ TNW_capital_reserves_cost_2_tt: "国库资金 -2 B"
+ TNW_capital_reserves_cost_3_tt: "国库资金 -3 B"
+ TNW_capital_reserves_cost_4_tt: "国库资金 -4 B"
+ TNW_capital_reserves_cost_5_tt: "国库资金 -5 B"
+ TNW_capital_reserves_cost_6_tt: "国库资金 -6 B"
+ TNW_capital_reserves_cost_10_tt: "国库资金 -10 B"
+ TNW_capital_reserves_cost_15_tt: "国库资金 -15 B"
+ TNW_capital_reserves_cost_20_tt: "国库资金 -20 B"

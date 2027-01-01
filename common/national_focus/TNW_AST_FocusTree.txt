@@ -225,7 +225,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -1148,7 +1148,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -1511,7 +1511,7 @@ focus_tree = {
 			# R24 实体效果
 			add_equipment_to_stockpile = { type = convoy_1 amount = 28 }
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -1753,7 +1753,7 @@ focus_tree = {
 			# R24 实体效果
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 550 }
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -2000,7 +2000,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -2266,7 +2266,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -2571,7 +2571,7 @@ focus_tree = {
 			# R24 实体效果
 			add_equipment_to_stockpile = { type = convoy_1 amount = 28 }
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -2888,7 +2888,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -3183,7 +3183,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -3471,7 +3471,7 @@ focus_tree = {
 			# R24 实体效果
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 120 }
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -3834,7 +3834,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -4181,7 +4181,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -4520,7 +4520,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -4671,7 +4671,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed AST_dip_us_alliance_renewal"
 			add_to_variable = { var = capital_reserves value = 2 }
-			custom_effect_tooltip = AST_trade_income_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			# R24 实体效果
 			custom_effect_tooltip = AST_build_dockyard_tt
 			random_owned_state = {
@@ -4759,7 +4759,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed AST_dip_paris_mission"
 			add_to_variable = { var = capital_reserves value = 2 }
-			custom_effect_tooltip = AST_trade_income_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			# R24 实体效果
 			custom_effect_tooltip = AST_build_dockyard_tt
 			random_owned_state = {
@@ -4883,7 +4883,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed AST_dip_anticolonial_committee"
 			add_to_variable = { var = capital_reserves value = 2 }
-			custom_effect_tooltip = AST_trade_income_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			# R24 实体效果
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 400 }
 			# R27 发展度与经济
@@ -5030,7 +5030,7 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetLogRoot]: Focus Completed AST_dip_pacific_observer"
 			add_to_variable = { var = capital_reserves value = 2 }
-			custom_effect_tooltip = AST_trade_income_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			# R24 实体效果
 			add_equipment_to_stockpile = { type = convoy_1 amount = 28 }
 			# R27 发展度与经济
@@ -5084,7 +5084,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_4_tt
 			add_to_variable = { var = capital_reserves value = 4 }
 		}
 	}
@@ -5166,7 +5166,7 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -2 }
 			custom_effect_tooltip = AST_capital_cost_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
-			custom_effect_tooltip = AST_trade_income_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			# R24 实体效果
 			custom_effect_tooltip = AST_build_infrastructure_tt
 			random_owned_state = {
@@ -5313,7 +5313,7 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -5 }
 			custom_effect_tooltip = AST_capital_cost_5_tt
 			add_to_variable = { var = capital_reserves value = 2 }
-			custom_effect_tooltip = AST_trade_income_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			# R24 实体效果
 			custom_effect_tooltip = AST_build_dockyard_tt
 			random_owned_state = {
@@ -5385,7 +5385,7 @@ focus_tree = {
 				}
 			}
 			# R27 发展度与经济
-			custom_effect_tooltip = JAP_capital_reserves_gain_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			add_to_variable = { var = capital_reserves value = 2 }
 		}
 	}
@@ -5468,7 +5468,7 @@ focus_tree = {
 			add_to_variable = { var = capital_reserves value = -3 }
 			custom_effect_tooltip = AST_capital_cost_3_tt
 			add_to_variable = { var = capital_reserves value = 2 }
-			custom_effect_tooltip = AST_trade_income_tt
+			custom_effect_tooltip = TNW_capital_reserves_gain_2_tt
 			# R24 实体效果
 			custom_effect_tooltip = AST_build_dockyard_tt
 			random_owned_state = {

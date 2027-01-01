@@ -3,6 +3,7 @@ GHA_cocoa_settlement_decision_category = {
 	GHA_audit_cocoa_ledger = {
 		icon = GFX_decision_generic_factory
 		cost = 10
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_38 } }
 		days_re_enable = 30
 		fire_only_once = no
 		visible = { always = yes }
@@ -14,7 +15,6 @@ GHA_cocoa_settlement_decision_category = {
 		}
 		is_good = yes
 		complete_effect = {
-			custom_effect_tooltip = GHA_audit_cocoa_ledger_tt
 			add_political_power = -10
 			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
 			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
@@ -26,6 +26,7 @@ GHA_cocoa_settlement_decision_category = {
 	GHA_compensate_cocoa_farmers = {
 		icon = GFX_decision_generic_factory
 		cost = 15
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_3 } }
 		days_re_enable = 60
 		fire_only_once = no
 		visible = { always = yes }
@@ -37,9 +38,8 @@ GHA_cocoa_settlement_decision_category = {
 		}
 		is_good = yes
 		complete_effect = {
-			custom_effect_tooltip = GHA_compensate_cocoa_farmers_tt
 			add_political_power = -15
-			add_stability = 3
+			add_stability = 0.03
 			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
 			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
 		}
@@ -48,6 +48,7 @@ GHA_cocoa_settlement_decision_category = {
 	GHA_register_cocoa_export_bond = {
 		icon = GFX_decision_generic_factory
 		cost = 15
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_39 } }
 		days_re_enable = 45
 		fire_only_once = no
 		visible = { always = yes }
@@ -59,7 +60,6 @@ GHA_cocoa_settlement_decision_category = {
 		}
 		is_good = yes
 		complete_effect = {
-			custom_effect_tooltip = GHA_register_cocoa_export_bond_tt
 			add_political_power = -10
 			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
 			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
@@ -71,6 +71,7 @@ GHA_cocoa_settlement_decision_category = {
 	GHA_seize_awam_warehouses = {
 		icon = GFX_decision_generic_factory
 		cost = 20
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_2 } }
 		days_re_enable = 60
 		fire_only_once = no
 		visible = { always = yes }
@@ -82,7 +83,6 @@ GHA_cocoa_settlement_decision_category = {
 		}
 		is_good = yes
 		complete_effect = {
-			custom_effect_tooltip = GHA_seize_awam_warehouses_tt
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 80 }
 			add_to_variable = { var = GHA_cocoa_sovereignty_var value = 1 }
 			clamp_variable = { var = GHA_cocoa_sovereignty_var max = 5 min = 0 }
@@ -97,6 +97,8 @@ GHA_peoples_defence_force_decision_category = {
 	GHA_pdf_register_pickets = {
 		icon = GFX_decision_generic_factory
 		cost = 10
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_5 } }
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_38 } }
 		days_re_enable = 30
 		fire_only_once = no
 		visible = { always = yes }
@@ -108,7 +110,6 @@ GHA_peoples_defence_force_decision_category = {
 		}
 		is_good = yes
 		complete_effect = {
-			custom_effect_tooltip = GHA_pdf_register_pickets_tt
 			add_political_power = -10
 			add_to_variable = { var = GHA_pdf_org_var value = 0.02 }
 			clamp_variable = { var = GHA_pdf_org_var max = 0.5 min = -0.5 }
@@ -120,6 +121,7 @@ GHA_peoples_defence_force_decision_category = {
 	GHA_pdf_veteran_cadre_school = {
 		icon = GFX_decision_generic_factory
 		cost = 15
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_19 } }
 		days_re_enable = 60
 		fire_only_once = no
 		visible = { always = yes }
@@ -131,7 +133,6 @@ GHA_peoples_defence_force_decision_category = {
 		}
 		is_good = yes
 		complete_effect = {
-			custom_effect_tooltip = GHA_pdf_veteran_cadre_school_tt
 			army_experience = 10
 			add_political_power = -15
 			add_to_variable = { var = GHA_pdf_training_var value = -0.02 }
@@ -142,6 +143,7 @@ GHA_peoples_defence_force_decision_category = {
 	GHA_pdf_fortify_accra_port = {
 		icon = GFX_decision_generic_factory
 		cost = 20
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_20 } }
 		days_re_enable = 60
 		fire_only_once = no
 		visible = { always = yes }
@@ -153,7 +155,6 @@ GHA_peoples_defence_force_decision_category = {
 		}
 		is_good = yes
 		complete_effect = {
-			custom_effect_tooltip = GHA_pdf_fortify_accra_port_tt
 			add_offsite_building = { type = bunker level = 1 }
 			add_political_power = -15
 			add_to_variable = { var = GHA_pdf_defence_var value = 0.02 }
@@ -164,6 +165,7 @@ GHA_peoples_defence_force_decision_category = {
 	GHA_pdf_uniform_supply_chain = {
 		icon = GFX_decision_generic_factory
 		cost = 15
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_pdf_dummy_0 add_idea = GHA_pdf_dummy_2 } }
 		days_re_enable = 45
 		fire_only_once = no
 		visible = { always = yes }
@@ -175,7 +177,6 @@ GHA_peoples_defence_force_decision_category = {
 		}
 		is_good = yes
 		complete_effect = {
-			custom_effect_tooltip = GHA_pdf_uniform_supply_chain_tt
 			add_political_power = -10
 			add_to_variable = { var = GHA_pdf_supply_var value = 0.02 }
 			clamp_variable = { var = GHA_pdf_supply_var max = 0.5 min = -0.5 }
@@ -190,6 +191,7 @@ GHA_revolutionary_front_decision_category = {
 	GHA_rdf_tuc_coordination = {
 		icon = GFX_decision_generic_factory
 		cost = 10
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_39 } }
 		days_re_enable = 30
 		fire_only_once = no
 		visible = { always = yes }
@@ -201,7 +203,6 @@ GHA_revolutionary_front_decision_category = {
 		}
 		is_good = yes
 		complete_effect = {
-			custom_effect_tooltip = GHA_rdf_tuc_coordination_tt
 			add_political_power = -10
 			add_to_variable = { var = GHA_rdf_pp_var value = 0.02 }
 			clamp_variable = { var = GHA_rdf_pp_var max = 0.5 min = -0.5 }
@@ -213,6 +214,7 @@ GHA_revolutionary_front_decision_category = {
 	GHA_rdf_farmers_cocoa_pact = {
 		icon = GFX_decision_generic_factory
 		cost = 15
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_1 } }
 		days_re_enable = 45
 		fire_only_once = no
 		visible = { always = yes }
@@ -224,8 +226,7 @@ GHA_revolutionary_front_decision_category = {
 		}
 		is_good = yes
 		complete_effect = {
-			custom_effect_tooltip = GHA_rdf_farmers_cocoa_pact_tt
-			add_stability = 3
+			add_stability = 0.03
 			add_political_power = -15
 			add_to_variable = { var = GHA_rdf_stability_var value = 0.02 }
 			clamp_variable = { var = GHA_rdf_stability_var max = 0.5 min = -0.5 }
@@ -235,6 +236,7 @@ GHA_revolutionary_front_decision_category = {
 	GHA_rdf_market_women_supply = {
 		icon = GFX_decision_generic_factory
 		cost = 10
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_3 } }
 		days_re_enable = 30
 		fire_only_once = no
 		visible = { always = yes }
@@ -246,7 +248,6 @@ GHA_revolutionary_front_decision_category = {
 		}
 		is_good = yes
 		complete_effect = {
-			custom_effect_tooltip = GHA_rdf_market_women_supply_tt
 			add_political_power = -10
 			add_to_variable = { var = GHA_rdf_consumer_goods_var value = 0.02 }
 			clamp_variable = { var = GHA_rdf_consumer_goods_var max = 0.5 min = -0.5 }
@@ -256,6 +257,7 @@ GHA_revolutionary_front_decision_category = {
 	GHA_rdf_youth_cadre_drive = {
 		icon = GFX_decision_generic_factory
 		cost = 15
+			effect_tooltip = { swap_ideas = { remove_idea = GHA_rdf_dummy_0 add_idea = GHA_rdf_dummy_40 } }
 		days_re_enable = 45
 		fire_only_once = no
 		visible = { always = yes }
@@ -267,12 +269,292 @@ GHA_revolutionary_front_decision_category = {
 		}
 		is_good = yes
 		complete_effect = {
-			custom_effect_tooltip = GHA_rdf_youth_cadre_drive_tt
 			add_political_power = -10
 			add_to_variable = { var = GHA_rdf_opinion_var value = 0.02 }
 			clamp_variable = { var = GHA_rdf_opinion_var max = 0.5 min = -0.5 }
 			add_to_variable = { var = GHA_rdf_drift_var value = 0.02 }
 			clamp_variable = { var = GHA_rdf_drift_var max = 0.5 min = -0.5 }
+		}
+		ai_will_do = { base = 0 }
+	}
+}
+
+# R173: 国家建设决议组（参考法国 FRA_second_five_year_plan_decision_category）
+# 四个不同国策各置一个 flag，分别解锁对应工厂建造决议；原生效果裸写，无 _tt
+GHA_national_construction_decision_category = {
+	GHA_nc_build_arms_factory = {
+		icon = GFX_decision_generic_factory
+		cost = 30
+		days_re_enable = 9999
+		fire_only_once = yes
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_nc_arms_factory_flag
+				original_tag = GHA
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			random_owned_state = {
+				limit = { state = 274 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 province = 12742 instant_build = yes }
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	GHA_nc_build_civil_factory = {
+		icon = GFX_decision_generic_factory
+		cost = 30
+		days_re_enable = 9999
+		fire_only_once = yes
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_nc_civil_factory_flag
+				original_tag = GHA
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			random_owned_state = {
+				limit = { state = 274 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 province = 13788 instant_build = yes }
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	GHA_nc_build_dockyard = {
+		icon = GFX_decision_generic_factory
+		cost = 35
+		days_re_enable = 9999
+		fire_only_once = yes
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_nc_dockyard_flag
+				original_tag = GHA
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			random_owned_state = {
+				limit = { state = 274 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = dockyard level = 1 province = 10862 instant_build = yes }
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	GHA_nc_build_infrastructure = {
+		icon = GFX_decision_generic_factory
+		cost = 25
+		days_re_enable = 9999
+		fire_only_once = yes
+		visible = { always = yes }
+		available = {
+			AND = {
+				has_country_flag = GHA_nc_infrastructure_flag
+				original_tag = GHA
+			}
+		}
+		complete_effect = {
+			add_political_power = -10
+			random_owned_state = {
+				limit = { state = 274 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = infrastructure level = 1 province = 13789 instant_build = yes }
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	# 社会主义·党代会：GHA_president_nkrumah 解锁
+	GHA_nc_soc_kumasi_arms = {
+		icon = GFX_decision_generic_factory
+		cost = 30
+		days_re_enable = 9999
+		fire_only_once = yes
+		visible = { has_country_flag = GHA_nc_soc_kumasi_flag }
+		available = {
+			AND = {
+				has_country_flag = GHA_nc_soc_kumasi_flag
+				original_tag = GHA
+				owns = 946
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			random_owned_state = {
+				limit = { state = 946 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 province = 13792 instant_build = yes }
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	# 社会主义·党代会：GHA_cocoa_export_state_monopoly 解锁
+	GHA_nc_soc_accra_cocoa_works = {
+		icon = GFX_decision_generic_factory
+		cost = 30
+		days_re_enable = 9999
+		fire_only_once = yes
+		visible = { has_country_flag = GHA_nc_soc_cocoa_flag }
+		available = {
+			AND = {
+				has_country_flag = GHA_nc_soc_cocoa_flag
+				original_tag = GHA
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			random_owned_state = {
+				limit = { state = 274 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 province = 13791 instant_build = yes }
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	# 社民·米尔斯：GHA_presidential_power_vested 解锁
+	GHA_nc_sdm_accra_civil_works = {
+		icon = GFX_decision_generic_factory
+		cost = 30
+		days_re_enable = 9999
+		fire_only_once = yes
+		visible = { has_country_flag = GHA_nc_sdm_accra_flag }
+		available = {
+			AND = {
+				has_country_flag = GHA_nc_sdm_accra_flag
+				original_tag = GHA
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			random_owned_state = {
+				limit = { state = 274 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 province = 12742 instant_build = yes }
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	# 社民·米尔斯：GHA_universal_primary_education 解锁
+	GHA_nc_sdm_volta_infrastructure = {
+		icon = GFX_decision_generic_factory
+		cost = 30
+		days_re_enable = 9999
+		fire_only_once = yes
+		visible = { has_country_flag = GHA_nc_sdm_volta_flag }
+		available = {
+			AND = {
+				has_country_flag = GHA_nc_sdm_volta_flag
+				original_tag = GHA
+				owns = 1192
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			random_owned_state = {
+				limit = { state = 1192 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = infrastructure level = 1 province = 12785 instant_build = yes }
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	# 自由主义·丹夸：GHA_first_danquah_cabinet 解锁
+	GHA_nc_lib_accra_port_yard = {
+		icon = GFX_decision_generic_factory
+		cost = 30
+		days_re_enable = 9999
+		fire_only_once = yes
+		visible = { has_country_flag = GHA_nc_lib_port_flag }
+		available = {
+			AND = {
+				has_country_flag = GHA_nc_lib_port_flag
+				original_tag = GHA
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			random_owned_state = {
+				limit = { state = 274 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = dockyard level = 1 province = 10862 instant_build = yes }
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	# 自由主义·丹夸：GHA_rebuild_merchant_exchange 解锁
+	GHA_nc_lib_lome_trade_hub = {
+		icon = GFX_decision_generic_factory
+		cost = 30
+		days_re_enable = 9999
+		fire_only_once = yes
+		visible = { has_country_flag = GHA_nc_lib_trade_flag }
+		available = {
+			AND = {
+				has_country_flag = GHA_nc_lib_trade_flag
+				original_tag = GHA
+				owns = 786
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			random_owned_state = {
+				limit = { state = 786 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 province = 1951 instant_build = yes }
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	# 专制主义·军政府：GHA_caretaker_cabinet 解锁
+	GHA_nc_junta_accra_garrison = {
+		icon = GFX_decision_generic_factory
+		cost = 30
+		days_re_enable = 9999
+		fire_only_once = yes
+		visible = { has_country_flag = GHA_nc_junta_accra_flag }
+		available = {
+			AND = {
+				has_country_flag = GHA_nc_junta_accra_flag
+				original_tag = GHA
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			random_owned_state = {
+				limit = { state = 274 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = bunker level = 1 province = 13789 instant_build = yes }
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+	# 专制主义·军政府：GHA_dispel_politician_port_occupation 解锁
+	GHA_nc_junta_togo_fort = {
+		icon = GFX_decision_generic_factory
+		cost = 30
+		days_re_enable = 9999
+		fire_only_once = yes
+		visible = { has_country_flag = GHA_nc_junta_togo_flag }
+		available = {
+			AND = {
+				has_country_flag = GHA_nc_junta_togo_flag
+				original_tag = GHA
+				owns = 786
+			}
+		}
+		complete_effect = {
+			add_political_power = -15
+			random_owned_state = {
+				limit = { state = 786 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = bunker level = 1 province = 13803 instant_build = yes }
+			}
 		}
 		ai_will_do = { base = 0 }
 	}

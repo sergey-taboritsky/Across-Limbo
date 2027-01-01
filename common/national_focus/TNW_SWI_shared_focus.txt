@@ -1,14 +1,9 @@
 # 第三国际联合国策 · 英法美 joint_focus 共享分支（原版北欧理事会 nordic_shared.txt 同构）
 # 入口 shared_focus = SWI_internationale 由各国树各挂 1 行；按 has_focus_tree 以 offset 定位，
 # ENG/USA 树入口独立置于 (0,0)，与法国专属 20 焦点（仅存 TNW_FRA_FocusTree.txt）零重叠。
-# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
-# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
-# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
-# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
-# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
-# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
-# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
-# R163 英美侧同构拆解：右半入口节点改由 available = { has_completed_focus = SWI_internationale } 门控，不再写 prerequisite，
+# R163-fix 按原版 nordic_shared.txt 校正：第一层 joint_focus 必须 prerequisite = { focus = SWI_internationale }
+# 挂载到 shared_focus 入口（relative_position_id 只定坐标、available 只定可否点击，均不能建立树上父子边）；
+# 仅法国专属普通 focus = FRA_marxist_incarnation_in_france 用 available/has_completed_focus 与共享入口解耦。
 # 右半 30 节点全部为 joint_focus：SWI_basic_joint_trigger 判定参与资格，
 # completion_reward / completion_reward_joint_originator / completion_reward_joint_member 三段齐备。
 
@@ -41,25 +36,25 @@ shared_focus = {
 ### revolutionary_struggle_iron_curtain_era
 joint_focus = {
 	id = SWI_revolutionary_struggle_iron_curtain_era
+	icon = GFX_goal_generic_revolution
+	prerequisite = { focus = SWI_internationale }
+	x = 5
+	y = 1
+	relative_position_id = SWI_internationale
+	cost = 2
+	ai_will_do = {
+		factor = 1
+	}
 	joint_trigger = {
 		SWI_basic_joint_trigger = yes
 	}
 	available = {
 		SWI_basic_joint_available = yes
-		has_completed_focus = SWI_internationale
 	}
 	cancel_if_invalid = yes
 	continue_if_invalid = no
 	available_if_capitulated = no
 	complete_tooltip = SWI_revolutionary_struggle_iron_curtain_era_joint_tt
-	ai_will_do = {
-		factor = 1
-	}
-	icon = GFX_goal_generic_revolution
-	cost = 2
-	relative_position_id = SWI_internationale
-	x = 5
-	y = 1
 	completion_reward = {
 		add_political_power = 10
 	}

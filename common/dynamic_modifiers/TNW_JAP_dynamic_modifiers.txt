@@ -167,7 +167,7 @@ JAP_deleonism_dm = {
 }
 
 JAP_ruins_dm_1 = {
-	icon = GFX_idea_generic_production_bonus
+	icon = GFX_idea_JAP_rising_from_ruins
 	enable = {
 		check_variable = { var = JAP_ruins_level_var value = 1 compare = equals }
 	}
@@ -183,7 +183,7 @@ JAP_ruins_dm_1 = {
 }
 
 JAP_ruins_dm_2 = {
-	icon = GFX_idea_generic_production_bonus
+	icon = GFX_idea_JAP_rising_from_ruins
 	enable = {
 		check_variable = { var = JAP_ruins_level_var value = 2 compare = equals }
 	}
@@ -199,7 +199,7 @@ JAP_ruins_dm_2 = {
 }
 
 JAP_ruins_dm_3 = {
-	icon = GFX_idea_generic_production_bonus
+	icon = GFX_idea_JAP_rising_from_ruins
 	enable = {
 		check_variable = { var = JAP_ruins_level_var value = 3 compare = equals }
 	}
@@ -215,7 +215,7 @@ JAP_ruins_dm_3 = {
 }
 
 JAP_ruins_dm_4 = {
-	icon = GFX_idea_generic_production_bonus
+	icon = GFX_idea_JAP_rising_from_ruins
 	enable = {
 		check_variable = { var = JAP_ruins_level_var value = 4 compare = equals }
 	}
@@ -231,7 +231,7 @@ JAP_ruins_dm_4 = {
 }
 
 JAP_ruins_dm_5 = {
-	icon = GFX_idea_generic_production_bonus
+	icon = GFX_idea_JAP_rising_from_ruins
 	enable = {
 		check_variable = { var = JAP_ruins_level_var value = 5 compare = equals }
 	}
@@ -247,7 +247,7 @@ JAP_ruins_dm_5 = {
 }
 
 JAP_ruins_dm_6 = {
-	icon = GFX_idea_generic_production_bonus
+	icon = GFX_idea_JAP_rising_from_ruins
 	enable = {
 		check_variable = { var = JAP_ruins_level_var value = 6 compare = equals }
 	}
@@ -263,7 +263,7 @@ JAP_ruins_dm_6 = {
 }
 
 JAP_ruins_dm_7 = {
-	icon = GFX_idea_generic_production_bonus
+	icon = GFX_idea_JAP_rising_from_ruins
 	enable = {
 		check_variable = { var = JAP_ruins_level_var value = 7 compare = equals }
 	}
@@ -279,7 +279,7 @@ JAP_ruins_dm_7 = {
 }
 
 JAP_ruins_dm_8 = {
-	icon = GFX_idea_generic_production_bonus
+	icon = GFX_idea_JAP_rising_from_ruins
 	enable = {
 		check_variable = { var = JAP_ruins_level_var value = 8 compare = equals }
 	}
